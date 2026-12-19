@@ -1,0 +1,24 @@
+class: DiscoveryTask
+serverOnly: true
+table: discovery_task
+fields:
+  taskKey: String
+  accessHash: String
+  area: String
+  latitude: double
+  longitude: double
+  radiusMeters: int
+  goal: String
+  mode: String
+  status: String
+  planJson: String
+  eventsJson: String
+  resultsJson: String
+  modelJson: String
+  simulateFailure: bool
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  discovery_task_key_idx:
+    fields: taskKey
+    unique: true

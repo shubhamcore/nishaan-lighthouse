@@ -1,0 +1,88 @@
+{
+  "started": "2026-12-19T20:08:12.664453+00:00",
+  "finished": "2026-12-19T20:08:12.915340+00:00",
+  "base": "http://127.0.0.1:8082",
+  "checks": [
+    {
+      "name": "Health endpoint",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Snapshot catalog identifies time zone and data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Malformed JSON rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Non-object body rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Short goal rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Unsupported region rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Bad mode rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Radius below limit rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Radius above limit rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Fractional radius rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Non-boolean consent rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Non-boolean failure switch rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Invalid custom latitude rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Missing custom longitude rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Sample task accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task detail denies missing token",
+      "pass": false,
+      "detail": ""
+    }
+  ],
+  "observations": {}
+}

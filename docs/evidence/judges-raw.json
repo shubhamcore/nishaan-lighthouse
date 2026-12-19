@@ -1,0 +1,190 @@
+{
+  "timeUtc": "2026-12-19T20:27:12.770631+00:00",
+  "provider": "Kilo Gateway; three separate model calls, not human judges",
+  "results": [
+    {
+      "requestedModel": "upstage/solar-mini-4-5-free",
+      "returnedModel": "upstage/solar-mini-4-5-free",
+      "finishReason": "stop",
+      "content": "{\n  \"scores\": {\n    \"problem_impact_25\": 12,\n    \"agentic_execution_25\": 18,\n    \"engineering_safety_15\": 8,\n    \"user_experience_15\": 10,\n    \"originality_10\": 7,\n    \"demo_submission_10\": 4\n  },\n  \"strengths\": [\n    \"Clear place-tied history concept with map/location trigger, source attribution, and community story submission.\",\n    \"Agentic planner is constrained: server validates tool/enum arguments, deterministic retrieval/checking, bounded retries, budget, worker cap, fallback, and visible event trail.\",\n    \"Local testing includes 96 Dart unit cases, 63 API checks, and 25 browser checks; guarded checker matched 42/42 synthetic policy cases versus 20/42 for a naive baseline.\",\n    \"Privacy-conscious basics: browser geolocation only, private file storage, image re-encoding without metadata, and owner/moderator access controls.\"\n  ],\n  \"weaknesses\": [\n    \"No Serverpod Cloud deployment and no public GitHub repository, creating mandatory-eligibility and submission risk.\",\n    \"No real users, interviews, adoption, expert historical review, or live field validation; read-back is not independent factual verification.\",\n    \"External-source and free-model availability vary; successful two-source enrichment was mocked, not live; offline operation and real-phone sensor testing are unestablished.\",\n    \"Missing production hardening: no takedown workflow, verified identity, accessibility audit, distributed rate limiting, crash-resumable worker, or deployment hardening; no accounts and prototype-level security.\"\n  ],\n  \"next_steps\": [\n    \"Publish a public GitHub repository and deploy to Serverpod Cloud, then verify the live submission and demo link.\",\n    \"Run live two-source enrichment and a small real-world field test with consented users; document limitations and independent source checks.\",\n    \"Add takedown/reporting, identity or consent verification where appropriate, accessibility audit, rate limiting, and worker resilience.\",\n    \"Collect user feedback and measure onboarding, task completion, and trust; replace synthetic-only policy evidence with representative cases.\"\n  ],\n  \"eligibility_note\": \"High submission/eligibility risk: Serverpod Cloud deployment and an accessible GitHub repository are mandatory per the rules, but neither is evidenced and there is no verified final submission. Treat as ineligible or at serious risk until both are provided and verified.\"\n}",
+      "parsed": {
+        "scores": {
+          "problem_impact_25": 12,
+          "agentic_execution_25": 18,
+          "engineering_safety_15": 8,
+          "user_experience_15": 10,
+          "originality_10": 7,
+          "demo_submission_10": 4
+        },
+        "strengths": [
+          "Clear place-tied history concept with map/location trigger, source attribution, and community story submission.",
+          "Agentic planner is constrained: server validates tool/enum arguments, deterministic retrieval/checking, bounded retries, budget, worker cap, fallback, and visible event trail.",
+          "Local testing includes 96 Dart unit cases, 63 API checks, and 25 browser checks; guarded checker matched 42/42 synthetic policy cases versus 20/42 for a naive baseline.",
+          "Privacy-conscious basics: browser geolocation only, private file storage, image re-encoding without metadata, and owner/moderator access controls."
+        ],
+        "weaknesses": [
+          "No Serverpod Cloud deployment and no public GitHub repository, creating mandatory-eligibility and submission risk.",
+          "No real users, interviews, adoption, expert historical review, or live field validation; read-back is not independent factual verification.",
+          "External-source and free-model availability vary; successful two-source enrichment was mocked, not live; offline operation and real-phone sensor testing are unestablished.",
+          "Missing production hardening: no takedown workflow, verified identity, accessibility audit, distributed rate limiting, crash-resumable worker, or deployment hardening; no accounts and prototype-level security."
+        ],
+        "next_steps": [
+          "Publish a public GitHub repository and deploy to Serverpod Cloud, then verify the live submission and demo link.",
+          "Run live two-source enrichment and a small real-world field test with consented users; document limitations and independent source checks.",
+          "Add takedown/reporting, identity or consent verification where appropriate, accessibility audit, rate limiting, and worker resilience.",
+          "Collect user feedback and measure onboarding, task completion, and trust; replace synthetic-only policy evidence with representative cases."
+        ],
+        "eligibility_note": "High submission/eligibility risk: Serverpod Cloud deployment and an accessible GitHub repository are mandatory per the rules, but neither is evidenced and there is no verified final submission. Treat as ineligible or at serious risk until both are provided and verified."
+      },
+      "usage": {
+        "prompt_tokens": 907,
+        "completion_tokens": 515,
+        "total_tokens": 1422,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0002967,
+          "upstream_inference_prompt_cost": 9.07e-05,
+          "upstream_inference_completions_cost": 0.000206
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    {
+      "requestedModel": "nvidia/nemotron-3.5-super-vl:free",
+      "returnedModel": "nvidia/nemotron-3.5-super-vl:free",
+      "finishReason": "stop",
+      "content": "{\n  \"scores\": {\n    \"problem_impact_25\": 12,\n    \"agentic_execution_25\": 14,\n    \"engineering_safety_15\": 8,\n    \"user_experience_15\": 9,\n    \"originality_10\": 7,\n    \"demo_submission_10\": 4\n  },\n  \"strengths\": [\n    \"Real AI planner call with deterministic server-side validation and bounded retries\",\n    \"Browser geolocation arrival trigger with local-only location handling\",\n    \"PostgreSQL-backed task/event/story storage with visible event trail and source read-back\",\n    \"Local test coverage across unit, API and browser layers\"\n  ],\n  \"weaknesses\": [\n    \"No Serverpod Cloud deployment and no public GitHub repository\",\n    \"External-source enrichment not demonstrated live; outage was simulated\",\n    \"No takedown workflow, identity verification, accessibility audit or production security review\",\n    \"No users, interviews, adoption metrics or expert historical review\"\n  ],\n  \"next_steps\": [\n    \"Deploy to Serverpod Cloud and publish the GitHub repository to meet mandatory submission requirements\",\n    \"Demonstrate live two-source enrichment and add a takedown workflow plus moderation key rotation\",\n    \"Run a WCAG accessibility audit and add browser geolocation permission denial handling\",\n    \"Collect user feedback and expert review of place-tied historical claims before public launch\"\n  ],\n  \"eligibility_note\": \"Submission is at risk: Serverpod Cloud deployment and an accessible GitHub repository are mandatory per official rules, and both are missing. There is also no verified final submission as of the dossier date.\"\n}",
+      "parsed": {
+        "scores": {
+          "problem_impact_25": 12,
+          "agentic_execution_25": 14,
+          "engineering_safety_15": 8,
+          "user_experience_15": 9,
+          "originality_10": 7,
+          "demo_submission_10": 4
+        },
+        "strengths": [
+          "Real AI planner call with deterministic server-side validation and bounded retries",
+          "Browser geolocation arrival trigger with local-only location handling",
+          "PostgreSQL-backed task/event/story storage with visible event trail and source read-back",
+          "Local test coverage across unit, API and browser layers"
+        ],
+        "weaknesses": [
+          "No Serverpod Cloud deployment and no public GitHub repository",
+          "External-source enrichment not demonstrated live; outage was simulated",
+          "No takedown workflow, identity verification, accessibility audit or production security review",
+          "No users, interviews, adoption metrics or expert historical review"
+        ],
+        "next_steps": [
+          "Deploy to Serverpod Cloud and publish the GitHub repository to meet mandatory submission requirements",
+          "Demonstrate live two-source enrichment and add a takedown workflow plus moderation key rotation",
+          "Run a WCAG accessibility audit and add browser geolocation permission denial handling",
+          "Collect user feedback and expert review of place-tied historical claims before public launch"
+        ],
+        "eligibility_note": "Submission is at risk: Serverpod Cloud deployment and an accessible GitHub repository are mandatory per official rules, and both are missing. There is also no verified final submission as of the dossier date."
+      },
+      "usage": {
+        "prompt_tokens": 907,
+        "completion_tokens": 358,
+        "total_tokens": 1265,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    {
+      "requestedModel": "nvidia/nemotron-3.5-lightning:free",
+      "returnedModel": "nvidia/nemotron-3.5-lightning:free",
+      "finishReason": "stop",
+      "content": "{\n  \"scores\": {\n    \"problem_impact_25\": 12,\n    \"agentic_execution_25\": 14,\n    \"engineering_safety_15\": 8,\n    \"user_experience_15\": 9,\n    \"originality_10\": 7,\n    \"demo_submission_10\": 0\n  },\n  \"strengths\": [\n    \"Clean local architecture with Serverpod 4.2 backend and async agent orchestration\",\n    \"Deterministic policy checking and bounded task budget with visible event trail\",\n    \"Responsive HTML/JS frontend with browser geolocation and text-to-speech narration\",\n    \"Documented local run with simulated external-source handling and snapshot data\"\n  ],\n  \"weaknesses\": [\n    \"No Cloud deployment or public GitHub link; submission is ineligible per official rules\",\n    \"No verified final submission; project status is prototype/local-only\",\n    \"No production security audit; private file storage and operator-configured keys lack hardening\",\n    \"No real-phone sensor test, offline operation, or accessibility audit\",\n    \"No user interviews, adoption data, or live field validation\"\n  ],\n  \"next_steps\": [\n    \"Publish source code to a public GitHub repository immediately\",\n    \"Deploy to Serverpod Cloud and provide the public URL\",\n    \"Implement takedown workflow, rate limiting, and deployment hardening\",\n    \"Conduct accessibility audit and real-phone sensor validation\"\n  ],\n  \"eligibility_note\": \"Project is ineligible for submission as it lacks the mandatory Serverpod Cloud deployment and public GitHub repository. The work exists only as a local prototype with no verified final submission.\"\n}",
+      "parsed": {
+        "scores": {
+          "problem_impact_25": 12,
+          "agentic_execution_25": 14,
+          "engineering_safety_15": 8,
+          "user_experience_15": 9,
+          "originality_10": 7,
+          "demo_submission_10": 0
+        },
+        "strengths": [
+          "Clean local architecture with Serverpod 4.2 backend and async agent orchestration",
+          "Deterministic policy checking and bounded task budget with visible event trail",
+          "Responsive HTML/JS frontend with browser geolocation and text-to-speech narration",
+          "Documented local run with simulated external-source handling and snapshot data"
+        ],
+        "weaknesses": [
+          "No Cloud deployment or public GitHub link; submission is ineligible per official rules",
+          "No verified final submission; project status is prototype/local-only",
+          "No production security audit; private file storage and operator-configured keys lack hardening",
+          "No real-phone sensor test, offline operation, or accessibility audit",
+          "No user interviews, adoption data, or live field validation"
+        ],
+        "next_steps": [
+          "Publish source code to a public GitHub repository immediately",
+          "Deploy to Serverpod Cloud and provide the public URL",
+          "Implement takedown workflow, rate limiting, and deployment hardening",
+          "Conduct accessibility audit and real-phone sensor validation"
+        ],
+        "eligibility_note": "Project is ineligible for submission as it lacks the mandatory Serverpod Cloud deployment and public GitHub repository. The work exists only as a local prototype with no verified final submission."
+      },
+      "usage": {
+        "prompt_tokens": 907,
+        "completion_tokens": 361,
+        "total_tokens": 1268,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0
+      }
+    }
+  ],
+  "failedAttempts": [
+    {
+      "requestedModel": "recursive/flint-v1.1:free",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "requestedModel": "recursive/flint-v1.1:free",
+      "error": "Retried without unsupported reasoning flag; read timed out at 60 seconds."
+    }
+  ]
+}

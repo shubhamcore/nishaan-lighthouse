@@ -1,0 +1,47 @@
+{
+  "started": "2026-12-19T20:57:55.326Z",
+  "finished": "2026-12-19T20:59:18.737Z",
+  "base": "http://127.0.0.1:8082",
+  "results": [
+    {
+      "name": "Site serves HTML",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Initial sample is clearly labelled and has cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Map renders markers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Sample run pauses for approval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Agent history records sample tool use",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Sample results are not represented as live",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Nothing from this task was shared before approval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Uncaught test error",
+      "pass": false,
+      "detail": "TimeoutError: page.waitForFunction: Timeout 25000ms exceeded."
+    }
+  ]
+}

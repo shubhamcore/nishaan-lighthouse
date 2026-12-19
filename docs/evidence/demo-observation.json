@@ -1,0 +1,54 @@
+{
+  "plannerKind": "live_model",
+  "model": "scaledown/toolcall-fast:free",
+  "sourceModes": [
+    "snapshot"
+  ],
+  "events": [
+    {
+      "phase": "goal",
+      "title": "Goal received",
+      "simulated": false
+    },
+    {
+      "phase": "plan",
+      "title": "Asking the AI planner",
+      "simulated": false
+    },
+    {
+      "phase": "plan",
+      "title": "AI selected a tool",
+      "simulated": false
+    },
+    {
+      "phase": "discover",
+      "title": "Searching live sources",
+      "simulated": false
+    },
+    {
+      "phase": "discover",
+      "title": "Injected failure",
+      "simulated": true
+    },
+    {
+      "phase": "recover",
+      "title": "Switching to the sample archive",
+      "simulated": false
+    },
+    {
+      "phase": "check",
+      "title": "Evidence checks complete",
+      "simulated": false
+    },
+    {
+      "phase": "review",
+      "title": "Waiting for your approval",
+      "simulated": false
+    }
+  ],
+  "resultCount": 4,
+  "recordedUtc": "2026-12-19T21:05:26.388Z",
+  "outage": "simulated",
+  "humanApproval": "automated browser click representing a user",
+  "narration": "none; on-screen captions"
+}

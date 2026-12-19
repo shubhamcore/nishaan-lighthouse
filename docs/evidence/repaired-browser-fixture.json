@@ -1,0 +1,17 @@
+{
+  "scope": "Actual static frontend in headless Chromium with a labelled local research fixture. No Serverpod requests, live-source claims, or physical phones.",
+  "observations": [
+    {
+      "width": 390,
+      "pageWidth": 390,
+      "passes": true,
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "pageWidth": 1280,
+      "passes": true,
+      "errors": []
+    }
+  ]
+}

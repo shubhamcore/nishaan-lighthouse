@@ -1,0 +1,479 @@
+{
+  "timeUtc": "2026-12-19T20:29:36.850Z",
+  "scope": "automated axe-core WCAG 2 A/AA and 2.1 A/AA checks on initial desktop page only; not a full accessibility audit",
+  "passes": 27,
+  "incomplete": 2,
+  "violations": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=playwright",
+      "nodes": [
+        {
+          "target": [
+            ".brand > span:nth-child(2) > small"
+          ],
+          "html": "<small>stories, rooted in place</small>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.33 (foreground color: #818a7e, background color: #f8f7f1, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".hero-copy > .eyebrow"
+          ],
+          "html": "<div class=\"eyebrow\"><span class=\"eyebrow-line\"></span> A MORE THOUGHTFUL WAY TO WANDER</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.04 (foreground color: #9c704b, background color: #f8f7f1, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".hero-description"
+          ],
+          "html": "<p class=\"hero-description\">The corners we pass every day hold more than we know. Discover their stories—with a little help from an agent that shows its sources.</p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #738074, background color: #f8f7f1, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".hero-foot > span:nth-child(2)"
+          ],
+          "html": "<span>Curious by nature.<br><strong>Careful with the facts.</strong></span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #8c958b, background color: #f8f7f1, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".hero-foot > span:nth-child(4)"
+          ],
+          "html": "<span>BUILT FOR<br><strong>THE CURIOUS</strong></span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #8c958b, background color: #f8f7f1, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "div:nth-child(1) > span:nth-child(2) > small"
+          ],
+          "html": "<small>Discover what’s around you</small>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.81 (foreground color: #8c958a, background color: #f3f5ed, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "div:nth-child(2) > span:nth-child(2) > small"
+          ],
+          "html": "<small>Trace every research card</small>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.81 (foreground color: #8c958a, background color: #f3f5ed, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".principles-inner > div:nth-child(3) > span:nth-child(2) > small"
+          ],
+          "html": "<small>You decide what gets shared</small>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.81 (foreground color: #8c958a, background color: #f3f5ed, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".powered"
+          ],
+          "html": "<div class=\"powered\">BUILT ON<br><strong>SERVERPOD + POSTGRESQL</strong></div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.12 (foreground color: #a4aca1, background color: #f3f5ed, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".powered > strong"
+          ],
+          "html": "<strong>SERVERPOD + POSTGRESQL</strong>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.3 (foreground color: #798b79, background color: #f3f5ed, font size: 6.0pt (8px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".section-heading > div > .eyebrow"
+          ],
+          "html": "<div class=\"eyebrow\"><span class=\"eyebrow-line\"></span> THE DISCOVERY DESK</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.04 (foreground color: #9c704b, background color: #f8f7f1, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".section-heading > div > p"
+          ],
+          "html": "<p>Give Nishaan a place and an intention. Follow each step as it searches, checks and prepares your fieldnotes.</p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.4 (foreground color: #7d897e, background color: #f8f7f1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".section-number"
+          ],
+          "html": "<span class=\"section-number\">01 / EXPLORE</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.29 (foreground color: #9da89c, background color: #f8f7f1, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".input-group:nth-child(1) > span"
+          ],
+          "html": "<span>STARTING PLACE</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8d988c, background color: #fffefa, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".goal-group > span"
+          ],
+          "html": "<span>WHAT ARE YOU CURIOUS ABOUT?</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8d988c, background color: #fffefa, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".radius-group > span"
+          ],
+          "html": "<span>SEARCH RADIUS</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8d988c, background color: #fffefa, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".option-note"
+          ],
+          "html": "<span class=\"option-note\">Optional: your goal is sent to Kilo Gateway. Don’t include personal information.</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.6 (foreground color: #9aa298, background color: #fffefa, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".form-note"
+          ],
+          "html": "<div class=\"form-note\"><span class=\"status-dot\"></span> Live mode uses Wikipedia + Wikidata. Sample and simulated data are always labelled. <span id=\"formError\" class=\"form-error\" role=\"alert\"></span></div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.04 (foreground color: #8b968a, background color: #fffefa, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".data-note > summary"
+          ],
+          "html": "<summary>What data is used?</summary>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.92 (foreground color: #748476, background color: #fffefa, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".panel-kicker"
+          ],
+          "html": "<span class=\"panel-kicker\">YOUR RESEARCH COMPANION</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.79 (foreground color: #849382, background color: #eaf0e5, font size: 6.0pt (8px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".agent-intro"
+          ],
+          "html": "<p class=\"agent-intro\">A transparent trail from question to fieldnote. No hidden leaps.</p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.62 (foreground color: #88988a, background color: #eaf0e5, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".timeline-empty > p"
+          ],
+          "html": "<p>Your agent’s activity will appear here once you start a search.</p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.28 (foreground color: #94a394, background color: #eaf0e5, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".agent-bottom > span:nth-child(2)"
+          ],
+          "html": "<span>Designed to pause before sharing.<br><strong>You’re always in control.</strong></span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.51 (foreground color: #899c8d, background color: #eaf0e5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".agent-bottom > span:nth-child(2) > strong"
+          ],
+          "html": "<strong>You’re always in control.</strong>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.85 (foreground color: #657d6b, background color: #eaf0e5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".results-heading > div > .eyebrow"
+          ],
+          "html": "<div class=\"eyebrow\"><span class=\"eyebrow-line\"></span> FIELDNOTES</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.04 (foreground color: #9c704b, background color: #f8f7f1, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#resultsSubtitle"
+          ],
+          "html": "<p id=\"resultsSubtitle\">Sample records to get you started—not the result of an agent run.</p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.4 (foreground color: #7d897e, background color: #f8f7f1, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#resultCount"
+          ],
+          "html": "<span class=\"count-chip\" id=\"resultCount\">SAMPLE DATA</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.88 (foreground color: #81957f, background color: #f0f4ec, font size: 6.0pt (8px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#mapLabel"
+          ],
+          "html": "<span id=\"mapLabel\">CHANDIGARH · SAMPLE ARCHIVE</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.19 (foreground color: #69816a, background color: #fefef9, font size: 6.0pt (8px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-0 > .card-top > .card-number"
+          ],
+          "html": "<span class=\"card-number\">01 / 04</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #c1c9bd, background color: #fffefa, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-0 > .card-meta > span:nth-child(1)"
+          ],
+          "html": "<span>⌖ 363 m from search centre</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #96a196, background color: #fffefa, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-0 > .card-meta > span:nth-child(3)"
+          ],
+          "html": "<span>Snapshot / no live check</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #96a196, background color: #fffefa, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-0 > .source-foot"
+          ],
+          "html": "<div class=\"source-foot\">Wikidata · CC0 · Q3041915</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.21 (foreground color: #a7b0a5, background color: #fffefa, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-1 > .card-top > .card-tag"
+          ],
+          "html": "<span class=\"card-tag\">SAMPLE ARCHIVE</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.83 (foreground color: #a67850, background color: #fffefa, font size: 6.0pt (8px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-1 > .card-top > .card-number"
+          ],
+          "html": "<span class=\"card-number\">02 / 04</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #c1c9bd, background color: #fffefa, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-1 > p"
+          ],
+          "html": "<p>monument in Chandigarh, India</p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.12 (foreground color: #89948a, background color: #fffefa, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-1 > .card-meta > span:nth-child(1)"
+          ],
+          "html": "<span>⌖ 1031 m from search centre</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #96a196, background color: #fffefa, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-1 > .card-meta > span:nth-child(3)"
+          ],
+          "html": "<span>Snapshot / no live check</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #96a196, background color: #fffefa, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-1 > .source-foot"
+          ],
+          "html": "<div class=\"source-foot\">Wikidata · CC0 · Q16854086</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.21 (foreground color: #a7b0a5, background color: #fffefa, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-2 > .card-top > .card-tag"
+          ],
+          "html": "<span class=\"card-tag\">SAMPLE ARCHIVE</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.83 (foreground color: #a67850, background color: #fffefa, font size: 6.0pt (8px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-2 > .card-top > .card-number"
+          ],
+          "html": "<span class=\"card-number\">03 / 04</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #c1c9bd, background color: #fffefa, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-2 > p"
+          ],
+          "html": "<p>UNESCO World Heritage Site in Chandigarh capital region, India</p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.12 (foreground color: #89948a, background color: #fffefa, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-2 > .card-meta > span:nth-child(1)"
+          ],
+          "html": "<span>⌖ 1137 m from search centre</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #96a196, background color: #fffefa, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-2 > .card-meta > span:nth-child(3)"
+          ],
+          "html": "<span>Snapshot / no live check</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #96a196, background color: #fffefa, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-2 > .source-foot"
+          ],
+          "html": "<div class=\"source-foot\">Wikidata · CC0 · Q25931399</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.21 (foreground color: #a7b0a5, background color: #fffefa, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-3 > .card-top > .card-tag"
+          ],
+          "html": "<span class=\"card-tag\">SAMPLE ARCHIVE</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.83 (foreground color: #a67850, background color: #fffefa, font size: 6.0pt (8px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-3 > .card-top > .card-number"
+          ],
+          "html": "<span class=\"card-number\">04 / 04</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #c1c9bd, background color: #fffefa, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-3 > p"
+          ],
+          "html": "<p>art museum, architecture museum, natural history museum in Chandigarh, India</p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.12 (foreground color: #89948a, background color: #fffefa, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-3 > .card-meta > span:nth-child(1)"
+          ],
+          "html": "<span>⌖ 2161 m from search centre</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #96a196, background color: #fffefa, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-3 > .card-meta > span:nth-child(3)"
+          ],
+          "html": "<span>Snapshot / no live check</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #96a196, background color: #fffefa, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#place-3 > .source-foot"
+          ],
+          "html": "<div class=\"source-foot\">Wikidata · CC0 · Q3112812</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.21 (foreground color: #a7b0a5, background color: #fffefa, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".community-copy > .eyebrow"
+          ],
+          "html": "<div class=\"eyebrow\"><span class=\"eyebrow-line\"></span> A LIVING ARCHIVE</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.04 (foreground color: #9c704b, background color: #f8f7f1, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".community-copy > p"
+          ],
+          "html": "<p>Have a memory tied to one of these places? Add it with a source and your permission. It stays private to this task until a moderator reviews it.</p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.33 (foreground color: #7d8b7f, background color: #f8f7f1, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".community-quote > small"
+          ],
+          "html": "<small>— A NOTE FROM NISHAAN</small>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.92 (foreground color: #a9b2a6, background color: #f1f1e9, font size: 6.0pt (8px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".form-topline > span:nth-child(1)"
+          ],
+          "html": "<span>CONTRIBUTE A FIELDNOTE</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.41 (foreground color: #9baa9b, background color: #fffefa, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#storyForm > label:nth-child(2)"
+          ],
+          "html": "<label>PLACE <select id=\"storyPlace\" required=\"\"><option value=\"\">Run a search to choose a place</option></select></label>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8d988c, background color: #fffefa, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#storyForm > label:nth-child(3)"
+          ],
+          "html": "<label>YOUR MEMORY <textarea id=\"storyText\" rows=\"4\" minlength=\"20\" maxlength=\"800\" placeholder=\"What would you like future visitors to know?\" required=\"\"></textarea></label>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8d988c, background color: #fffefa, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "#storyForm > label:nth-child(4)"
+          ],
+          "html": "<label>SOURCE OR REFERENCE <input id=\"storySource\" type=\"url\" placeholder=\"https://…\" required=\"\"></label>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8d988c, background color: #fffefa, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "label:nth-child(5)"
+          ],
+          "html": "<label>OPTIONAL PHOTO <input id=\"storyPhoto\" type=\"file\" accept=\"image/jpeg,image/png,image/webp\"><small>Stored privately until approved. Your browser resizes it; the server removes JPEG metadata.</small></label>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8d988c, background color: #fffefa, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "label:nth-child(5) > small"
+          ],
+          "html": "<small>Stored privately until approved. Your browser resizes it; the server removes JPEG metadata.</small>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.43 (foreground color: #9ca99b, background color: #fffefa, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".privacy-note"
+          ],
+          "html": "<p class=\"privacy-note\">Please don’t include people’s names, contact details or precise locations. Source URLs are stored, not fetched. Only upload images you may share.</p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.37 (foreground color: #a0aaa0, background color: #fffefa, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".footer-brand > small"
+          ],
+          "html": "<small>STORIES, ROOTED IN PLACE</small>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.71 (foreground color: #8b988a, background color: #f1f4ed, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".footer-inner > p"
+          ],
+          "html": "<p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.71 (foreground color: #8b988a, background color: #f1f4ed, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(2)"
+          ],
+          "html": "<a href=\"https://www.wikidata.org/wiki/Wikidata:Data_access\" target=\"_blank\" rel=\"noopener noreferrer\">Wikidata (CC0)</a>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.71 (foreground color: #8b988a, background color: #f1f4ed, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(3)"
+          ],
+          "html": "<a href=\"https://en.wikipedia.org/wiki/Wikipedia:Copyrights\" target=\"_blank\" rel=\"noopener noreferrer\">Wikipedia contributors, CC BY-SA 4.0</a>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.71 (foreground color: #8b988a, background color: #f1f4ed, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            "a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(4)"
+          ],
+          "html": "<a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap contributors</a>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.71 (foreground color: #8b988a, background color: #f1f4ed, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".footer-inner > a[href$=\"#top\"]"
+          ],
+          "html": "<a href=\"#top\">BACK TO TOP ↑</a>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.71 (foreground color: #8b988a, background color: #f1f4ed, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    }
+  ]
+}

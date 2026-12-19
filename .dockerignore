@@ -1,0 +1,11 @@
+.git
+**/.dart_tool
+**/.serverpod
+**/config/passwords.yaml
+**/node_modules
+**/build
+**/coverage
+.scloud
+node_modules
+docs/evidence/*.mp4
+docs/evidence/*.webm

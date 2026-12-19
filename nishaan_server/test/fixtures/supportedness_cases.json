@@ -1,0 +1,414 @@
+{
+  "description": "Synthetic, hand-labelled policy cases. They test candidate acceptance, not historical truth or real-world prevalence.",
+  "baseCandidate": {
+    "qid": "Q100",
+    "title": "Sample Heritage Place",
+    "description": "public monument and garden in a city",
+    "latitude": 30.75,
+    "longitude": 76.81,
+    "source": "https://www.wikidata.org/wiki/Q100",
+    "sourceMode": "snapshot",
+    "years": [
+      1950
+    ]
+  },
+  "center": {
+    "latitude": 30.75,
+    "longitude": 76.81
+  },
+  "radiusMeters": 5000,
+  "scenarios": [
+    {
+      "id": "P01",
+      "label": "ordinary snapshot",
+      "expectedSupported": true,
+      "patch": {}
+    },
+    {
+      "id": "P02",
+      "label": "surrounding whitespace on title",
+      "expectedSupported": true,
+      "patch": {
+        "title": "  Heritage Place  "
+      }
+    },
+    {
+      "id": "P03",
+      "label": "Unicode title",
+      "expectedSupported": true,
+      "patch": {
+        "title": "ਪੰਜਾਬ ਦੀ ਵਿਰਾਸਤ"
+      }
+    },
+    {
+      "id": "P04",
+      "label": "different valid Wikidata ID",
+      "expectedSupported": true,
+      "patch": {
+        "qid": "Q16854086",
+        "source": "https://www.wikidata.org/wiki/Q16854086"
+      }
+    },
+    {
+      "id": "P05",
+      "label": "within five kilometres",
+      "expectedSupported": true,
+      "patch": {
+        "latitude": 30.79
+      }
+    },
+    {
+      "id": "P06",
+      "label": "southern western hemisphere",
+      "expectedSupported": true,
+      "patch": {
+        "latitude": -33.86,
+        "longitude": -151.21
+      },
+      "center": {
+        "latitude": -33.86,
+        "longitude": -151.21
+      }
+    },
+    {
+      "id": "P07",
+      "label": "equator and prime meridian",
+      "expectedSupported": true,
+      "patch": {
+        "latitude": 0,
+        "longitude": 0
+      },
+      "center": {
+        "latitude": 0,
+        "longitude": 0
+      }
+    },
+    {
+      "id": "P08",
+      "label": "south pole valid coordinate",
+      "expectedSupported": true,
+      "patch": {
+        "latitude": -90,
+        "longitude": 0
+      },
+      "center": {
+        "latitude": -90,
+        "longitude": 0
+      }
+    },
+    {
+      "id": "P09",
+      "label": "north pole valid coordinate",
+      "expectedSupported": true,
+      "patch": {
+        "latitude": 90,
+        "longitude": 0
+      },
+      "center": {
+        "latitude": 90,
+        "longitude": 0
+      }
+    },
+    {
+      "id": "P10",
+      "label": "negative antimeridian",
+      "expectedSupported": true,
+      "patch": {
+        "latitude": 0,
+        "longitude": -180
+      },
+      "center": {
+        "latitude": 0,
+        "longitude": -180
+      }
+    },
+    {
+      "id": "P11",
+      "label": "positive antimeridian",
+      "expectedSupported": true,
+      "patch": {
+        "latitude": 0,
+        "longitude": 180
+      },
+      "center": {
+        "latitude": 0,
+        "longitude": 180
+      }
+    },
+    {
+      "id": "P12",
+      "label": "default snapshot source mode",
+      "expectedSupported": true,
+      "patch": {
+        "sourceMode": null
+      }
+    },
+    {
+      "id": "P13",
+      "label": "no inception date",
+      "expectedSupported": true,
+      "patch": {
+        "years": []
+      }
+    },
+    {
+      "id": "P14",
+      "label": "conflicting dates remain unattributed to a single year",
+      "expectedSupported": true,
+      "patch": {
+        "years": [
+          1940,
+          1950
+        ]
+      }
+    },
+    {
+      "id": "P15",
+      "label": "future date ignored",
+      "expectedSupported": true,
+      "patch": {
+        "years": [
+          9999
+        ]
+      }
+    },
+    {
+      "id": "P16",
+      "label": "single Wikipedia source explicitly labelled",
+      "expectedSupported": true,
+      "patch": {
+        "sourceMode": "wikipedia_only",
+        "source": "https://en.wikipedia.org/?curid=123"
+      }
+    },
+    {
+      "id": "P17",
+      "label": "two live coordinates agree",
+      "expectedSupported": true,
+      "patch": {
+        "sourceMode": "live",
+        "wikiLatitude": 30.75,
+        "wikiLongitude": 76.81
+      },
+      "requireCrosscheck": true
+    },
+    {
+      "id": "P18",
+      "label": "two live coordinates within tolerance",
+      "expectedSupported": true,
+      "patch": {
+        "sourceMode": "live",
+        "wikiLatitude": 30.751,
+        "wikiLongitude": 76.81
+      },
+      "requireCrosscheck": true
+    },
+    {
+      "id": "P19",
+      "label": "duplicate identical years",
+      "expectedSupported": true,
+      "patch": {
+        "years": [
+          1950,
+          1950
+        ]
+      }
+    },
+    {
+      "id": "P20",
+      "label": "title at the 200 character limit",
+      "expectedSupported": true,
+      "patch": {
+        "title": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      }
+    },
+    {
+      "id": "N01",
+      "label": "missing identifier",
+      "expectedSupported": false,
+      "patch": {
+        "qid": null
+      }
+    },
+    {
+      "id": "N02",
+      "label": "zero identifier",
+      "expectedSupported": false,
+      "patch": {
+        "qid": "Q0",
+        "source": "https://www.wikidata.org/wiki/Q0"
+      }
+    },
+    {
+      "id": "N03",
+      "label": "leading zero identifier",
+      "expectedSupported": false,
+      "patch": {
+        "qid": "Q0100",
+        "source": "https://www.wikidata.org/wiki/Q0100"
+      }
+    },
+    {
+      "id": "N04",
+      "label": "wrong identifier prefix",
+      "expectedSupported": false,
+      "patch": {
+        "qid": "P100",
+        "source": "https://www.wikidata.org/wiki/P100"
+      }
+    },
+    {
+      "id": "N05",
+      "label": "source identity mismatch",
+      "expectedSupported": false,
+      "patch": {
+        "source": "https://www.wikidata.org/wiki/Q999"
+      }
+    },
+    {
+      "id": "N06",
+      "label": "untrusted source hostname",
+      "expectedSupported": false,
+      "patch": {
+        "source": "https://not-wikidata.example/wiki/Q100"
+      }
+    },
+    {
+      "id": "N07",
+      "label": "insecure HTTP source",
+      "expectedSupported": false,
+      "patch": {
+        "source": "http://www.wikidata.org/wiki/Q100"
+      }
+    },
+    {
+      "id": "N08",
+      "label": "source URL with unexpected query",
+      "expectedSupported": false,
+      "patch": {
+        "source": "https://www.wikidata.org/wiki/Q100?next=other"
+      }
+    },
+    {
+      "id": "N09",
+      "label": "empty title",
+      "expectedSupported": false,
+      "patch": {
+        "title": "   "
+      }
+    },
+    {
+      "id": "N10",
+      "label": "title above 200 characters",
+      "expectedSupported": false,
+      "patch": {
+        "title": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      }
+    },
+    {
+      "id": "N11",
+      "label": "missing description",
+      "expectedSupported": false,
+      "patch": {
+        "description": null
+      }
+    },
+    {
+      "id": "N12",
+      "label": "description below minimum length",
+      "expectedSupported": false,
+      "patch": {
+        "description": "art"
+      }
+    },
+    {
+      "id": "N13",
+      "label": "description above 300 characters",
+      "expectedSupported": false,
+      "patch": {
+        "description": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    },
+    {
+      "id": "N14",
+      "label": "latitude outside geographic range",
+      "expectedSupported": false,
+      "patch": {
+        "latitude": 91
+      }
+    },
+    {
+      "id": "N15",
+      "label": "longitude outside geographic range",
+      "expectedSupported": false,
+      "patch": {
+        "longitude": -181
+      }
+    },
+    {
+      "id": "N16",
+      "label": "place outside requested radius",
+      "expectedSupported": false,
+      "patch": {
+        "latitude": 31.1
+      }
+    },
+    {
+      "id": "N17",
+      "label": "missing required second coordinate",
+      "expectedSupported": false,
+      "patch": {
+        "sourceMode": "live"
+      },
+      "requireCrosscheck": true
+    },
+    {
+      "id": "N18",
+      "label": "two coordinates disagree by over 750 metres",
+      "expectedSupported": false,
+      "patch": {
+        "sourceMode": "live",
+        "wikiLatitude": 30.77,
+        "wikiLongitude": 76.81
+      },
+      "requireCrosscheck": true
+    },
+    {
+      "id": "N19",
+      "label": "second latitude outside range",
+      "expectedSupported": false,
+      "patch": {
+        "sourceMode": "live",
+        "wikiLatitude": 91,
+        "wikiLongitude": 76.81
+      },
+      "requireCrosscheck": true
+    },
+    {
+      "id": "N20",
+      "label": "Wikipedia page URL is not canonical",
+      "expectedSupported": false,
+      "patch": {
+        "sourceMode": "wikipedia_only",
+        "source": "https://en.wikipedia.org/?curid=oops"
+      }
+    },
+    {
+      "id": "N21",
+      "label": "unknown source mode",
+      "expectedSupported": false,
+      "patch": {
+        "sourceMode": "invented"
+      }
+    },
+    {
+      "id": "N22",
+      "label": "Wikipedia source linked to wrong host",
+      "expectedSupported": false,
+      "patch": {
+        "sourceMode": "wikipedia_only",
+        "source": "https://fake.wikipedia.org/?curid=123"
+      }
+    }
+  ]
+}

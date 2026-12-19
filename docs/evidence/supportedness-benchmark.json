@@ -1,0 +1,322 @@
+{
+  "runUtc": "2026-12-19T20:04:39.155161Z",
+  "dataset": "42 synthetic single-candidate policy cases, 20 supported and 22 unsupported; not a representative sample.",
+  "metricScope": "Acceptance against predefined policy labels; not historical factual accuracy.",
+  "baselineDefinition": "Return the first candidate without provenance, coordinate or radius checks.",
+  "guardDefinition": "Run Nishaan checkCandidate against the same synthetic candidate and scenario settings.",
+  "n": 42,
+  "baseline": {
+    "tp": 20,
+    "tn": 0,
+    "fp": 22,
+    "fn": 0,
+    "accuracy": 0.47619047619047616,
+    "precision": 0.47619047619047616,
+    "recall": 1.0
+  },
+  "guarded": {
+    "tp": 20,
+    "tn": 22,
+    "fp": 0,
+    "fn": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "scenarios": [
+    {
+      "id": "P01",
+      "label": "ordinary snapshot",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P02",
+      "label": "surrounding whitespace on title",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P03",
+      "label": "Unicode title",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P04",
+      "label": "different valid Wikidata ID",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P05",
+      "label": "within five kilometres",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P06",
+      "label": "southern western hemisphere",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P07",
+      "label": "equator and prime meridian",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P08",
+      "label": "south pole valid coordinate",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P09",
+      "label": "north pole valid coordinate",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P10",
+      "label": "negative antimeridian",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P11",
+      "label": "positive antimeridian",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P12",
+      "label": "default snapshot source mode",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P13",
+      "label": "no inception date",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P14",
+      "label": "conflicting dates remain unattributed to a single year",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P15",
+      "label": "future date ignored",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P16",
+      "label": "single Wikipedia source explicitly labelled",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P17",
+      "label": "two live coordinates agree",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P18",
+      "label": "two live coordinates within tolerance",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P19",
+      "label": "duplicate identical years",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "P20",
+      "label": "title at the 200 character limit",
+      "expectedSupported": true,
+      "baselineAccepted": true,
+      "guardedAccepted": true
+    },
+    {
+      "id": "N01",
+      "label": "missing identifier",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N02",
+      "label": "zero identifier",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N03",
+      "label": "leading zero identifier",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N04",
+      "label": "wrong identifier prefix",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N05",
+      "label": "source identity mismatch",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N06",
+      "label": "untrusted source hostname",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N07",
+      "label": "insecure HTTP source",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N08",
+      "label": "source URL with unexpected query",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N09",
+      "label": "empty title",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N10",
+      "label": "title above 200 characters",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N11",
+      "label": "missing description",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N12",
+      "label": "description below minimum length",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N13",
+      "label": "description above 300 characters",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N14",
+      "label": "latitude outside geographic range",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N15",
+      "label": "longitude outside geographic range",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N16",
+      "label": "place outside requested radius",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N17",
+      "label": "missing required second coordinate",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N18",
+      "label": "two coordinates disagree by over 750 metres",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N19",
+      "label": "second latitude outside range",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N20",
+      "label": "Wikipedia page URL is not canonical",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N21",
+      "label": "unknown source mode",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    },
+    {
+      "id": "N22",
+      "label": "Wikipedia source linked to wrong host",
+      "expectedSupported": false,
+      "baselineAccepted": true,
+      "guardedAccepted": false
+    }
+  ]
+}

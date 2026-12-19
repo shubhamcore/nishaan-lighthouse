@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ed">
+  <meta name="description" content="Nishaan helps you discover the stories of a place, with sources and a human in the loop.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob: https://tile.openstreetmap.org; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; media-src 'self' blob:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Nishaan — Every place has a story</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/vendor/leaflet/leaflet.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav-shell">
+    <a class="brand" href="#top" aria-label="Nishaan home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 5 34 13v14L20 35 6 27V13z"/><path d="M13 25V15l14 10V15"/></svg></span>
+      <span><strong>nishaan</strong><small>stories, rooted in place</small></span>
+    </a>
+    <nav class="top-links" aria-label="Main navigation"><a href="#how">The idea</a><a href="#explore">Explore</a><a href="#community">Community</a></nav>
+    <a class="nav-cta" href="#explore">Start exploring <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero section-width" id="top">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="eyebrow-line"></span> A MORE THOUGHTFUL WAY TO WANDER</div>
+      <h1>Every place<br>has a <em>story.</em></h1>
+      <p class="hero-description">The corners we pass every day hold more than we know. Discover their stories—with a little help from an agent that shows its sources.</p>
+      <div class="hero-actions"><a class="button dark" href="#explore">Explore a place <span aria-hidden="true">↗</span></a><button class="text-button" id="sampleHero" type="button"><span class="play-icon" aria-hidden="true">▶</span> Try the sample</button></div>
+      <div class="hero-foot"><span class="tiny-stars" aria-hidden="true">✳</span><span>Curious by nature.<br><strong>Careful with the facts.</strong></span><span class="hero-rule"></span><span>BUILT FOR<br><strong>THE CURIOUS</strong></span></div>
+    </div>
+    <div class="hero-art">
+      <img src="/assets/heritage-illustration.jpg" alt="Conceptual illustration of a heritage pavilion and modern buildings at golden hour">
+      <div class="art-top"><span>THE WORLD AROUND YOU</span><span>✳ &nbsp; N° 001</span></div>
+      <div class="art-caption"><span class="pin-circle" aria-hidden="true">⌖</span><span><strong>Look a little closer.</strong><small>There’s more to this place.</small></span><span class="art-arrow" aria-hidden="true">↗</span></div>
+      <span class="art-label">ILLUSTRATION · NOT A REAL PLACE</span>
+    </div>
+  </section>
+
+  <section class="principles" id="how" aria-label="Our approach">
+    <div class="section-width principles-inner" role="region" aria-label="Approach highlights, scroll for more" tabindex="0">
+      <div><span class="principle-icon">✳</span><span><strong>Rooted in place</strong><small>Discover what’s around you</small></span></div>
+      <div><span class="principle-icon">⌘</span><span><strong>Sources in sight</strong><small>Trace every research card</small></span></div>
+      <div><span class="principle-icon">♡</span><span><strong>People before automation</strong><small>You decide what gets shared</small></span></div>
+      <div class="powered">BUILT ON<br><strong>SERVERPOD + POSTGRESQL</strong></div>
+    </div>
+  </section>
+
+  <section id="explore" class="section-width explore-section">
+    <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> THE DISCOVERY DESK</div><h2>Where shall we <em>begin?</em></h2><p>Give Nishaan a place and an intention. Follow each step as it searches, checks and prepares your fieldnotes.</p></div><span class="section-number">01 / EXPLORE</span></div>
+    <form id="researchForm" class="research-form">
+      <div class="form-grid">
+        <label class="input-group"><span>STARTING PLACE</span><select id="region" name="region"><option value="chandigarh">Chandigarh · Capitol area</option><option value="ludhiana">Ludhiana · city centre</option><option value="amritsar">Amritsar · old city</option><option value="delhi">New Delhi · India Gate</option><option value="custom">Custom coordinates</option></select></label>
+        <label class="input-group goal-group"><span>WHAT ARE YOU CURIOUS ABOUT?</span><input id="goal" name="goal" minlength="5" maxlength="200" value="Find overlooked architecture and public art" required></label>
+        <label class="input-group radius-group"><span>SEARCH RADIUS</span><select id="radius"><option value="2000">2 km</option><option value="5000" selected>5 km</option><option value="10000">10 km</option></select></label>
+        <button class="button dark run-button" type="submit" id="runButton">Start the agent <span aria-hidden="true">↗</span></button>
+      </div>
+      <div id="customFields" class="custom-fields" hidden><label>Latitude <input id="latitude" type="number" step="any" min="-90" max="90" placeholder="e.g. 30.75"></label><label>Longitude <input id="longitude" type="number" step="any" min="-180" max="180" placeholder="e.g. 76.81"></label><small>Search centres are rounded to two decimals before being saved.</small></div>
+      <div class="form-options">
+        <label class="check"><input type="checkbox" id="useAi"><span>Use live AI research</span></label><span class="option-note">Optional. Your goal is sent to the configured AI provider. Keep personal information out of the goal.</span>
+        <label class="check"><input type="checkbox" id="sampleMode"><span>Use sample archive</span></label>
+        <label class="check"><input type="checkbox" id="simulateFailure"><span>Simulate source outage</span></label>
+      </div>
+      <div class="form-note"><span class="status-dot"></span> Live sources include Wikipedia, Wikidata and the UNESCO World Heritage register. <span id="formError" class="form-error" role="alert"></span></div>
+      <details class="data-note"><summary>What data is used?</summary><p>Your goal and approximate search centre are stored on this server. Live search sends the centre to Wikimedia; map tiles are requested from OpenStreetMap. Enabling the optional AI planner sends your goal to the configured AI gateway (Kilo by default) and potentially its upstream model provider. Do not enter personal information. Device proximity stays in your browser.</p></details>
+    </form>
+  </section>
+
+  <section class="section-width workbench" id="workbench">
+    <aside class="agent-panel" aria-labelledby="agentTitle">
+      <div class="panel-header"><div><span class="panel-kicker">YOUR RESEARCH COMPANION</span><h3 id="agentTitle">The agent at work<span class="period">.</span></h3></div><span class="agent-glyph" aria-hidden="true">✳</span></div>
+      <p class="agent-intro">A transparent trail from question to fieldnote. No hidden leaps.</p>
+      <div class="agent-state"><span class="status-dot" id="agentDot"></span><span id="agentStatus">Ready when you are</span><span class="agent-step" id="agentStep">—</span></div>
+      <div id="timeline" class="timeline" aria-live="polite"><div class="timeline-empty"><span class="empty-orbit">✺</span><p>Your agent’s activity will appear here once you start a search.</p></div></div>
+      <div class="agent-bottom"><span>✧</span><span>Designed to pause before sharing.<br><strong>You’re always in control.</strong></span></div>
+    </aside>
+    <div class="results-panel">
+      <div class="results-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> FIELDNOTES</div><h2 id="resultsTitle">A glimpse of the <em>archive.</em></h2><p id="resultsSubtitle">Sample records to get you started—not the result of an agent run.</p></div><span class="count-chip" id="resultCount">SAMPLE DATA</span></div>
+      <div class="map-wrap"><div id="map" role="region" aria-label="Map of discovered places"></div><div class="map-tag"><span class="status-dot"></span><span id="mapLabel">CHANDIGARH · SAMPLE ARCHIVE</span></div><div class="map-fallback" id="mapFallback" hidden>Some map tiles could not load. Places remain accessible in the list below.</div></div>
+      <div class="map-under"><span>⌖ &nbsp; <span id="mapHint">Select a marker or a fieldnote to explore.</span></span><span class="map-buttons"><button type="button" id="collectionButton" class="under-button">▤ &nbsp; Shared archive</button><button type="button" id="locationButton" class="under-button">◎ &nbsp; Check proximity</button></span></div>
+      <div id="arrivalBanner" class="arrival-banner" role="status" hidden></div>
+      <div id="results" class="cards" aria-live="polite"></div>
+      <div id="approvalBox" class="approval-box" hidden><div><span class="approval-icon">✓</span><div><strong>Ready for your review</strong><p>Check the sources, then approve. The agent will save and read the records back.</p></div></div><button class="button dark" type="button" id="approveButton">Approve &amp; save <span aria-hidden="true">↗</span></button></div>
+      <div id="saveMessage" class="save-message" role="status" hidden></div>
+    </div>
+  </section>
+
+  <section class="community section-width" id="community">
+    <div class="community-copy"><div class="eyebrow"><span class="eyebrow-line"></span> A LIVING ARCHIVE</div><h2>History belongs<br>to <em>all of us.</em></h2><p>Have a memory tied to one of these places? Add it with a source and your permission. It stays private to this task until a moderator reviews it.</p><div class="community-quote">“A place becomes a story when someone remembers.”<small>— A NOTE FROM NISHAAN</small></div></div>
+    <form id="storyForm" class="story-form">
+      <div class="form-topline"><span>CONTRIBUTE A FIELDNOTE</span><span>✳</span></div>
+      <label>PLACE <select id="storyPlace" required><option value="">Run a search to choose a place</option></select></label>
+      <label>YOUR MEMORY <textarea id="storyText" rows="4" minlength="20" maxlength="800" placeholder="What would you like future visitors to know?" required></textarea></label>
+      <label>SOURCE OR REFERENCE <input id="storySource" type="url" placeholder="https://…" required></label>
+      <label>OPTIONAL PHOTO <input id="storyPhoto" type="file" accept="image/jpeg,image/png,image/webp"><small>Stored privately until approved. Your browser resizes it; the server removes JPEG metadata.</small></label>
+      <label id="photoAltWrap" hidden>PHOTO DESCRIPTION <input id="photoAlt" maxlength="120" minlength="3" placeholder="Describe the photo for readers"></label>
+      <fieldset class="voice-fieldset"><legend>OPTIONAL VOICE NOTE</legend>
+        <p>Record up to 10 seconds, or attach a mono 8 kHz, 16-bit PCM WAV. Microphone access is requested only when you start recording. Audio and its transcript stay private until approval.</p>
+        <div class="voice-buttons"><button type="button" class="button outline" id="recordAudio">Start recording</button><button type="button" class="button outline" id="clearAudio" hidden>Remove voice note</button></div>
+        <label>OR ATTACH A WAV <input id="storyAudio" type="file" accept="audio/wav,audio/x-wav,.wav"></label>
+        <audio id="audioPreview" controls preload="none" aria-label="Preview your voice note" hidden></audio>
+        <label id="audioTranscriptWrap" hidden>VOICE NOTE TRANSCRIPT <textarea id="audioTranscript" rows="3" minlength="3" maxlength="800" placeholder="Transcribe everything spoken in the voice note"></textarea><small>A transcript makes the recording accessible. Please do not include private details.</small></label>
+        <p id="audioStatus" role="status" aria-live="polite"></p>
+      </fieldset>
+      <label class="check story-consent"><input id="storyConsent" type="checkbox" required><span>I have permission to share this story, source, any photo and any voice note.</span></label>
+      <button class="button dark" type="submit">Send for review <span aria-hidden="true">↗</span></button><p class="privacy-note">Please don’t include people’s names, contact details or precise locations. Source URLs are stored, not fetched. Only include photos and audio you may share; spoken content is not anonymised.</p>
+      <p id="storyMessage" class="story-message" role="status"></p><div id="yourContributions" class="your-contributions" aria-live="polite"></div>
+    </form>
+  </section>
+  <section class="section-width moderation-section"><details><summary>For moderators <span>+</span></summary><div class="moderation-inner"><p>Review consent, the memory, and the submitted link before publishing. Only mark the source checked after inspecting its relevance to the place.</p><label>Curator key <input type="password" id="curatorKey" autocomplete="off"></label><button type="button" class="button outline" id="loadModeration">Load pending stories</button><div id="moderationList"></div></div></details></section>
+  <section class="closing"><div class="section-width closing-inner"><div><div class="eyebrow"><span class="eyebrow-line"></span> KEEP LOOKING CLOSER</div><h2>There’s more to<br><em>everywhere.</em></h2><p>Start with a place. Leave with a new perspective.</p></div><a class="button light" href="#explore">Find a story <span>↗</span></a></div></section>
+</main>
+<footer class="footer"><div class="section-width footer-inner"><div class="footer-brand"><strong>nishaan<span>✳</span></strong><small>STORIES, ROOTED IN PLACE</small></div><p>Built for the LightHouse × Serverpod hackathon.<br>Place data: <a href="https://www.wikidata.org/wiki/Wikidata:Data_access" target="_blank" rel="noopener noreferrer">Wikidata (CC0)</a> · Live Wikipedia descriptions: <a href="https://en.wikipedia.org/wiki/Wikipedia:Copyrights" target="_blank" rel="noopener noreferrer">Wikipedia contributors, CC BY-SA 4.0</a> · Map: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>.</p><a href="#top">BACK TO TOP ↑</a></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

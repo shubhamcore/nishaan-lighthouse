@@ -1,0 +1,13 @@
+/config/
+/.serverpod/
+/.dart_tool/
+/build/
+/coverage/
+/test/
+/tool/
+*.db
+*.sqlite*
+*.dump
+*.pem
+*.key
+!/data/release-commit.txt

@@ -1,0 +1,35 @@
+# Files and directories created by pub
+.dart_tool/
+.packages
+
+# Pubspec overrides
+pubspec_overrides.yaml
+
+# Agents
+.dart_skills/
+.agents/
+.claude/
+.gemini/
+.cursor/
+.vscode/mcp.json
+.codex/
+.mcp.json
+
+# Serverpod Cloud CLI
+.scloud/
+
+# Local JavaScript dependencies and generated Python artifacts
+node_modules/
+**/__pycache__/
+*.py[cod]
+.DS_Store
+
+# Credentials and local runtime data
+.env
+.env.*
+*.pem
+*.key
+*.db
+*.sqlite*
+*.dump
+/nishaan_server/data/release-commit.txt

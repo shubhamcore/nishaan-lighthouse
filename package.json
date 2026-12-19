@@ -1,0 +1,14 @@
+{
+  "name": "nishaan-browser-checks",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Browser smoke checks for the Serverpod-powered Nishaan prototype",
+  "scripts": {
+    "test:browser": "node tools/browser_smoke.cjs",
+    "test:a11y": "node tools/accessibility_audit.cjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "playwright": "1.56.1"
+  }
+}

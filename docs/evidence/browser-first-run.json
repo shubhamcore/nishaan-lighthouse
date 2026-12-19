@@ -1,0 +1,72 @@
+{
+  "started": "2026-12-19T20:02:44.464Z",
+  "finished": "2026-12-19T20:03:15.176Z",
+  "base": "http://127.0.0.1:8082",
+  "results": [
+    {
+      "name": "Site serves HTML",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Initial sample is clearly labelled and has cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Map renders markers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Sample run pauses for approval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Agent history records sample tool use",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Sample results are not represented as live",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Nothing from this task was shared before approval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Approval performs database read-back",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Approved source cards appear in the shared archive",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Simulated arrival is explicitly labelled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Opt-in proximity works with an emulated browser location",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Proximity checking can be stopped",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Uncaught test error",
+      "pass": false,
+      "detail": "TimeoutError: page.waitForFunction: Timeout 25000ms exceeded."
+    }
+  ]
+}

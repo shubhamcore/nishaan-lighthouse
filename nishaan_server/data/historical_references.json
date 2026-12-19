@@ -1,0 +1,43 @@
+[
+  {
+    "key": "H-delhi-jantar",
+    "title": "Jantar Mantar, New Delhi",
+    "aliases": ["Jantar Mantar"],
+    "latitude": 28.627172,
+    "longitude": 77.216464,
+    "description": "An astronomical observatory commissioned by Maharaja Jai Singh II.",
+    "qid": "Q2045115",
+    "claims": [
+      {
+        "label": "Construction year",
+        "status": "conflicting",
+        "scope": "The Archaeological Survey inventory records two historical attributions. India’s tourism ministry gives 1724. The 1710 account remains a reported historical attribution.",
+        "citations": [
+          {"publisher": "ASI inventory, citing Pandit Gokal Chand", "url": "https://ignca.gov.in/Asi_data/87960.pdf#page=49", "quality": "archived institutional inventory", "value": 1710},
+          {"publisher": "ASI inventory, citing Sir Sayyid Ahmad Khan", "url": "https://ignca.gov.in/Asi_data/87960.pdf#page=49", "quality": "archived institutional inventory", "value": 1724},
+          {"publisher": "Incredible India, Ministry of Tourism", "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/delhi/jantar-mantar.html", "quality": "institutional tourism profile", "value": 1724}
+        ]
+      }
+    ]
+  },
+  {
+    "key": "H-chandigarh-rock",
+    "title": "Rock Garden of Chandigarh",
+    "aliases": ["Rock Garden of Chandigarh", "Rock Garden, Chandigarh", "Rock Garden"],
+    "latitude": 30.752,
+    "longitude": 76.807,
+    "description": "Nek Chand’s sculpture garden and folk-art environment.",
+    "qid": "Q3041915",
+    "claims": [
+      {
+        "label": "Public opening year",
+        "status": "attributed",
+        "scope": "The public opening follows the garden’s earlier construction.",
+        "citations": [
+          {"publisher": "Nek Chand Foundation", "url": "https://nekchand.org/about-nek-chand/", "quality": "foundation account", "value": 1976},
+          {"publisher": "Incredible India, Ministry of Tourism", "url": "https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/rock-garden", "quality": "institutional tourism profile", "value": 1976}
+        ]
+      }
+    ]
+  }
+]

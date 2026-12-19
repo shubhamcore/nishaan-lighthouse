@@ -1,0 +1,58 @@
+name: Deploy to Serverpod Cloud
+
+# Optional, untested manual deploy workflow. Review billing and Cloud config
+# before running it from the Actions tab. One-time setup:
+#
+#   1. In nishaan_server, run `serverpod cloud launch` and commit the
+#      scloud.yaml it creates.
+#   2. Run `serverpod cloud auth create-token` and add the token as a
+#      repository secret named SERVERPOD_CLOUD_TOKEN. Tokens expire after 30
+#      days without use unless created with `--no-idle-ttl`.
+#   3. Run this workflow manually only after testing Cloud deployment.
+#
+# https://docs.serverpod.dev/cloud/guides/deploy-from-ci-with-github-actions
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Queue deploys instead of running two at once.
+concurrency:
+  group: serverpod-cloud-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      VERSION: '4.2.0'
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.3'
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      # If scloud.yaml uses a code-generation hook it needs the CLI on PATH.
+      - name: Install Serverpod CLI
+        run: |
+          dart install serverpod_cli@$VERSION
+          # `dart install` puts executables in the Dart data home, which is not
+          # on the PATH of a GitHub runner.
+          echo "${XDG_STATE_HOME:-$HOME/.local/state}/Dart/install/bin" >> "$GITHUB_PATH"
+
+      - name: Stamp clean checkout before packaging
+        run: |
+          test -z "$(git status --porcelain)"
+          git rev-parse HEAD > nishaan_server/data/release-commit.txt
+
+      - uses: serverpod/serverpod_cloud_deploy@v1
+        with:
+          token: ${{secrets.SERVERPOD_CLOUD_TOKEN}}
+          project_dir: nishaan_server

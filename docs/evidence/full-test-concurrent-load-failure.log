@@ -1,0 +1,242 @@
+Running build hooks...
+00:00 +0: loading test/integration/greeting_endpoint_test.dart
+00:00 +0: test/integration/greeting_endpoint_test.dart: Given Greeting endpoint (setUpAll)
+01:05 +0 -1: test/integration/greeting_endpoint_test.dart: Given Greeting endpoint (setUpAll) [E]
+  TimeoutException: Failed to acquire pool lock.
+  package:postgres/src/utils/package_pool_ext.dart 59:7                             PackagePoolExt.requestWithTimeout
+  ===== asynchronous gap ===========================
+  package:postgres/src/pool/pool_impl.dart 180:22                                   PoolImplementation.withConnection
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/database_connection.dart 685:20  PostgresDatabaseConnection._query
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/database_connection.dart 651:18  PostgresDatabaseConnection.query
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/postgres_analyzer.dart 282:23    PostgresDatabaseAnalyzer.getForeignKeyDefinitions
+  
+  TimeoutException: Failed to acquire pool lock.
+  package:postgres/src/utils/package_pool_ext.dart 59:7                             PackagePoolExt.requestWithTimeout
+  ===== asynchronous gap ===========================
+  package:postgres/src/pool/pool_impl.dart 180:22                                   PoolImplementation.withConnection
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/database_connection.dart 685:20  PostgresDatabaseConnection._query
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/database_connection.dart 651:18  PostgresDatabaseConnection.query
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/postgres_analyzer.dart 128:23    PostgresDatabaseAnalyzer.getIndexDefinitions
+  
+  TimeoutException: Failed to acquire pool lock.
+  package:postgres/src/utils/package_pool_ext.dart 59:7                             PackagePoolExt.requestWithTimeout
+  ===== asynchronous gap ===========================
+  package:postgres/src/pool/pool_impl.dart 180:22                                   PoolImplementation.withConnection
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/database_connection.dart 685:20  PostgresDatabaseConnection._query
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/database_connection.dart 651:18  PostgresDatabaseConnection.query
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/postgres_analyzer.dart 282:23    PostgresDatabaseAnalyzer.getForeignKeyDefinitions
+  
+  TimeoutException: Failed to acquire pool lock.
+  package:postgres/src/utils/package_pool_ext.dart 59:7                             PackagePoolExt.requestWithTimeout
+  ===== asynchronous gap ===========================
+  package:postgres/src/pool/pool_impl.dart 180:22                                   PoolImplementation.withConnection
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/database_connection.dart 685:20  PostgresDatabaseConnection._query
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/database_connection.dart 651:18  PostgresDatabaseConnection.query
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/postgres_analyzer.dart 128:23    PostgresDatabaseAnalyzer.getIndexDefinitions
+  
+  TimeoutException: Failed to acquire pool lock.
+  package:postgres/src/utils/package_pool_ext.dart 59:7                             PackagePoolExt.requestWithTimeout
+  ===== asynchronous gap ===========================
+  package:postgres/src/pool/pool_impl.dart 180:22                                   PoolImplementation.withConnection
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/database_connection.dart 685:20  PostgresDatabaseConnection._query
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/database_connection.dart 651:18  PostgresDatabaseConnection.query
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/postgres_analyzer.dart 282:23    PostgresDatabaseAnalyzer.getForeignKeyDefinitions
+  
+  TimeoutException: Failed to acquire pool lock.
+  package:postgres/src/utils/package_pool_ext.dart 59:7                             PackagePoolExt.requestWithTimeout
+  ===== asynchronous gap ===========================
+  package:postgres/src/pool/pool_impl.dart 180:22                                   PoolImplementation.withConnection
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/database_connection.dart 685:20  PostgresDatabaseConnection._query
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/database_connection.dart 651:18  PostgresDatabaseConnection.query
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/postgres_analyzer.dart 128:23    PostgresDatabaseAnalyzer.getIndexDefinitions
+  
+  TimeoutException: Failed to acquire pool lock.
+  package:postgres/src/utils/package_pool_ext.dart 59:7                             PackagePoolExt.requestWithTimeout
+  ===== asynchronous gap ===========================
+  package:postgres/src/utils/package_pool_ext.dart 70:22                            PackagePoolExt.withRequestTimeout
+  ===== asynchronous gap ===========================
+  package:postgres/src/pool/pool_impl.dart 284:12                                   PoolImplementation._selectOrCreate
+  ===== asynchronous gap ===========================
+  package:postgres/src/pool/pool_impl.dart 193:20                                   PoolImplementation.withConnection
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/database_connection.dart 685:20  PostgresDatabaseConnection._query
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/database_connection.dart 651:18  PostgresDatabaseConnection.query
+  ===== asynchronous gap ===========================
+  package:serverpod_database/src/adapters/postgres/postgres_analyzer.dart 128:23    PostgresDatabaseAnalyzer.getIndexDefinitions
+  
+ERROR: Failed to apply database migrations.
+TimeoutException: Failed to acquire pool lock.
+#0      PackagePoolExt.requestWithTimeout (package:postgres/src/utils/package_pool_ext.dart:59:7)
+<asynchronous suspension>
+#1      PoolImplementation.withConnection (package:postgres/src/pool/pool_impl.dart:180:22)
+<asynchronous suspension>
+#2      PostgresDatabaseConnection._query (package:serverpod_database/src/adapters/postgres/database_connection.dart:685:20)
+<asynchronous suspension>
+#3      PostgresDatabaseConnection.query (package:serverpod_database/src/adapters/postgres/database_connection.dart:651:18)
+<asynchronous suspension>
+#4      PostgresDatabaseAnalyzer.getColumnDefinitions (package:serverpod_database/src/adapters/postgres/postgres_analyzer.dart:81:23)
+<asynchronous suspension>
+#5      PostgresDatabaseAnalyzer.getTableDefinitions.<anonymous closure> (package:serverpod_database/src/adapters/postgres/postgres_analyzer.dart:64:20)
+<asynchronous suspension>
+#6      Future.wait.<anonymous closure> (dart:async/future.dart:567:21)
+<asynchronous suspension>
+#7      PostgresDatabaseAnalyzer.getTableDefinitions (package:serverpod_database/src/adapters/postgres/postgres_analyzer.dart:41:12)
+<asynchronous suspension>
+#8      DatabaseAnalyzer.analyze (package:serverpod_database/src/interface/analyzer.dart:23:15)
+<asynchronous suspension>
+#9      MigrationManager.verifyDatabaseIntegrity (package:serverpod_database/src/migrations/migration_manager.dart:349:24)
+<asynchronous suspension>
+#10     applyMigrationsAndVerify (package:serverpod_database/src/migrations/apply_migrations.dart:54:7)
+<asynchronous suspension>
+#11     Serverpod._applyMigrations (package:serverpod/src/server/serverpod.dart:1005:16)
+<asynchronous suspension>
+#12     Serverpod._unguardedStart (package:serverpod/src/server/serverpod.dart:846:7)
+<asynchronous suspension>
+#13     Serverpod.start (package:serverpod/src/server/serverpod.dart:809:7)
+<asynchronous suspension>
+#14     TestServerpod.start.<anonymous closure> (package:serverpod_test/src/test_serverpod.dart:271:11)
+<asynchronous suspension>
+#15     TestServerpod._withOutputMode (package:serverpod_test/src/test_serverpod.dart:229:16)
+<asynchronous suspension>
+#16     TestServerpod.start (package:serverpod_test/src/test_serverpod.dart:249:7)
+<asynchronous suspension>
+#17     Future.timeout.<anonymous closure> (dart:async/future_impl.dart:1074:7)
+<asynchronous suspension>
+#18     buildWithServerpod.<anonymous closure>.<anonymous closure>.<anonymous closure> (package:serverpod_test/src/with_serverpod.dart:148:13)
+<asynchronous suspension>
+#19     Future._kTrue (dart:async/future.dart:702:3)
+<asynchronous suspension>
+#20     Zone.bindUnaryCallbackGuarded.<anonymous closure> (dart:async/zone.dart:620:12)
+<asynchronous suspension>
+
+01:18 +0 -1: test/integration/greeting_endpoint_test.dart: Given Greeting endpoint (tearDownAll)
+01:23 +0 -1: loading test/unit/agent_policy_test.dart
+01:24 +0 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P01 ordinary snapshot
+01:24 +1 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P02 surrounding whitespace on title
+01:24 +2 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P03 Unicode title
+01:24 +3 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P04 different valid Wikidata ID
+01:24 +4 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P05 within five kilometres
+01:24 +5 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P06 southern western hemisphere
+01:24 +6 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P07 equator and prime meridian
+01:24 +7 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P08 south pole valid coordinate
+01:24 +8 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P09 north pole valid coordinate
+01:24 +9 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P10 negative antimeridian
+01:24 +10 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P11 positive antimeridian
+01:24 +11 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P12 default snapshot source mode
+01:24 +12 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P13 no inception date
+01:24 +13 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P14 conflicting dates remain unattributed to a single year
+01:24 +14 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P15 future date ignored
+01:24 +15 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P16 single Wikipedia source explicitly labelled
+01:24 +16 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P17 two live coordinates agree
+01:24 +17 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P18 two live coordinates within tolerance
+01:24 +18 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P19 duplicate identical years
+01:24 +19 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P20 title at the 200 character limit
+01:24 +20 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N01 missing identifier
+01:24 +21 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N02 zero identifier
+01:24 +22 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N03 leading zero identifier
+01:24 +23 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N04 wrong identifier prefix
+01:24 +24 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N05 source identity mismatch
+01:24 +25 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N06 untrusted source hostname
+01:24 +26 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N07 insecure HTTP source
+01:24 +27 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N08 source URL with unexpected query
+01:24 +28 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N09 empty title
+01:24 +29 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N10 title above 200 characters
+01:24 +30 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N11 missing description
+01:24 +31 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N12 description below minimum length
+01:24 +32 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N13 description above 300 characters
+01:24 +33 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N14 latitude outside geographic range
+01:24 +34 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N15 longitude outside geographic range
+01:24 +35 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N16 place outside requested radius
+01:24 +36 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N17 missing required second coordinate
+01:24 +37 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N18 two coordinates disagree by over 750 metres
+01:24 +38 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N19 second latitude outside range
+01:24 +39 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N20 Wikipedia page URL is not canonical
+01:24 +40 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N21 unknown source mode
+01:24 +41 -1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N22 Wikipedia source linked to wrong host
+01:24 +42 -1: test/unit/agent_policy_test.dart: input policy preset accepted
+01:24 +43 -1: test/unit/agent_policy_test.dart: input policy custom centre rounded before persistence
+01:24 +44 -1: test/unit/agent_policy_test.dart: input policy goal too short
+01:24 +45 -1: test/unit/agent_policy_test.dart: input policy goal too long
+01:24 +46 -1: test/unit/agent_policy_test.dart: input policy non-text goal
+01:24 +47 -1: test/unit/agent_policy_test.dart: input policy unknown region
+01:24 +48 -1: test/unit/agent_policy_test.dart: input policy unknown mode
+01:24 +49 -1: test/unit/agent_policy_test.dart: input policy radius too small
+01:24 +50 -1: test/unit/agent_policy_test.dart: input policy radius too large
+01:24 +51 -1: test/unit/agent_policy_test.dart: input policy fractional radius
+01:24 +52 -1: test/unit/agent_policy_test.dart: input policy missing AI consent
+01:24 +53 -1: test/unit/agent_policy_test.dart: input policy missing simulation flag
+01:24 +54 -1: test/unit/agent_policy_test.dart: input policy latitude out of bounds
+01:24 +55 -1: test/unit/agent_policy_test.dart: input policy longitude out of bounds
+01:24 +56 -1: test/unit/agent_policy_test.dart: input policy nonfinite latitude
+01:24 +57 -1: test/unit/agent_policy_test.dart: input policy missing custom longitude
+01:24 +58 -1: test/unit/agent_policy_test.dart: input policy control characters removed
+01:24 +59 -1: test/unit/agent_policy_test.dart: input policy distance wraps correctly across antimeridian
+01:24 +60 -1: test/unit/agent_policy_test.dart: input policy local planner chooses a supported focus
+01:24 +61 -1: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://www.wikidata.org/wiki/Q100 → true
+01:24 +62 -1: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) http://www.wikidata.org/wiki/Q100 → false
+01:24 +63 -1: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) javascript:alert(1) → false
+01:24 +64 -1: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://127.0.0.1/admin → false
+01:24 +65 -1: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://192.168.1.1/ → false
+01:24 +66 -1: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://my-router.local/ → false
+01:24 +67 -1: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://name.internal/ → false
+01:24 +68 -1: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://user:pass@example.com/ → false
+01:24 +69 -1: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://bad..example.com/ → false
+01:24 +70 -1: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://good.example.com/path with spaces → false
+01:24 +71 -1: test/unit/agent_policy_test.dart: planner tool-call boundary valid single allowed tool call
+01:24 +72 -1: test/unit/agent_policy_test.dart: planner tool-call boundary rejects request to publish
+01:24 +73 -1: test/unit/agent_policy_test.dart: planner tool-call boundary rejects extra hidden URL argument
+01:24 +74 -1: test/unit/agent_policy_test.dart: planner tool-call boundary rejects disallowed focus enum
+01:24 +75 -1: test/unit/agent_policy_test.dart: planner tool-call boundary rejects multiple calls
+01:24 +76 -1: test/unit/agent_policy_test.dart: planner tool-call boundary rejects malformed JSON tool arguments
+01:24 +77 -1: test/unit/agent_policy_test.dart: planner tool-call boundary rejects model prose without tool
+01:24 +78 -1: test/unit/agent_policy_test.dart: planner tool-call boundary structured mock request exposes one read-only tool
+01:24 +79 -1: test/unit/agent_policy_test.dart: community image policy JPEG is re-encoded and synthetic EXIF marker removed
+01:24 +80 -1: test/unit/agent_policy_test.dart: community image policy malformed base64 rejected
+01:24 +81 -1: test/unit/agent_policy_test.dart: community image policy non-JPEG bytes rejected
+01:24 +82 -1: test/unit/agent_policy_test.dart: community image policy oversized JPEG payload rejected
+01:24 +83 -1: test/unit/agent_policy_test.dart: community image policy oversized image dimensions rejected
+01:24 +84 -1: test/unit/agent_policy_test.dart: community voice note policy normalizes PCM WAV and removes synthetic metadata
+01:24 +85 -1: test/unit/agent_policy_test.dart: community voice note policy rejects malformed base64
+01:24 +86 -1: test/unit/agent_policy_test.dart: community voice note policy rejects non-WAV bytes
+01:24 +87 -1: test/unit/agent_policy_test.dart: community voice note policy rejects unsupported sample rate
+01:24 +88 -1: test/unit/agent_policy_test.dart: community voice note policy rejects truncated RIFF
+01:24 +89 -1: test/unit/agent_policy_test.dart: community voice note policy rejects audio longer than ten seconds
+01:24 +90 -1: test/unit/agent_policy_test.dart: community voice note policy rejects empty PCM audio
+01:24 +91 -1: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP successful two-source enrichment
+01:24 +92 -1: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP Wikidata maxlag falls back to labelled single Wikipedia source
+01:24 +93 -1: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP HTTP 429 is not retried
+01:24 +94 -1: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP HTTP 503 is not retried
+01:24 +95 -1: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP network error retries once, then stops
+01:25 +96 -1: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP Wikipedia maxlag raises failure
+01:25 +97 -1: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP exhausted budget prevents a network call
+01:25 +98 -1: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP coordinate disagreement suppresses candidate
+01:25 +99 -1: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP date conflicts do not become a single asserted year
+01:25 +100 -1: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP duplicate IDs are returned once and at most four results
+01:25 +101 -1: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP concurrent worker slots are bounded
+01:25 +102 -1: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP local write limiter enforces and resets its window
+01:25 +103 -1: Some tests failed.
+
+Failing tests:
+  test/integration/greeting_endpoint_test.dart: Given Greeting endpoint (setUpAll)
+
+Consider enabling the flag chain-stack-traces to receive more detailed exceptions.
+For example, 'dart test --chain-stack-traces'.

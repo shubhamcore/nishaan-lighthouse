@@ -1,0 +1,179 @@
+{
+  "timeUtc": "2026-12-19T21:10:47.358984+00:00",
+  "provider": "Kilo Gateway; three separate model calls, not human judges",
+  "results": [
+    {
+      "requestedModel": "upstage/solar-mini-4-5-free",
+      "returnedModel": "upstage/solar-mini-4-5-free",
+      "finishReason": "stop",
+      "content": "{\"scores\":{\"problem_impact_25\":18,\"agentic_execution_25\":18,\"engineering_safety_15\":11,\"user_experience_15\":10,\"originality_10\":7,\"demo_submission_10\":0},\"strengths\":[\"Opt-in AI planner is constrained to focus/ordering, with server-side validation and deterministic allowlisted retrieval/checking.\",\"Persistence and API behavior are evidenced by 104/104 Dart tests, 88/88 local API checks, and 32/32 Chromium checks, including read-back from PostgreSQL.\",\"Privacy-oriented handling includes private storage, moderator approval, metadata stripping, withdrawal unpublishing/deleting files, and visible event history.\",\"Responsive browser prototype includes geolocation arrival within 200m, labelled simulated arrival, and browser text-to-speech.\"],\"weaknesses\":[\"No Serverpod Cloud deployment, public GitHub repo, or final submission, so required official deliverables and reproducibility are absent.\",\"No real phone/user test, interviews, field validation, independent historical verification, or live two-source enrichment; read-back verifies persistence, not historical truth.\",\"No production security review, distributed rate limiter, crash-resumable worker, abuse reporting, complete deletion/retention policy, or tested storage-deletion failures; free AI gateway may retain prompts.\",\"Accessibility checks are automated axe scans with incomplete checks per state, not a full audit; synthetic policy benchmark is not representative or factual-accuracy evidence.\"],\"next_steps\":[\"Deploy on Serverpod Cloud and publish an accessible GitHub repo with run instructions, then complete final submission.\",\"Run real user/phone tests and independent historical/source verification, including live two-source enrichment and provider cost/availability checks.\",\"Add production hardening: security review, distributed rate limiting, crash-resumable worker, abuse reporting, complete deletion/retention policy, and deletion-failure tests.\",\"Complete a full accessibility audit and clarify limits around spoken-content anonymization, URL verification, and AI prompt retention.\"],\"eligibility_note\":\"Submission risk is high: the official guide requires Serverpod Cloud and an accessible GitHub repo, but neither is present, and no final submission has occurred. Evidence supports a local prototype and tests only; it does not establish deployability, public reproducibility, production readiness, or historical accuracy.\"}",
+      "parsed": {
+        "scores": {
+          "problem_impact_25": 18,
+          "agentic_execution_25": 18,
+          "engineering_safety_15": 11,
+          "user_experience_15": 10,
+          "originality_10": 7,
+          "demo_submission_10": 0
+        },
+        "strengths": [
+          "Opt-in AI planner is constrained to focus/ordering, with server-side validation and deterministic allowlisted retrieval/checking.",
+          "Persistence and API behavior are evidenced by 104/104 Dart tests, 88/88 local API checks, and 32/32 Chromium checks, including read-back from PostgreSQL.",
+          "Privacy-oriented handling includes private storage, moderator approval, metadata stripping, withdrawal unpublishing/deleting files, and visible event history.",
+          "Responsive browser prototype includes geolocation arrival within 200m, labelled simulated arrival, and browser text-to-speech."
+        ],
+        "weaknesses": [
+          "No Serverpod Cloud deployment, public GitHub repo, or final submission, so required official deliverables and reproducibility are absent.",
+          "No real phone/user test, interviews, field validation, independent historical verification, or live two-source enrichment; read-back verifies persistence, not historical truth.",
+          "No production security review, distributed rate limiter, crash-resumable worker, abuse reporting, complete deletion/retention policy, or tested storage-deletion failures; free AI gateway may retain prompts.",
+          "Accessibility checks are automated axe scans with incomplete checks per state, not a full audit; synthetic policy benchmark is not representative or factual-accuracy evidence."
+        ],
+        "next_steps": [
+          "Deploy on Serverpod Cloud and publish an accessible GitHub repo with run instructions, then complete final submission.",
+          "Run real user/phone tests and independent historical/source verification, including live two-source enrichment and provider cost/availability checks.",
+          "Add production hardening: security review, distributed rate limiting, crash-resumable worker, abuse reporting, complete deletion/retention policy, and deletion-failure tests.",
+          "Complete a full accessibility audit and clarify limits around spoken-content anonymization, URL verification, and AI prompt retention."
+        ],
+        "eligibility_note": "Submission risk is high: the official guide requires Serverpod Cloud and an accessible GitHub repo, but neither is present, and no final submission has occurred. Evidence supports a local prototype and tests only; it does not establish deployability, public reproducibility, production readiness, or historical accuracy."
+      },
+      "usage": {
+        "prompt_tokens": 906,
+        "completion_tokens": 471,
+        "total_tokens": 1377,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000279,
+          "upstream_inference_prompt_cost": 9.06e-05,
+          "upstream_inference_completions_cost": 0.0001884
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    {
+      "requestedModel": "nvidia/nemotron-3.5-super-vl:free",
+      "returnedModel": "nvidia/nemotron-3.5-super-vl:free",
+      "finishReason": "stop",
+      "content": "{\n  \"scores\": {\n    \"problem_impact_25\": 14,\n    \"agentic_execution_25\": 16,\n    \"engineering_safety_15\": 10,\n    \"user_experience_15\": 10,\n    \"originality_10\": 7,\n    \"demo_submission_10\": 3\n  },\n  \"strengths\": [\n    \"Strong test coverage with 104/104 Dart tests and 88/88 local API checks\",\n    \"Clear agentic design with deterministic validation, allowlisted retrieval, and a 12-unit task budget\",\n    \"Good privacy controls including per-task bearer tokens, private file storage, and consent requirements\",\n    \"Visible event history and fallback mechanisms demonstrate thoughtful safety engineering\"\n  ],\n  \"weaknesses\": [\n    \"No Serverpod Cloud deployment or accessible GitHub repository as required by the official guide\",\n    \"No live two-source verification; Wikidata enrichment failed and Wikipedia-only cards were labelled accordingly\",\n    \"No real user testing, interviews, or independent historical expert verification\",\n    \"Incomplete deletion testing and no complete retention/abuse reporting policy\"\n  ],\n  \"next_steps\": [\n    \"Deploy to Serverpod Cloud and publish an accessible GitHub repository to meet official requirements\",\n    \"Demonstrate live two-source verification with successful Wikidata enrichment\",\n    \"Conduct real user testing and obtain independent historical expert verification\",\n    \"Test injected storage deletion failures and implement a complete retention and abuse reporting policy\"\n  ],\n  \"eligibility_note\": \"Submission is at risk of ineligibility because the official guide requires Serverpod Cloud deployment and an accessible GitHub repo, both of which are absent. No final submission has occurred.\"\n}",
+      "parsed": {
+        "scores": {
+          "problem_impact_25": 14,
+          "agentic_execution_25": 16,
+          "engineering_safety_15": 10,
+          "user_experience_15": 10,
+          "originality_10": 7,
+          "demo_submission_10": 3
+        },
+        "strengths": [
+          "Strong test coverage with 104/104 Dart tests and 88/88 local API checks",
+          "Clear agentic design with deterministic validation, allowlisted retrieval, and a 12-unit task budget",
+          "Good privacy controls including per-task bearer tokens, private file storage, and consent requirements",
+          "Visible event history and fallback mechanisms demonstrate thoughtful safety engineering"
+        ],
+        "weaknesses": [
+          "No Serverpod Cloud deployment or accessible GitHub repository as required by the official guide",
+          "No live two-source verification; Wikidata enrichment failed and Wikipedia-only cards were labelled accordingly",
+          "No real user testing, interviews, or independent historical expert verification",
+          "Incomplete deletion testing and no complete retention/abuse reporting policy"
+        ],
+        "next_steps": [
+          "Deploy to Serverpod Cloud and publish an accessible GitHub repository to meet official requirements",
+          "Demonstrate live two-source verification with successful Wikidata enrichment",
+          "Conduct real user testing and obtain independent historical expert verification",
+          "Test injected storage deletion failures and implement a complete retention and abuse reporting policy"
+        ],
+        "eligibility_note": "Submission is at risk of ineligibility because the official guide requires Serverpod Cloud deployment and an accessible GitHub repo, both of which are absent. No final submission has occurred."
+      },
+      "usage": {
+        "prompt_tokens": 911,
+        "completion_tokens": 378,
+        "total_tokens": 1289,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    {
+      "requestedModel": "nvidia/nemotron-3.5-lightning:free",
+      "returnedModel": "nvidia/nemotron-3.5-lightning:free",
+      "finishReason": "stop",
+      "content": "{\n  \"scores\": {\n    \"problem_impact_25\": 5,\n    \"agentic_execution_25\": 3,\n    \"engineering_safety_15\": 4,\n    \"user_experience_15\": 3,\n    \"originality_10\": 4,\n    \"demo_submission_10\": 1\n  },\n  \"strengths\": [\n    \"Comprehensive test coverage demonstrated (104 Dart tests, 88 API checks, 32 Chromium checks)\",\n    \"Clear architectural separation between AI planner and server-side validation/retrieval\",\n    \"Structured tool-call design with allowlisted enum values and deterministic checking\",\n    \"Policy benchmark shows guarded checker achieves full agreement on labeled data\"\n  ],\n  \"weaknesses\": [\n    \"No Cloud deployment or public GitHub repository as required by the official guide\",\n    \"Prototype is local HTML/JS, not native Flutter as expected for Track 03\",\n    \"No live demonstration of two-source Wikipedia/Wikidata enrichment or historical verification\",\n    \"Read-back of 4/4 records verifies persistence, not historical truth or factual accuracy\"\n  ],\n  \"next_steps\": [\n    \"Deploy Serverpod Cloud and publish public GitHub repository immediately\",\n    \"Implement native Flutter client and demonstrate live two-source enrichment\",\n    \"Conduct independent historical factual verification with expert review\",\n    \"Complete full accessibility audit and user testing with real devices\"\n  ],\n  \"eligibility_note\": \"Submission is at high risk of disqualification due to absent Cloud deployment and GitHub repo. The local prototype does not meet Track 03 requirements for place-tied history with sources and consent, map/location trigger, or Serverpod Cloud deployment. No final submission has occurred.\"\n}",
+      "parsed": {
+        "scores": {
+          "problem_impact_25": 5,
+          "agentic_execution_25": 3,
+          "engineering_safety_15": 4,
+          "user_experience_15": 3,
+          "originality_10": 4,
+          "demo_submission_10": 1
+        },
+        "strengths": [
+          "Comprehensive test coverage demonstrated (104 Dart tests, 88 API checks, 32 Chromium checks)",
+          "Clear architectural separation between AI planner and server-side validation/retrieval",
+          "Structured tool-call design with allowlisted enum values and deterministic checking",
+          "Policy benchmark shows guarded checker achieves full agreement on labeled data"
+        ],
+        "weaknesses": [
+          "No Cloud deployment or public GitHub repository as required by the official guide",
+          "Prototype is local HTML/JS, not native Flutter as expected for Track 03",
+          "No live demonstration of two-source Wikipedia/Wikidata enrichment or historical verification",
+          "Read-back of 4/4 records verifies persistence, not historical truth or factual accuracy"
+        ],
+        "next_steps": [
+          "Deploy Serverpod Cloud and publish public GitHub repository immediately",
+          "Implement native Flutter client and demonstrate live two-source enrichment",
+          "Conduct independent historical factual verification with expert review",
+          "Complete full accessibility audit and user testing with real devices"
+        ],
+        "eligibility_note": "Submission is at high risk of disqualification due to absent Cloud deployment and GitHub repo. The local prototype does not meet Track 03 requirements for place-tied history with sources and consent, map/location trigger, or Serverpod Cloud deployment. No final submission has occurred."
+      },
+      "usage": {
+        "prompt_tokens": 911,
+        "completion_tokens": 378,
+        "total_tokens": 1289,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0
+      }
+    }
+  ]
+}

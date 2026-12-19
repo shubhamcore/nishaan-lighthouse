@@ -1,0 +1,120 @@
+{
+  "scope": "Direct live upstream preflight. Does not run the application or rank the responses.",
+  "runAt": "2026-12-19T23:06:14.855302+00:00",
+  "wikipedia": {
+    "url": "https://en.wikipedia.org/w/api.php?action=query&generator=geosearch&ggscoord=30.75%7C76.81&ggsradius=5000&ggslimit=12&prop=pageprops%7Ccoordinates&colimit=max&formatversion=2&format=json&maxlag=5",
+    "status": 200,
+    "places": [
+      [
+        "Punjab and Haryana High Court",
+        "Q130502"
+      ],
+      [
+        "Lok Bhavan, Haryana",
+        "Q7285255"
+      ],
+      [
+        "Lok Bhavan, Punjab",
+        "Q7285274"
+      ],
+      [
+        "Chandigarh Golf Club",
+        "Q5071066"
+      ],
+      [
+        "Rock Garden of Chandigarh",
+        "Q3041915"
+      ],
+      [
+        "Open Hand Monument",
+        "Q16854086"
+      ],
+      [
+        "Secretariat Building, Chandigarh",
+        "Q7444209"
+      ],
+      [
+        "Palace of Assembly",
+        "Q7126217"
+      ],
+      [
+        "Sukhna Wildlife Sanctuary",
+        "Q23995986"
+      ],
+      [
+        "Chandigarh Capitol Complex",
+        "Q25931399"
+      ],
+      [
+        "Kaimbwala",
+        "Q112119169"
+      ],
+      [
+        "Chandigarh Bird Park",
+        "Q138941046"
+      ]
+    ],
+    "apiError": null
+  },
+  "wikidata": {
+    "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q130502%7CQ7285255%7CQ7285274%7CQ5071066%7CQ3041915%7CQ16854086%7CQ7444209%7CQ7126217%7CQ23995986%7CQ25931399%7CQ112119169%7CQ138941046&props=labels%7Cdescriptions%7Cclaims&languages=en&format=json&maxlag=5",
+    "status": 200,
+    "entities": 12,
+    "apiError": null
+  },
+  "unesco": [
+    {
+      "city": "Chandigarh",
+      "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/records?select=id_no%2Cname_en%2Cdate_inscribed%2Ccategory%2Ccomponents_list%2Ccoordinates&where=within_distance%28coordinates%2C+geom%27POINT%2876.81+30.75%29%27%2C+5000m%29&limit=25",
+      "status": 200,
+      "records": [
+        {
+          "id_no": "1321",
+          "name_en": "The Architectural Work of Le Corbusier, an Outstanding Contribution to the Modern Movement",
+          "date_inscribed": "2016"
+        }
+      ]
+    },
+    {
+      "city": "Old Delhi",
+      "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/records?select=id_no%2Cname_en%2Cdate_inscribed%2Ccategory%2Ccomponents_list%2Ccoordinates&where=within_distance%28coordinates%2C+geom%27POINT%2877.24+28.65%29%27%2C+5000m%29&limit=25",
+      "status": 200,
+      "records": [
+        {
+          "id_no": "231",
+          "name_en": "Red Fort Complex",
+          "date_inscribed": "2007"
+        }
+      ]
+    },
+    {
+      "city": "Agra",
+      "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/records?select=id_no%2Cname_en%2Cdate_inscribed%2Ccategory%2Ccomponents_list%2Ccoordinates&where=within_distance%28coordinates%2C+geom%27POINT%2878.04+27.18%29%27%2C+5000m%29&limit=25",
+      "status": 200,
+      "records": [
+        {
+          "id_no": "251",
+          "name_en": "Agra Fort",
+          "date_inscribed": "1983"
+        },
+        {
+          "id_no": "252",
+          "name_en": "Taj Mahal",
+          "date_inscribed": "1983"
+        }
+      ]
+    },
+    {
+      "city": "Athens",
+      "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/records?select=id_no%2Cname_en%2Cdate_inscribed%2Ccategory%2Ccomponents_list%2Ccoordinates&where=within_distance%28coordinates%2C+geom%27POINT%2823.73+37.97%29%27%2C+5000m%29&limit=25",
+      "status": 200,
+      "records": [
+        {
+          "id_no": "404",
+          "name_en": "Acropolis, Athens",
+          "date_inscribed": "1987"
+        }
+      ]
+    }
+  ]
+}

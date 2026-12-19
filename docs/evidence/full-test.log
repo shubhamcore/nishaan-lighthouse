@@ -1,0 +1,110 @@
+Running build hooks...
+00:00 +0: loading test/integration/greeting_endpoint_test.dart
+00:00 +0: test/integration/greeting_endpoint_test.dart: Given Greeting endpoint (setUpAll)
+00:05 +0: test/integration/greeting_endpoint_test.dart: Given Greeting endpoint when calling `hello` with name then returned greeting includes name
+00:05 +1: test/integration/greeting_endpoint_test.dart: Given Greeting endpoint (tearDownAll)
+00:05 +1: loading test/unit/agent_policy_test.dart
+00:05 +1: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P01 ordinary snapshot
+00:05 +2: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P02 surrounding whitespace on title
+00:05 +3: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P03 Unicode title
+00:05 +4: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P04 different valid Wikidata ID
+00:05 +5: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P05 within five kilometres
+00:05 +6: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P06 southern western hemisphere
+00:05 +7: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P07 equator and prime meridian
+00:05 +8: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P08 south pole valid coordinate
+00:05 +9: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P09 north pole valid coordinate
+00:05 +10: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P10 negative antimeridian
+00:05 +11: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P11 positive antimeridian
+00:05 +12: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P12 default snapshot source mode
+00:06 +13: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P13 no inception date
+00:06 +14: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P14 conflicting dates remain unattributed to a single year
+00:06 +15: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P15 future date ignored
+00:06 +16: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P16 single Wikipedia source explicitly labelled
+00:06 +17: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P17 two live coordinates agree
+00:06 +18: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P18 two live coordinates within tolerance
+00:06 +19: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P19 duplicate identical years
+00:06 +20: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios P20 title at the 200 character limit
+00:06 +21: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N01 missing identifier
+00:06 +22: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N02 zero identifier
+00:06 +23: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N03 leading zero identifier
+00:06 +24: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N04 wrong identifier prefix
+00:06 +25: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N05 source identity mismatch
+00:06 +26: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N06 untrusted source hostname
+00:06 +27: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N07 insecure HTTP source
+00:06 +28: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N08 source URL with unexpected query
+00:06 +29: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N09 empty title
+00:06 +30: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N10 title above 200 characters
+00:06 +31: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N11 missing description
+00:06 +32: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N12 description below minimum length
+00:06 +33: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N13 description above 300 characters
+00:06 +34: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N14 latitude outside geographic range
+00:06 +35: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N15 longitude outside geographic range
+00:06 +36: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N16 place outside requested radius
+00:06 +37: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N17 missing required second coordinate
+00:06 +38: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N18 two coordinates disagree by over 750 metres
+00:06 +39: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N19 second latitude outside range
+00:06 +40: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N20 Wikipedia page URL is not canonical
+00:06 +41: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N21 unknown source mode
+00:06 +42: test/unit/agent_policy_test.dart: 42 labelled synthetic policy scenarios N22 Wikipedia source linked to wrong host
+00:06 +43: test/unit/agent_policy_test.dart: input policy preset accepted
+00:06 +44: test/unit/agent_policy_test.dart: input policy custom centre rounded before persistence
+00:06 +45: test/unit/agent_policy_test.dart: input policy goal too short
+00:06 +46: test/unit/agent_policy_test.dart: input policy goal too long
+00:06 +47: test/unit/agent_policy_test.dart: input policy non-text goal
+00:06 +48: test/unit/agent_policy_test.dart: input policy unknown region
+00:06 +49: test/unit/agent_policy_test.dart: input policy unknown mode
+00:06 +50: test/unit/agent_policy_test.dart: input policy radius too small
+00:06 +51: test/unit/agent_policy_test.dart: input policy radius too large
+00:06 +52: test/unit/agent_policy_test.dart: input policy fractional radius
+00:06 +53: test/unit/agent_policy_test.dart: input policy missing AI consent
+00:06 +54: test/unit/agent_policy_test.dart: input policy missing simulation flag
+00:06 +55: test/unit/agent_policy_test.dart: input policy latitude out of bounds
+00:06 +56: test/unit/agent_policy_test.dart: input policy longitude out of bounds
+00:06 +57: test/unit/agent_policy_test.dart: input policy nonfinite latitude
+00:06 +58: test/unit/agent_policy_test.dart: input policy missing custom longitude
+00:06 +59: test/unit/agent_policy_test.dart: input policy control characters removed
+00:06 +60: test/unit/agent_policy_test.dart: input policy distance wraps correctly across antimeridian
+00:06 +61: test/unit/agent_policy_test.dart: input policy local planner chooses a supported focus
+00:06 +62: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://www.wikidata.org/wiki/Q100 → true
+00:06 +63: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) http://www.wikidata.org/wiki/Q100 → false
+00:06 +64: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) javascript:alert(1) → false
+00:06 +65: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://127.0.0.1/admin → false
+00:06 +66: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://192.168.1.1/ → false
+00:06 +67: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://my-router.local/ → false
+00:06 +68: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://name.internal/ → false
+00:06 +69: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://user:pass@example.com/ → false
+00:06 +70: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://bad..example.com/ → false
+00:06 +71: test/unit/agent_policy_test.dart: community URL policy (syntactic only; URL is never fetched) https://good.example.com/path with spaces → false
+00:06 +72: test/unit/agent_policy_test.dart: planner tool-call boundary valid single allowed tool call
+00:06 +73: test/unit/agent_policy_test.dart: planner tool-call boundary rejects request to publish
+00:06 +74: test/unit/agent_policy_test.dart: planner tool-call boundary rejects extra hidden URL argument
+00:06 +75: test/unit/agent_policy_test.dart: planner tool-call boundary rejects disallowed focus enum
+00:06 +76: test/unit/agent_policy_test.dart: planner tool-call boundary rejects multiple calls
+00:06 +77: test/unit/agent_policy_test.dart: planner tool-call boundary rejects malformed JSON tool arguments
+00:06 +78: test/unit/agent_policy_test.dart: planner tool-call boundary rejects model prose without tool
+00:06 +79: test/unit/agent_policy_test.dart: planner tool-call boundary structured mock request exposes one read-only tool
+00:06 +80: test/unit/agent_policy_test.dart: community image policy JPEG is re-encoded and synthetic EXIF marker removed
+00:06 +81: test/unit/agent_policy_test.dart: community image policy malformed base64 rejected
+00:06 +82: test/unit/agent_policy_test.dart: community image policy non-JPEG bytes rejected
+00:06 +83: test/unit/agent_policy_test.dart: community image policy oversized JPEG payload rejected
+00:06 +84: test/unit/agent_policy_test.dart: community image policy oversized image dimensions rejected
+00:06 +85: test/unit/agent_policy_test.dart: community voice note policy normalizes PCM WAV and removes synthetic metadata
+00:06 +86: test/unit/agent_policy_test.dart: community voice note policy rejects malformed base64
+00:06 +87: test/unit/agent_policy_test.dart: community voice note policy rejects non-WAV bytes
+00:06 +88: test/unit/agent_policy_test.dart: community voice note policy rejects unsupported sample rate
+00:06 +89: test/unit/agent_policy_test.dart: community voice note policy rejects truncated RIFF
+00:06 +90: test/unit/agent_policy_test.dart: community voice note policy rejects audio longer than ten seconds
+00:06 +91: test/unit/agent_policy_test.dart: community voice note policy rejects empty PCM audio
+00:06 +92: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP successful two-source enrichment
+00:06 +93: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP Wikidata maxlag falls back to labelled single Wikipedia source
+00:06 +94: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP HTTP 429 is not retried
+00:06 +95: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP HTTP 503 is not retried
+00:06 +96: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP network error retries once, then stops
+00:06 +97: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP Wikipedia maxlag raises failure
+00:06 +98: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP exhausted budget prevents a network call
+00:06 +99: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP coordinate disagreement suppresses candidate
+00:06 +100: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP date conflicts do not become a single asserted year
+00:06 +101: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP duplicate IDs are returned once and at most four results
+00:06 +102: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP concurrent worker slots are bounded
+00:06 +103: test/unit/agent_policy_test.dart: source and budget behavior with mocked HTTP local write limiter enforces and resets its window
+00:06 +104: All tests passed!

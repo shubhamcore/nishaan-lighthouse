@@ -1,0 +1,24 @@
+class: StoryRecord
+serverOnly: true
+table: story_record
+fields:
+  storyKey: String
+  taskKey: String
+  title: String
+  latitude: double
+  longitude: double
+  text: String
+  sourceUrl: String
+  sourceLabel: String
+  sourceKind: String
+  reviewStatus: String
+  consent: bool
+  mediaPath: String?
+  mediaAlt: String?
+  audioPath: String?
+  audioTranscript: String?
+  createdAt: DateTime
+indexes:
+  story_record_key_idx:
+    fields: storyKey
+    unique: true

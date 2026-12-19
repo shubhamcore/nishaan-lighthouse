@@ -1,0 +1,534 @@
+{
+  "started": "2026-12-19T21:03:47.442578+00:00",
+  "finished": "2026-12-19T21:04:01.998788+00:00",
+  "base": "http://127.0.0.1:8082",
+  "checks": [
+    {
+      "name": "Health endpoint",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Snapshot catalog identifies time zone and data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Malformed JSON rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Non-object body rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Invalid UTF-8 rejected safely",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Oversized body with Content-Length rejected while reading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Oversized chunked body rejected while streaming",
+      "pass": true,
+      "detail": "413"
+    },
+    {
+      "name": "Short goal rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Unsupported region rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Bad mode rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Radius below limit rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Radius above limit rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Fractional radius rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Non-boolean consent rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Non-boolean failure switch rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Invalid custom latitude rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Missing custom longitude rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Sample task accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task detail denies missing token",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task detail denies wrong token",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Sample agent reaches approval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task detail does not expose stored access digest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Sample sources remain labelled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Agent trail contains plan and evidence checks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task not public before approval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Approval requires explicit confirmation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Approval denies wrong token",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Approved records saved and verified",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Repeated approval is idempotent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "One saved record per result",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No consent rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "HTTP community URL rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Loopback community URL rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Wrong place rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Malformed photo rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Non-JPEG photo rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Oversized photo rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Missing photo description rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Malformed voice note rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Non-WAV voice note rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Missing voice transcript rejected",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "Contribution denies wrong task token",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Community contribution, photo and voice stored pending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pending photo is not publicly accessible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Owner can retrieve pending photo",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JPEG re-encoding removes synthetic EXIF marker",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator can review pending photo",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pending voice note is not publicly accessible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Owner can retrieve pending voice note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "WAV normalization removes synthetic metadata",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator can review pending voice note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pending contribution not publicly listed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator list denies missing key",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator list denies wrong key",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator can inspect pending contribution",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator must explicitly approve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator approval read back",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Approved contribution is public with community label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Approved community photo becomes publicly viewable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Approved voice note is publicly playable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Withdrawal denies wrong task token",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Owner withdraws story and deletes photo and voice note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Withdrawn story disappears from public archive",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Withdrawn photo is no longer retrievable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Withdrawn voice note is no longer retrievable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Repeated withdrawal is idempotent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator cannot republish a withdrawn story",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Withdrawn text remains in private task history",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pending contribution can be withdrawn and media removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator cannot retrieve photo after pending withdrawal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator cannot retrieve audio after pending withdrawal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Withdrawal wins three concurrent moderation races",
+      "pass": true,
+      "detail": "[True, True, True]"
+    },
+    {
+      "name": "Text-only, photo-only and audio-only contributions work",
+      "pass": true,
+      "detail": "[True, True, True]"
+    },
+    {
+      "name": "Concurrent owner withdrawals remain idempotent",
+      "pass": true,
+      "detail": "200, 200"
+    },
+    {
+      "name": "Injected outage task accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Injected outage marked simulated and recovers to snapshot",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Injected outage made no external requests when AI is off",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Custom area accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Empty snapshot area returns no fabricated places",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Adversarial goal accepted as data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Adversarial goal cannot bypass approval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Live-source task accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Live source result or honest fallback is labelled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Opt-in AI task accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "AI call or explicit local fallback reaches a review state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Combined AI and injected-outage task accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Combined run detects, plans and recovers before approval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Combined run completes with read-back verification",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "observations": {
+    "samplePollMs": 164,
+    "moderationWithdrawalRaceTrials": 3,
+    "injectedPollMs": 162,
+    "liveSources": {
+      "status": "awaiting_approval",
+      "sourceModes": [
+        "wikipedia_only"
+      ],
+      "events": [
+        "Goal received",
+        "Plan created locally",
+        "Searching live sources",
+        "Using one live source",
+        "Evidence checks complete",
+        "Waiting for your approval"
+      ],
+      "networkRequests": 2,
+      "pollMs": 632
+    },
+    "aiPlanner": {
+      "status": "awaiting_approval",
+      "model": {
+        "kind": "rules",
+        "focus": "architecture",
+        "order": "relevance",
+        "note": "Model unavailable or invalid; bounded rules-based fallback.",
+        "networkRequests": 1,
+        "toolBudgetRemaining": 9,
+        "elapsedMs": 12013
+      },
+      "pollMs": 12161
+    },
+    "combinedDemo": {
+      "status": "awaiting_approval",
+      "plannerKind": "rules",
+      "model": null,
+      "sourceModes": [
+        "snapshot"
+      ],
+      "events": [
+        {
+          "phase": "goal",
+          "title": "Goal received",
+          "simulated": false
+        },
+        {
+          "phase": "plan",
+          "title": "Asking the AI planner",
+          "simulated": false
+        },
+        {
+          "phase": "plan",
+          "title": "Planner fallback",
+          "simulated": false
+        },
+        {
+          "phase": "discover",
+          "title": "Searching live sources",
+          "simulated": false
+        },
+        {
+          "phase": "discover",
+          "title": "Injected failure",
+          "simulated": true
+        },
+        {
+          "phase": "recover",
+          "title": "Switching to the sample archive",
+          "simulated": false
+        },
+        {
+          "phase": "check",
+          "title": "Evidence checks complete",
+          "simulated": false
+        },
+        {
+          "phase": "review",
+          "title": "Waiting for your approval",
+          "simulated": false
+        }
+      ],
+      "networkRequests": 1,
+      "pollMs": 472,
+      "verifiedCount": 4
+    }
+  }
+}
