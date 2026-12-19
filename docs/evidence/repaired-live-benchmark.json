@@ -1,0 +1,759 @@
+{
+  "runAt": "2026-12-19T23:23:33.605457Z",
+  "cases": [
+    {
+      "area": "Chandigarh",
+      "reference": "https://whc.unesco.org/en/list/1321/",
+      "baseline": {
+        "targetInTopFour": false,
+        "correctCitedInscription": false,
+        "titles": [
+          "Rock Garden of Chandigarh",
+          "Palace of Assembly",
+          "Government Museum and Art Gallery, Chandigarh",
+          "Punjab and Haryana High Court"
+        ],
+        "error": null,
+        "networkRequests": 2,
+        "elapsedMs": 4231
+      },
+      "agent": {
+        "status": "awaiting_approval",
+        "targetInTopFour": true,
+        "correctCitedInscription": true,
+        "places": [
+          {
+            "title": "Rock Garden of Chandigarh",
+            "mode": "live",
+            "claims": [
+              {
+                "label": "Place description",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q3041915",
+                    "quality": "community dataset",
+                    "value": "sculpture garden in Chandigarh, India"
+                  }
+                ]
+              },
+              {
+                "label": "Published coordinates",
+                "status": "compared",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q3041915",
+                    "quality": "community dataset",
+                    "value": "30.752, 76.807"
+                  },
+                  {
+                    "publisher": "Wikipedia",
+                    "url": "https://en.wikipedia.org/?curid=23911325",
+                    "quality": "related Wikimedia source",
+                    "value": "30.752, 76.807"
+                  }
+                ]
+              },
+              {
+                "label": "Founding or inception year",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q3041915",
+                    "quality": "community dataset",
+                    "value": 1957
+                  }
+                ]
+              },
+              {
+                "label": "Public opening year",
+                "status": "attributed",
+                "scope": "The public opening follows the garden’s earlier construction.",
+                "citations": [
+                  {
+                    "publisher": "Nek Chand Foundation",
+                    "url": "https://nekchand.org/about-nek-chand/",
+                    "quality": "foundation account",
+                    "value": 1976
+                  },
+                  {
+                    "publisher": "Incredible India, Ministry of Tourism",
+                    "url": "https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/rock-garden",
+                    "quality": "institutional tourism profile",
+                    "value": 1976
+                  }
+                ],
+                "retrieval": "curated_reference"
+              }
+            ]
+          },
+          {
+            "title": "Palace of Assembly",
+            "mode": "live",
+            "claims": [
+              {
+                "label": "Place description",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q7126217",
+                    "quality": "community dataset",
+                    "value": "building in India"
+                  }
+                ]
+              },
+              {
+                "label": "Published coordinates",
+                "status": "compared",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q7126217",
+                    "quality": "community dataset",
+                    "value": "30.761111111111113, 76.80305555555556"
+                  },
+                  {
+                    "publisher": "Wikipedia",
+                    "url": "https://en.wikipedia.org/?curid=38365580",
+                    "quality": "related Wikimedia source",
+                    "value": "30.76111111, 76.80305556"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Chandigarh Capitol Complex",
+            "mode": "live",
+            "claims": [
+              {
+                "label": "Place description",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q25931399",
+                    "quality": "community dataset",
+                    "value": "UNESCO World Heritage Site in Chandigarh capital region, India"
+                  }
+                ]
+              },
+              {
+                "label": "Published coordinates",
+                "status": "compared",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q25931399",
+                    "quality": "community dataset",
+                    "value": "30.759166666666665, 76.80472222222222"
+                  },
+                  {
+                    "publisher": "Wikipedia",
+                    "url": "https://en.wikipedia.org/?curid=51101046",
+                    "quality": "related Wikimedia source",
+                    "value": "30.75916667, 76.80472222"
+                  }
+                ]
+              },
+              {
+                "label": "Founding or inception year",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q25931399",
+                    "quality": "community dataset",
+                    "value": 1953
+                  }
+                ]
+              },
+              {
+                "label": "World Heritage inscription year",
+                "status": "institutional",
+                "citations": [
+                  {
+                    "publisher": "UNESCO World Heritage Centre",
+                    "url": "https://whc.unesco.org/en/list/1321/maps/",
+                    "quality": "institutional register",
+                    "value": 2016
+                  }
+                ],
+                "scope": "The Architectural Work of Le Corbusier, an Outstanding Contribution to the Modern Movement"
+              }
+            ]
+          },
+          {
+            "title": "Punjab and Haryana High Court",
+            "mode": "live",
+            "claims": [
+              {
+                "label": "Place description",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q130502",
+                    "quality": "community dataset",
+                    "value": "High Court for the states of Punjab and Haryana"
+                  }
+                ]
+              },
+              {
+                "label": "Published coordinates",
+                "status": "compared",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q130502",
+                    "quality": "community dataset",
+                    "value": "30.7573, 76.8066"
+                  },
+                  {
+                    "publisher": "Wikipedia",
+                    "url": "https://en.wikipedia.org/?curid=1824320",
+                    "quality": "related Wikimedia source",
+                    "value": "30.7573, 76.8066"
+                  }
+                ]
+              },
+              {
+                "label": "Founding or inception year",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q130502",
+                    "quality": "community dataset",
+                    "value": 1947
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "tool": "check_register",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 1
+          },
+          {
+            "tool": "discover_nearby",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 12
+          },
+          {
+            "tool": "lookup_records",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 12
+          },
+          {
+            "tool": "read_accounts",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 0
+          },
+          {
+            "tool": "check_local_inventory",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 1
+          },
+          {
+            "tool": "compare_evidence",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 4
+          },
+          {
+            "tool": "finish_research",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 4
+          }
+        ],
+        "networkRequests": 4,
+        "modelToolSelections": 0,
+        "elapsedMs": 5592
+      }
+    },
+    {
+      "area": "Old Delhi",
+      "reference": "https://whc.unesco.org/en/list/231/",
+      "baseline": {
+        "targetInTopFour": true,
+        "correctCitedInscription": false,
+        "titles": [
+          "Indian War Memorial Museum",
+          "Red Fort Archaeological Museum",
+          "Diwan-i-Am",
+          "Shahi Sunehri Masjid"
+        ],
+        "error": null,
+        "networkRequests": 2,
+        "elapsedMs": 2022
+      },
+      "agent": {
+        "status": "awaiting_approval",
+        "targetInTopFour": true,
+        "correctCitedInscription": true,
+        "places": [
+          {
+            "title": "Jantar Mantar, New Delhi",
+            "mode": "archival_reference",
+            "claims": [
+              {
+                "label": "Construction year",
+                "status": "conflicting",
+                "scope": "The Archaeological Survey inventory records two historical attributions. India’s tourism ministry gives 1724. The 1710 account remains a reported historical attribution.",
+                "citations": [
+                  {
+                    "publisher": "ASI inventory, citing Pandit Gokal Chand",
+                    "url": "https://ignca.gov.in/Asi_data/87960.pdf#page=49",
+                    "quality": "archived institutional inventory",
+                    "value": 1710
+                  },
+                  {
+                    "publisher": "ASI inventory, citing Sir Sayyid Ahmad Khan",
+                    "url": "https://ignca.gov.in/Asi_data/87960.pdf#page=49",
+                    "quality": "archived institutional inventory",
+                    "value": 1724
+                  },
+                  {
+                    "publisher": "Incredible India, Ministry of Tourism",
+                    "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/delhi/jantar-mantar.html",
+                    "quality": "institutional tourism profile",
+                    "value": 1724
+                  }
+                ],
+                "retrieval": "curated_reference"
+              }
+            ]
+          },
+          {
+            "title": "Red Fort Complex",
+            "mode": "institutional_live",
+            "claims": [
+              {
+                "label": "World Heritage inscription year",
+                "status": "institutional",
+                "citations": [
+                  {
+                    "publisher": "UNESCO World Heritage Centre",
+                    "url": "https://whc.unesco.org/en/list/231/",
+                    "quality": "institutional register",
+                    "value": 2007
+                  }
+                ],
+                "scope": "Red Fort Complex"
+              }
+            ]
+          },
+          {
+            "title": "Indian War Memorial Museum",
+            "mode": "live",
+            "claims": [
+              {
+                "label": "Place description",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q16847350",
+                    "quality": "community dataset",
+                    "value": "museum in the Red Fort in Delhi, India"
+                  }
+                ]
+              },
+              {
+                "label": "Published coordinates",
+                "status": "compared",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q16847350",
+                    "quality": "community dataset",
+                    "value": "28.6540274, 77.2383066"
+                  },
+                  {
+                    "publisher": "Wikipedia",
+                    "url": "https://en.wikipedia.org/?curid=41752243",
+                    "quality": "related Wikimedia source",
+                    "value": "28.655767, 77.240988"
+                  }
+                ]
+              },
+              {
+                "label": "Founding or inception year",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q16847350",
+                    "quality": "community dataset",
+                    "value": 1919
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Red Fort Archaeological Museum",
+            "mode": "live",
+            "claims": [
+              {
+                "label": "Place description",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q16899203",
+                    "quality": "community dataset",
+                    "value": "museum in Delhi"
+                  }
+                ]
+              },
+              {
+                "label": "Published coordinates",
+                "status": "compared",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q16899203",
+                    "quality": "community dataset",
+                    "value": "28.6545, 77.2434"
+                  },
+                  {
+                    "publisher": "Wikipedia",
+                    "url": "https://en.wikipedia.org/?curid=41747372",
+                    "quality": "related Wikimedia source",
+                    "value": "28.654494, 77.243445"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "tool": "check_register",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 1
+          },
+          {
+            "tool": "discover_nearby",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 12
+          },
+          {
+            "tool": "lookup_records",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 11
+          },
+          {
+            "tool": "read_accounts",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 0
+          },
+          {
+            "tool": "check_local_inventory",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 1
+          },
+          {
+            "tool": "compare_evidence",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 4
+          },
+          {
+            "tool": "finish_research",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 4
+          }
+        ],
+        "networkRequests": 4,
+        "modelToolSelections": 0,
+        "elapsedMs": 5738
+      }
+    },
+    {
+      "area": "Agra",
+      "reference": "https://whc.unesco.org/en/list/252/",
+      "baseline": {
+        "targetInTopFour": false,
+        "correctCitedInscription": false,
+        "titles": [],
+        "error": "Source returned 429; back off and use a cached source.",
+        "networkRequests": 1,
+        "elapsedMs": 361
+      },
+      "agent": {
+        "status": "awaiting_approval",
+        "targetInTopFour": false,
+        "correctCitedInscription": false,
+        "places": [
+          {
+            "title": "Mehtab Bagh",
+            "mode": "live",
+            "claims": [
+              {
+                "label": "Place description",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q12061618",
+                    "quality": "community dataset",
+                    "value": "charbagh garden in Agra, India, opposite the Taj Mahal"
+                  }
+                ]
+              },
+              {
+                "label": "Published coordinates",
+                "status": "compared",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q12061618",
+                    "quality": "community dataset",
+                    "value": "27.17972222, 78.04194444"
+                  },
+                  {
+                    "publisher": "Wikipedia",
+                    "url": "https://en.wikipedia.org/?curid=18396886",
+                    "quality": "related Wikimedia source",
+                    "value": "27.17972222, 78.04194444"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Tomb of Fatehpuri Begum",
+            "mode": "wikipedia_only",
+            "claims": [
+              {
+                "label": "Place description",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikipedia",
+                    "url": "https://en.wikipedia.org/?curid=83278404",
+                    "quality": "secondary",
+                    "value": "Tomb in the Taj Mahal complex"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Musamman Burj",
+            "mode": "live",
+            "claims": [
+              {
+                "label": "Place description",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q6940101",
+                    "quality": "community dataset",
+                    "value": "Tower in the Agra Fort complex"
+                  }
+                ]
+              },
+              {
+                "label": "Published coordinates",
+                "status": "compared",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q6940101",
+                    "quality": "community dataset",
+                    "value": "27.1789, 78.0236"
+                  },
+                  {
+                    "publisher": "Wikipedia",
+                    "url": "https://en.wikipedia.org/?curid=20695196",
+                    "quality": "related Wikimedia source",
+                    "value": "27.1789, 78.0236"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Tomb of I'timād-ud-Daulah",
+            "mode": "live",
+            "claims": [
+              {
+                "label": "Place description",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q1318766",
+                    "quality": "community dataset",
+                    "value": "building in India"
+                  }
+                ]
+              },
+              {
+                "label": "Published coordinates",
+                "status": "compared",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q1318766",
+                    "quality": "community dataset",
+                    "value": "27.1925, 78.03138889"
+                  },
+                  {
+                    "publisher": "Wikipedia",
+                    "url": "https://en.wikipedia.org/?curid=2563872",
+                    "quality": "related Wikimedia source",
+                    "value": "27.1925, 78.03194444"
+                  }
+                ]
+              },
+              {
+                "label": "Founding or inception year",
+                "status": "attributed",
+                "citations": [
+                  {
+                    "publisher": "Wikidata",
+                    "url": "https://www.wikidata.org/wiki/Q1318766",
+                    "quality": "community dataset",
+                    "value": 1622
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "tool": "check_register",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 2
+          },
+          {
+            "tool": "discover_nearby",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 12
+          },
+          {
+            "tool": "lookup_records",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 9
+          },
+          {
+            "tool": "read_accounts",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 0
+          },
+          {
+            "tool": "compare_evidence",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 4
+          },
+          {
+            "tool": "finish_research",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 4
+          }
+        ],
+        "networkRequests": 4,
+        "modelToolSelections": 0,
+        "elapsedMs": 5354
+      }
+    },
+    {
+      "area": "Athens",
+      "reference": "https://whc.unesco.org/en/list/404/",
+      "baseline": {
+        "targetInTopFour": false,
+        "correctCitedInscription": false,
+        "titles": [],
+        "error": "Source returned 429; back off and use a cached source.",
+        "networkRequests": 1,
+        "elapsedMs": 355
+      },
+      "agent": {
+        "status": "awaiting_approval",
+        "targetInTopFour": true,
+        "correctCitedInscription": true,
+        "places": [
+          {
+            "title": "Acropolis, Athens",
+            "mode": "institutional_live",
+            "claims": [
+              {
+                "label": "World Heritage inscription year",
+                "status": "institutional",
+                "citations": [
+                  {
+                    "publisher": "UNESCO World Heritage Centre",
+                    "url": "https://whc.unesco.org/en/list/404/",
+                    "quality": "institutional register",
+                    "value": 1987
+                  }
+                ],
+                "scope": "Acropolis, Athens"
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "tool": "check_register",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 1
+          },
+          {
+            "tool": "discover_nearby",
+            "outcome": "unavailable",
+            "decision": "local policy"
+          },
+          {
+            "tool": "compare_evidence",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 1
+          },
+          {
+            "tool": "finish_research",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 1
+          }
+        ],
+        "networkRequests": 2,
+        "modelToolSelections": 0,
+        "elapsedMs": 1670
+      }
+    }
+  ]
+}

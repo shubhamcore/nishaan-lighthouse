@@ -1,6 +1,6 @@
 # Three-minute Nishaan demo
 
-Rehearse on a disposable instance with migrations applied. Keep sample mode and simulated failure off for the live research run. Use a real operator User-Agent and a working AI credential if your provider requires one. Keep the earlier recording available as labelled archive evidence.
+Rehearse on a disposable instance with migrations applied. Keep sample mode and simulated failure off for the live research run. Use a real operator User-Agent and a working AI credential if your provider requires one. The [2:35 local recording](evidence/nishaan-live-research-demo.mp4) shows a completed run with scripted approval. The table below is a three-minute talk track.
 
 | Time | On screen | Talk track |
 |---|---|---|
@@ -12,4 +12,3 @@ Rehearse on a disposable instance with migrations applied. Keep sample mode and 
 | 2:35–3:00 | Approve the live cards. Open shared archive and expand the same claim. | “A person controls publication. The backend reads the inserted rows back from PostgreSQL, and the archive still shows each claim’s citation.” |
 
 If the model falls back, name the actual decision path. If the run has no live result, leave the timeline visible and show the saved live benchmark evidence with its date. Keep demo credentials outside the browser recording and use disposable, clearly labelled content when publishing or testing withdrawal.
-

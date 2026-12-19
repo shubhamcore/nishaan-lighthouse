@@ -1,0 +1,893 @@
+{
+  "scope": "Actual HTTP tasks on a disposable local Serverpod instance, with scripted approval clicks at the API boundary. No source outage injection. No account credentials or task access tokens are included.",
+  "runAt": "2026-12-19T23:19:08.858916+00:00",
+  "cases": [
+    {
+      "goal": "Find modernist architecture and compare establishment dates and heritage designation",
+      "model": {
+        "useAi": true,
+        "kind": "live_model",
+        "focus": "architecture",
+        "order": "relevance",
+        "compareDates": true,
+        "referenceEligible": true,
+        "networkRequests": 7,
+        "toolBudgetRemaining": 9,
+        "steps": [
+          {
+            "tool": "discover_nearby",
+            "outcome": "complete",
+            "decision": "live model",
+            "count": 12
+          },
+          {
+            "tool": "lookup_records",
+            "outcome": "complete",
+            "decision": "live model",
+            "count": 12
+          },
+          {
+            "tool": "check_local_inventory",
+            "outcome": "complete",
+            "decision": "live model",
+            "count": 1
+          },
+          {
+            "tool": "check_register",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 1
+          },
+          {
+            "tool": "read_accounts",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 0
+          },
+          {
+            "tool": "compare_evidence",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 4
+          },
+          {
+            "tool": "finish_research",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 4
+          }
+        ],
+        "modelAttempts": 3,
+        "provider": "OpenAI-compatible gateway",
+        "model": "scaledown/toolcall-fast:free",
+        "modelToolSelections": 3,
+        "elapsedMs": 21308
+      },
+      "events": [
+        {
+          "time": "2026-12-19T23:18:37.182469Z",
+          "phase": "goal",
+          "title": "Goal received",
+          "detail": "The agent will research inside the selected area. Publishing requires your approval.",
+          "level": "info",
+          "simulated": false
+        },
+        {
+          "time": "2026-12-19T23:18:39.996984Z",
+          "phase": "plan",
+          "title": "Selected discover nearby",
+          "detail": "Search Wikipedia for places near the approved centre.",
+          "level": "info",
+          "simulated": false,
+          "tool": "discover_nearby",
+          "decision": "live model"
+        },
+        {
+          "time": "2026-12-19T23:18:42.956684Z",
+          "phase": "discover",
+          "title": "Tool returned 12 records",
+          "detail": "Added 12 observations to this task.",
+          "level": "info",
+          "simulated": false,
+          "tool": "discover_nearby"
+        },
+        {
+          "time": "2026-12-19T23:18:49.639300Z",
+          "phase": "plan",
+          "title": "Selected lookup records",
+          "detail": "Read typed, cited Wikidata statements for discovered places.",
+          "level": "info",
+          "simulated": false,
+          "tool": "lookup_records",
+          "decision": "live model"
+        },
+        {
+          "time": "2026-12-19T23:18:52.126631Z",
+          "phase": "discover",
+          "title": "Tool returned 12 records",
+          "detail": "Added 12 observations to this task.",
+          "level": "info",
+          "simulated": false,
+          "tool": "lookup_records"
+        },
+        {
+          "time": "2026-12-19T23:18:55.292637Z",
+          "phase": "plan",
+          "title": "Selected check local inventory",
+          "detail": "Read curated institutional and historical references for nearby places.",
+          "level": "info",
+          "simulated": false,
+          "tool": "check_local_inventory",
+          "decision": "live model"
+        },
+        {
+          "time": "2026-12-19T23:18:55.424424Z",
+          "phase": "discover",
+          "title": "Tool returned 1 records",
+          "detail": "Added 1 observations to this task.",
+          "level": "info",
+          "simulated": false,
+          "tool": "check_local_inventory"
+        },
+        {
+          "time": "2026-12-19T23:18:55.660967Z",
+          "phase": "plan",
+          "title": "Selected check register",
+          "detail": "Check the independent UNESCO World Heritage register.",
+          "level": "info",
+          "simulated": false,
+          "tool": "check_register",
+          "decision": "local policy"
+        },
+        {
+          "time": "2026-12-19T23:18:56.884306Z",
+          "phase": "discover",
+          "title": "Tool returned 1 records",
+          "detail": "Added 1 observations to this task.",
+          "level": "info",
+          "simulated": false,
+          "tool": "check_register"
+        },
+        {
+          "time": "2026-12-19T23:18:57.108077Z",
+          "phase": "plan",
+          "title": "Selected read accounts",
+          "detail": "Read article introductions for explicit founding-year accounts.",
+          "level": "info",
+          "simulated": false,
+          "tool": "read_accounts",
+          "decision": "local policy"
+        },
+        {
+          "time": "2026-12-19T23:18:57.737048Z",
+          "phase": "discover",
+          "title": "Tool returned 0 records",
+          "detail": "The tool returned no usable matches.",
+          "level": "info",
+          "simulated": false,
+          "tool": "read_accounts"
+        },
+        {
+          "time": "2026-12-19T23:18:57.893672Z",
+          "phase": "plan",
+          "title": "Selected compare evidence",
+          "detail": "Compare typed assertions and check place identities.",
+          "level": "info",
+          "simulated": false,
+          "tool": "compare_evidence",
+          "decision": "local policy"
+        },
+        {
+          "time": "2026-12-19T23:18:58.034083Z",
+          "phase": "check",
+          "title": "Evidence comparison complete",
+          "detail": "4 cards passed source and radius checks. 0 flag conflicting years.",
+          "level": "info",
+          "simulated": false,
+          "tool": "compare_evidence"
+        },
+        {
+          "time": "2026-12-19T23:18:58.208083Z",
+          "phase": "plan",
+          "title": "Selected finish research",
+          "detail": "Return checked evidence for human review.",
+          "level": "info",
+          "simulated": false,
+          "tool": "finish_research",
+          "decision": "local policy"
+        },
+        {
+          "time": "2026-12-19T23:18:58.319385Z",
+          "phase": "review",
+          "title": "Waiting for your approval",
+          "detail": "4 source-labelled cards are ready for review.",
+          "level": "info",
+          "simulated": false,
+          "tool": "finish_research"
+        }
+      ],
+      "results": [
+        {
+          "qid": "Q3041915",
+          "title": "Rock Garden of Chandigarh",
+          "description": "sculpture garden in Chandigarh, India",
+          "latitude": 30.752,
+          "longitude": 76.807,
+          "source": "https://www.wikidata.org/wiki/Q3041915",
+          "wikiUrl": "https://en.wikipedia.org/?curid=23911325",
+          "distanceMeters": 363,
+          "inception": 1957,
+          "conflictingYears": false,
+          "coordinateCheck": "compared",
+          "coordinateDifferenceMeters": 0,
+          "sourceMode": "live",
+          "snapshot": null,
+          "claims": [
+            {
+              "label": "Place description",
+              "status": "attributed",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q3041915",
+                  "quality": "community dataset",
+                  "value": "sculpture garden in Chandigarh, India"
+                }
+              ]
+            },
+            {
+              "label": "Published coordinates",
+              "status": "compared",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q3041915",
+                  "quality": "community dataset",
+                  "value": "30.752, 76.807"
+                },
+                {
+                  "publisher": "Wikipedia",
+                  "url": "https://en.wikipedia.org/?curid=23911325",
+                  "quality": "related Wikimedia source",
+                  "value": "30.752, 76.807"
+                }
+              ]
+            },
+            {
+              "label": "Founding or inception year",
+              "status": "attributed",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q3041915",
+                  "quality": "community dataset",
+                  "value": 1957
+                }
+              ]
+            },
+            {
+              "label": "Public opening year",
+              "status": "attributed",
+              "scope": "The public opening follows the garden’s earlier construction.",
+              "citations": [
+                {
+                  "publisher": "Nek Chand Foundation",
+                  "url": "https://nekchand.org/about-nek-chand/",
+                  "quality": "foundation account",
+                  "value": 1976
+                },
+                {
+                  "publisher": "Incredible India, Ministry of Tourism",
+                  "url": "https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/rock-garden",
+                  "quality": "institutional tourism profile",
+                  "value": 1976
+                }
+              ],
+              "retrieval": "curated_reference"
+            }
+          ],
+          "evidenceLabel": "Attributed evidence",
+          "hasCuratedReference": true
+        },
+        {
+          "qid": "Q7126217",
+          "title": "Palace of Assembly",
+          "description": "building in India",
+          "latitude": 30.761111111111113,
+          "longitude": 76.80305555555556,
+          "source": "https://www.wikidata.org/wiki/Q7126217",
+          "wikiUrl": "https://en.wikipedia.org/?curid=38365580",
+          "distanceMeters": 1402,
+          "inception": null,
+          "conflictingYears": false,
+          "coordinateCheck": "compared",
+          "coordinateDifferenceMeters": 0,
+          "sourceMode": "live",
+          "snapshot": null,
+          "claims": [
+            {
+              "label": "Place description",
+              "status": "attributed",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q7126217",
+                  "quality": "community dataset",
+                  "value": "building in India"
+                }
+              ]
+            },
+            {
+              "label": "Published coordinates",
+              "status": "compared",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q7126217",
+                  "quality": "community dataset",
+                  "value": "30.761111111111113, 76.80305555555556"
+                },
+                {
+                  "publisher": "Wikipedia",
+                  "url": "https://en.wikipedia.org/?curid=38365580",
+                  "quality": "related Wikimedia source",
+                  "value": "30.76111111, 76.80305556"
+                }
+              ]
+            }
+          ],
+          "evidenceLabel": "Attributed evidence"
+        },
+        {
+          "qid": "Q25931399",
+          "title": "Chandigarh Capitol Complex",
+          "description": "UNESCO World Heritage Site in Chandigarh capital region, India",
+          "latitude": 30.759166666666665,
+          "longitude": 76.80472222222222,
+          "source": "https://www.wikidata.org/wiki/Q25931399",
+          "wikiUrl": "https://en.wikipedia.org/?curid=51101046",
+          "distanceMeters": 1137,
+          "inception": 1953,
+          "conflictingYears": false,
+          "coordinateCheck": "compared",
+          "coordinateDifferenceMeters": 0,
+          "sourceMode": "live",
+          "snapshot": null,
+          "claims": [
+            {
+              "label": "Place description",
+              "status": "attributed",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q25931399",
+                  "quality": "community dataset",
+                  "value": "UNESCO World Heritage Site in Chandigarh capital region, India"
+                }
+              ]
+            },
+            {
+              "label": "Published coordinates",
+              "status": "compared",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q25931399",
+                  "quality": "community dataset",
+                  "value": "30.759166666666665, 76.80472222222222"
+                },
+                {
+                  "publisher": "Wikipedia",
+                  "url": "https://en.wikipedia.org/?curid=51101046",
+                  "quality": "related Wikimedia source",
+                  "value": "30.75916667, 76.80472222"
+                }
+              ]
+            },
+            {
+              "label": "Founding or inception year",
+              "status": "attributed",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q25931399",
+                  "quality": "community dataset",
+                  "value": 1953
+                }
+              ]
+            },
+            {
+              "label": "World Heritage inscription year",
+              "status": "institutional",
+              "citations": [
+                {
+                  "publisher": "UNESCO World Heritage Centre",
+                  "url": "https://whc.unesco.org/en/list/1321/maps/",
+                  "quality": "institutional register",
+                  "value": 2016
+                }
+              ],
+              "scope": "The Architectural Work of Le Corbusier, an Outstanding Contribution to the Modern Movement"
+            }
+          ],
+          "evidenceLabel": "Institutional listing matched",
+          "institutionalMatch": true
+        },
+        {
+          "qid": "Q130502",
+          "title": "Punjab and Haryana High Court",
+          "description": "High Court for the states of Punjab and Haryana",
+          "latitude": 30.7573,
+          "longitude": 76.8066,
+          "source": "https://www.wikidata.org/wiki/Q130502",
+          "wikiUrl": "https://en.wikipedia.org/?curid=1824320",
+          "distanceMeters": 874,
+          "inception": 1947,
+          "conflictingYears": false,
+          "coordinateCheck": "compared",
+          "coordinateDifferenceMeters": 0,
+          "sourceMode": "live",
+          "snapshot": null,
+          "claims": [
+            {
+              "label": "Place description",
+              "status": "attributed",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q130502",
+                  "quality": "community dataset",
+                  "value": "High Court for the states of Punjab and Haryana"
+                }
+              ]
+            },
+            {
+              "label": "Published coordinates",
+              "status": "compared",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q130502",
+                  "quality": "community dataset",
+                  "value": "30.7573, 76.8066"
+                },
+                {
+                  "publisher": "Wikipedia",
+                  "url": "https://en.wikipedia.org/?curid=1824320",
+                  "quality": "related Wikimedia source",
+                  "value": "30.7573, 76.8066"
+                }
+              ]
+            },
+            {
+              "label": "Founding or inception year",
+              "status": "attributed",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q130502",
+                  "quality": "community dataset",
+                  "value": 1947
+                }
+              ]
+            }
+          ],
+          "evidenceLabel": "Attributed evidence"
+        }
+      ],
+      "endStatus": "awaiting_approval",
+      "afterApproval": "completed",
+      "archiveReadbackCount": 4
+    },
+    {
+      "goal": "Compare construction dates for the New Delhi Jantar Mantar observatory",
+      "model": {
+        "useAi": false,
+        "kind": "rules",
+        "focus": "history",
+        "order": "relevance",
+        "compareDates": true,
+        "referenceEligible": true,
+        "networkRequests": 4,
+        "toolBudgetRemaining": 12,
+        "steps": [
+          {
+            "tool": "discover_nearby",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 12
+          },
+          {
+            "tool": "lookup_records",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 12
+          },
+          {
+            "tool": "read_accounts",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 0
+          },
+          {
+            "tool": "check_register",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 0
+          },
+          {
+            "tool": "check_local_inventory",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 1
+          },
+          {
+            "tool": "compare_evidence",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 4
+          },
+          {
+            "tool": "finish_research",
+            "outcome": "complete",
+            "decision": "local policy",
+            "count": 4
+          }
+        ],
+        "elapsedMs": 6187
+      },
+      "events": [
+        {
+          "time": "2026-12-19T23:19:00.768237Z",
+          "phase": "goal",
+          "title": "Goal received",
+          "detail": "The agent will research inside the selected area. Publishing requires your approval.",
+          "level": "info",
+          "simulated": false
+        },
+        {
+          "time": "2026-12-19T23:19:00.790427Z",
+          "phase": "plan",
+          "title": "Selected discover nearby",
+          "detail": "Search Wikipedia for places near the approved centre.",
+          "level": "info",
+          "simulated": false,
+          "tool": "discover_nearby",
+          "decision": "local policy"
+        },
+        {
+          "time": "2026-12-19T23:19:02.054631Z",
+          "phase": "discover",
+          "title": "Tool returned 12 records",
+          "detail": "Added 12 observations to this task.",
+          "level": "info",
+          "simulated": false,
+          "tool": "discover_nearby"
+        },
+        {
+          "time": "2026-12-19T23:19:02.296528Z",
+          "phase": "plan",
+          "title": "Selected lookup records",
+          "detail": "Read typed, cited Wikidata statements for discovered places.",
+          "level": "info",
+          "simulated": false,
+          "tool": "lookup_records",
+          "decision": "local policy"
+        },
+        {
+          "time": "2026-12-19T23:19:03.954586Z",
+          "phase": "discover",
+          "title": "Tool returned 12 records",
+          "detail": "Added 12 observations to this task.",
+          "level": "info",
+          "simulated": false,
+          "tool": "lookup_records"
+        },
+        {
+          "time": "2026-12-19T23:19:04.102452Z",
+          "phase": "plan",
+          "title": "Selected read accounts",
+          "detail": "Read article introductions for explicit founding-year accounts.",
+          "level": "info",
+          "simulated": false,
+          "tool": "read_accounts",
+          "decision": "local policy"
+        },
+        {
+          "time": "2026-12-19T23:19:05.124082Z",
+          "phase": "discover",
+          "title": "Tool returned 0 records",
+          "detail": "The tool returned no usable matches.",
+          "level": "info",
+          "simulated": false,
+          "tool": "read_accounts"
+        },
+        {
+          "time": "2026-12-19T23:19:05.226378Z",
+          "phase": "plan",
+          "title": "Selected check register",
+          "detail": "Check the independent UNESCO World Heritage register.",
+          "level": "info",
+          "simulated": false,
+          "tool": "check_register",
+          "decision": "local policy"
+        },
+        {
+          "time": "2026-12-19T23:19:06.457577Z",
+          "phase": "discover",
+          "title": "Tool returned 0 records",
+          "detail": "The tool returned no usable matches.",
+          "level": "info",
+          "simulated": false,
+          "tool": "check_register"
+        },
+        {
+          "time": "2026-12-19T23:19:06.579818Z",
+          "phase": "plan",
+          "title": "Selected check local inventory",
+          "detail": "Read curated institutional and historical references for nearby places.",
+          "level": "info",
+          "simulated": false,
+          "tool": "check_local_inventory",
+          "decision": "local policy"
+        },
+        {
+          "time": "2026-12-19T23:19:06.598509Z",
+          "phase": "discover",
+          "title": "Tool returned 1 records",
+          "detail": "Added 1 observations to this task.",
+          "level": "info",
+          "simulated": false,
+          "tool": "check_local_inventory"
+        },
+        {
+          "time": "2026-12-19T23:19:06.650784Z",
+          "phase": "plan",
+          "title": "Selected compare evidence",
+          "detail": "Compare typed assertions and check place identities.",
+          "level": "info",
+          "simulated": false,
+          "tool": "compare_evidence",
+          "decision": "local policy"
+        },
+        {
+          "time": "2026-12-19T23:19:06.682342Z",
+          "phase": "check",
+          "title": "Evidence comparison complete",
+          "detail": "4 cards passed source and radius checks. 1 flag conflicting years.",
+          "level": "info",
+          "simulated": false,
+          "tool": "compare_evidence"
+        },
+        {
+          "time": "2026-12-19T23:19:06.762060Z",
+          "phase": "plan",
+          "title": "Selected finish research",
+          "detail": "Return checked evidence for human review.",
+          "level": "info",
+          "simulated": false,
+          "tool": "finish_research",
+          "decision": "local policy"
+        },
+        {
+          "time": "2026-12-19T23:19:06.863569Z",
+          "phase": "review",
+          "title": "Waiting for your approval",
+          "detail": "4 source-labelled cards are ready for review.",
+          "level": "info",
+          "simulated": false,
+          "tool": "finish_research"
+        }
+      ],
+      "results": [
+        {
+          "key": "H-delhi-jantar",
+          "title": "Jantar Mantar, New Delhi",
+          "aliases": [
+            "Jantar Mantar"
+          ],
+          "latitude": 28.627172,
+          "longitude": 77.216464,
+          "description": "An astronomical observatory commissioned by Maharaja Jai Singh II.",
+          "qid": "Q2045115",
+          "claims": [
+            {
+              "label": "Construction year",
+              "status": "conflicting",
+              "scope": "The Archaeological Survey inventory records two historical attributions. India’s tourism ministry gives 1724. The 1710 account remains a reported historical attribution.",
+              "citations": [
+                {
+                  "publisher": "ASI inventory, citing Pandit Gokal Chand",
+                  "url": "https://ignca.gov.in/Asi_data/87960.pdf#page=49",
+                  "quality": "archived institutional inventory",
+                  "value": 1710
+                },
+                {
+                  "publisher": "ASI inventory, citing Sir Sayyid Ahmad Khan",
+                  "url": "https://ignca.gov.in/Asi_data/87960.pdf#page=49",
+                  "quality": "archived institutional inventory",
+                  "value": 1724
+                },
+                {
+                  "publisher": "Incredible India, Ministry of Tourism",
+                  "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/delhi/jantar-mantar.html",
+                  "quality": "institutional tourism profile",
+                  "value": 1724
+                }
+              ],
+              "retrieval": "curated_reference"
+            }
+          ],
+          "source": "https://ignca.gov.in/Asi_data/87960.pdf#page=49",
+          "distanceMeters": 467,
+          "sourceMode": "archival_reference",
+          "hasCuratedReference": true,
+          "conflictingYears": true,
+          "evidenceLabel": "Historical accounts disagree"
+        },
+        {
+          "qid": "Q64798321",
+          "title": "National Charkha Museum",
+          "description": "spinning wheel museum in Connaught Place, New Delhi, India",
+          "latitude": 28.63142611,
+          "longitude": 77.21740167,
+          "source": "https://www.wikidata.org/wiki/Q64798321",
+          "wikiUrl": "https://en.wikipedia.org/?curid=61125163",
+          "distanceMeters": 299,
+          "inception": 2017,
+          "conflictingYears": false,
+          "coordinateCheck": "compared",
+          "coordinateDifferenceMeters": 0,
+          "sourceMode": "live",
+          "snapshot": null,
+          "claims": [
+            {
+              "label": "Place description",
+              "status": "attributed",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q64798321",
+                  "quality": "community dataset",
+                  "value": "spinning wheel museum in Connaught Place, New Delhi, India"
+                }
+              ]
+            },
+            {
+              "label": "Published coordinates",
+              "status": "compared",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q64798321",
+                  "quality": "community dataset",
+                  "value": "28.63142611, 77.21740167"
+                },
+                {
+                  "publisher": "Wikipedia",
+                  "url": "https://en.wikipedia.org/?curid=61125163",
+                  "quality": "related Wikimedia source",
+                  "value": "28.63142611, 77.21740167"
+                }
+              ]
+            },
+            {
+              "label": "Founding or inception year",
+              "status": "attributed",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q64798321",
+                  "quality": "community dataset",
+                  "value": 2017
+                }
+              ]
+            }
+          ],
+          "evidenceLabel": "Attributed evidence"
+        },
+        {
+          "qid": "Q48782907",
+          "title": "Madame Tussauds Delhi",
+          "description": "wax museum in India",
+          "latitude": 28.63055556,
+          "longitude": 77.21694444,
+          "source": "https://www.wikidata.org/wiki/Q48782907",
+          "wikiUrl": "https://en.wikipedia.org/?curid=55281706",
+          "distanceMeters": 305,
+          "inception": null,
+          "conflictingYears": false,
+          "coordinateCheck": "compared",
+          "coordinateDifferenceMeters": 0,
+          "sourceMode": "live",
+          "snapshot": null,
+          "claims": [
+            {
+              "label": "Place description",
+              "status": "attributed",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q48782907",
+                  "quality": "community dataset",
+                  "value": "wax museum in India"
+                }
+              ]
+            },
+            {
+              "label": "Published coordinates",
+              "status": "compared",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q48782907",
+                  "quality": "community dataset",
+                  "value": "28.63055556, 77.21694444"
+                },
+                {
+                  "publisher": "Wikipedia",
+                  "url": "https://en.wikipedia.org/?curid=55281706",
+                  "quality": "related Wikimedia source",
+                  "value": "28.63055556, 77.21694444"
+                }
+              ]
+            }
+          ],
+          "evidenceLabel": "Attributed evidence"
+        },
+        {
+          "qid": "Q7127533",
+          "title": "Palika Bazaar",
+          "description": "place in Delhi, India",
+          "latitude": 28.631,
+          "longitude": 77.2186,
+          "source": "https://www.wikidata.org/wiki/Q7127533",
+          "wikiUrl": "https://en.wikipedia.org/?curid=1357565",
+          "distanceMeters": 176,
+          "inception": null,
+          "conflictingYears": false,
+          "coordinateCheck": "compared",
+          "coordinateDifferenceMeters": 0,
+          "sourceMode": "live",
+          "snapshot": null,
+          "claims": [
+            {
+              "label": "Place description",
+              "status": "attributed",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q7127533",
+                  "quality": "community dataset",
+                  "value": "place in Delhi, India"
+                }
+              ]
+            },
+            {
+              "label": "Published coordinates",
+              "status": "compared",
+              "citations": [
+                {
+                  "publisher": "Wikidata",
+                  "url": "https://www.wikidata.org/wiki/Q7127533",
+                  "quality": "community dataset",
+                  "value": "28.631, 77.2186"
+                },
+                {
+                  "publisher": "Wikipedia",
+                  "url": "https://en.wikipedia.org/?curid=1357565",
+                  "quality": "related Wikimedia source",
+                  "value": "28.631, 77.2186"
+                }
+              ]
+            }
+          ],
+          "evidenceLabel": "Attributed evidence"
+        }
+      ],
+      "endStatus": "awaiting_approval",
+      "afterApproval": "completed",
+      "archiveReadbackCount": 4
+    }
+  ]
+}

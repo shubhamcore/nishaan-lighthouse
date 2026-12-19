@@ -1,0 +1,33 @@
+{
+  "scope": "Real local PostgreSQL and HTTP. A stale checkpoint with an interrupted comparison was seeded to simulate process loss; the live recovery scanner reclaimed it.",
+  "runAt": "2026-12-19T23:24:05.689125+00:00",
+  "status": "awaiting_approval",
+  "timeline": [
+    "Research resumed",
+    "Selected compare evidence",
+    "Evidence comparison complete",
+    "Selected finish research",
+    "Waiting for your approval"
+  ],
+  "resultCount": 4,
+  "steps": [
+    {
+      "tool": "read_snapshot",
+      "outcome": "complete"
+    },
+    {
+      "tool": "compare_evidence",
+      "outcome": "complete",
+      "decision": "local policy",
+      "count": 4
+    },
+    {
+      "tool": "finish_research",
+      "outcome": "complete",
+      "decision": "local policy",
+      "count": 4
+    }
+  ],
+  "networkRequests": 0,
+  "passed": true
+}

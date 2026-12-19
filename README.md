@@ -2,7 +2,7 @@
 
 **Source-aware fieldnotes for places hiding in plain sight.** A user starts a bounded research task; the agent plans, looks for nearby places, checks provenance and coordinates, adapts to failures, then asks a person before saving public cards. Community text, photos and optional voice notes wait for moderation.
 
-> **Submission status:** this is a working **local prototype**, not a completed hackathon submission. A Serverpod Cloud deployment and accessible GitHub URL are still required. No real-phone or user study has been completed. The accessible Arena preview is not Serverpod Cloud.
+> **Submission status:** locally verified with 112 Dart tests, 88 HTTP checks and 32 Chromium checks. Serverpod Cloud deployment, a GitHub URL, and real-device, user and expert validation are pending. [Release review](docs/RELEASE_REVIEW.md) · [Live demo](docs/evidence/nishaan-live-research-demo.mp4)
 
 ![Nishaan desktop screenshot](docs/evidence/desktop-home.png)
 

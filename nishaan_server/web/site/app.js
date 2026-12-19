@@ -75,7 +75,7 @@ function renderCards(places) {
 }
 function renderTimeline(task) {
   const events=task.events || [];
-  $('timeline').innerHTML=events.length ? events.map(e=>`<div class="timeline-item ${esc(e.level||'info')}"><strong>${esc(e.title)}</strong><small>${esc(e.detail)}</small>${e.decision?`<span class="decision-label">${esc(e.decision)}</span>`:''}${e.simulated?'<span class="simulated">SIMULATED</span>':''}</div>`).join('') : '<div class="timeline-empty"><span class="empty-orbit">✺</span><p>The research trail will appear here.</p></div>';
+  $('timeline').innerHTML=events.length ? events.map(e=>`<div class="timeline-item ${esc(e.level||'info')}"><strong>${esc(e.tool==='read_snapshot'&&e.decision?'Opening the sample archive':e.title)}</strong><small>${esc(e.detail)}</small>${e.decision?`<span class="decision-label">${esc(e.decision)}</span>`:''}${e.simulated?'<span class="simulated">SIMULATED</span>':''}</div>`).join('') : '<div class="timeline-empty"><span class="empty-orbit">✺</span><p>The research trail will appear here.</p></div>';
   const labels={queued:'Queued',running:'Research in progress',awaiting_approval:'Waiting for your review',completed:'Saved & read back',no_results:'No results found',failed:'Stopped safely'};
   $('agentStatus').textContent=labels[task.status]||task.status;
   $('agentStep').textContent=events.length ? `${String(events.length).padStart(2,'0')} EVENTS` : '—';
@@ -195,10 +195,24 @@ function pcmWav(chunks, sampleRate, count) {
 }
 async function stopVoiceRecording() {
   const rec=voiceRecording;if(!rec||rec.stopping)return;rec.stopping=true;clearTimeout(rec.timer);
-  rec.processor.disconnect();rec.source.disconnect();rec.stream.getTracks().forEach(t=>t.stop());
-  try {await rec.context.close();const blob=pcmWav(rec.chunks,rec.context.sampleRate,rec.count);$('storyAudio').value='';setVoiceBlob(blob);$('audioStatus').textContent='Recording ready. Add a full transcript before submitting.';}
+  try {
+    let blob;
+    if(rec.recorder){
+      if(rec.recorder.state!=='inactive') rec.recorder.stop();
+      if(!await rec.finished || !rec.chunks.length) throw new Error('No audio captured. Please try again.');
+      const encoded=new Blob(rec.chunks,{type:rec.recorder.mimeType});
+      const decoder=new rec.Decoder(1,1,48000);
+      const audio=await decoder.decodeAudioData(await encoded.arrayBuffer());
+      blob=pcmWav([audio.getChannelData(0)],audio.sampleRate,audio.length);
+    }else{
+      rec.processor.disconnect();rec.source.disconnect();
+      await rec.context.close();
+      blob=pcmWav(rec.chunks,rec.context.sampleRate,rec.count);
+    }
+    $('storyAudio').value='';setVoiceBlob(blob);$('audioStatus').textContent='Recording ready. Add a full transcript before submitting.';
+  }
   catch(e){$('audioStatus').textContent=e.message||'Recording could not be saved.';}
-  finally{voiceRecording=null;$('recordAudio').disabled=false;$('recordAudio').textContent='Start recording';$('storyAudio').disabled=false;}
+  finally{rec.stream.getTracks().forEach(t=>t.stop());voiceRecording=null;$('recordAudio').disabled=false;$('recordAudio').textContent='Start recording';$('storyAudio').disabled=false;}
 }
 $('recordAudio').addEventListener('click',async()=>{
   if(voiceRecording){await stopVoiceRecording();return;}
@@ -206,20 +220,34 @@ $('recordAudio').addEventListener('click',async()=>{
   $('recordAudio').disabled=true;let stream,context;
   try{
     stream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1},video:false});
-    const AudioCtx=window.AudioContext||window.webkitAudioContext;context=new AudioCtx();await context.resume();
-    const source=context.createMediaStreamSource(stream),processor=context.createScriptProcessor(4096,1,1);
-    const rec={stream,context,source,processor,chunks:[],count:0,stopping:false};voiceRecording=rec;
-    processor.onaudioprocess=event=>{
-      if(rec.stopping)return;const data=event.inputBuffer.getChannelData(0),remaining=Math.max(0,Math.floor(context.sampleRate*10)-rec.count),take=Math.min(data.length,remaining);
-      if(take){rec.chunks.push(data.slice(0,take));rec.count+=take;}
-      if(rec.count>=Math.floor(context.sampleRate*10))stopVoiceRecording();
-    };
-    source.connect(processor);processor.connect(context.destination);
+    const rec={stream,chunks:[],count:0,stopping:false};
+    const Decoder=window.OfflineAudioContext||window.webkitOfflineAudioContext;
+    if(window.MediaRecorder&&Decoder){
+      const recorder=new MediaRecorder(stream,{audioBitsPerSecond:48000});
+      rec.recorder=recorder;rec.Decoder=Decoder;
+      rec.finished=new Promise(resolve=>{
+        recorder.addEventListener('stop',()=>resolve(true),{once:true});
+        recorder.addEventListener('error',()=>resolve(false),{once:true});
+      });
+      recorder.addEventListener('dataavailable',event=>{if(event.data.size)rec.chunks.push(event.data);});
+      recorder.start(250);
+    }else{
+      const AudioCtx=window.AudioContext||window.webkitAudioContext;context=new AudioCtx();await context.resume();
+      const source=context.createMediaStreamSource(stream),processor=context.createScriptProcessor(4096,1,1);
+      Object.assign(rec,{context,source,processor});
+      processor.onaudioprocess=event=>{
+        if(rec.stopping)return;const data=event.inputBuffer.getChannelData(0),remaining=Math.max(0,Math.floor(context.sampleRate*10)-rec.count),take=Math.min(data.length,remaining);
+        if(take){rec.chunks.push(data.slice(0,take));rec.count+=take;}
+        if(rec.count>=Math.floor(context.sampleRate*10))stopVoiceRecording();
+      };
+      source.connect(processor);processor.connect(context.destination);
+    }
+    voiceRecording=rec;
     rec.timer=setTimeout(stopVoiceRecording,10000);$('storyAudio').disabled=true;$('recordAudio').textContent='Stop recording';$('recordAudio').disabled=false;
     $('audioStatus').textContent='Recording; stops automatically after 10 seconds.';
   }catch(e){if(stream)stream.getTracks().forEach(t=>t.stop());if(context)await context.close().catch(()=>{});voiceRecording=null;$('storyAudio').disabled=false;$('recordAudio').disabled=false;$('recordAudio').textContent='Start recording';$('audioStatus').textContent='Microphone unavailable or permission denied. Attach a WAV instead.';}
 });
-window.addEventListener('pagehide',()=>{if(voiceRecording){voiceRecording.stream.getTracks().forEach(t=>t.stop());voiceRecording.context.close().catch(()=>{});}});
+window.addEventListener('pagehide',()=>{if(voiceRecording){voiceRecording.stream.getTracks().forEach(t=>t.stop());voiceRecording.context?.close().catch(()=>{});}});
 async function blobBase64(blob) {return await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onerror=()=>reject(new Error('Could not read voice note.'));reader.onload=()=>resolve(String(reader.result).split(',')[1]);reader.readAsDataURL(blob);});}
 async function photoToBase64(file) {
   if(file.size>8*1024*1024) throw new Error('Choose a photo smaller than 8 MB.');

@@ -1,0 +1,167 @@
+{
+  "started": "2026-12-19T23:23:43.661Z",
+  "finished": "2026-12-19T23:24:17.965Z",
+  "base": "http://127.0.0.1:8082",
+  "results": [
+    {
+      "name": "Site serves HTML",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Initial sample is clearly labelled and has cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Map renders markers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Sample run pauses for approval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Agent history records sample tool use",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Sample results are not represented as live",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Nothing from this task was shared before approval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Approval performs database read-back",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Approved source cards appear in the shared archive",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Simulated arrival is explicitly labelled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Opt-in proximity works with an emulated browser location",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Proximity checking can be stopped",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Optional photo exposes an accessible description field",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A WAV voice note can be attached and previewed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Opt-in microphone recording works with emulated audio",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Voice note requires an accessible transcript",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Community story, photo and voice note are pending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Pending community submission is not public",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator rejects an incorrect key",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator can review the privately stored photo",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator can review private voice note and transcript",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Adversarial community markup is rendered as text in moderation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Curator approval publishes and reads back the contribution",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Shared archive escapes adversarial community markup",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Approved community photo appears in the shared archive",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Approved voice note and transcript appear in shared archive",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Owner can withdraw an approved contribution in the UI",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Task survives a page reload in the same tab",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No uncaught browser script errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile page has no horizontal page overflow",
+      "pass": true,
+      "detail": "{\"viewport\":390,\"body\":390}"
+    },
+    {
+      "name": "Mobile heading and form render",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Denied location permission is handled without breaking the page",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}
