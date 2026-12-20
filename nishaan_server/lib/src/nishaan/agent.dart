@@ -520,7 +520,9 @@ class ResearchTools {
 
   Future<List<Map<String, dynamic>>> cachedSnapshot() async {
     budget.spend();
-    final content = await File('assets/data/wikidata_snapshot.json').readAsString();
+    final content = await File(
+      'assets/data/wikidata_snapshot.json',
+    ).readAsString();
     final raw = jsonDecode(content) as List;
     return raw
         .whereType<Map>()

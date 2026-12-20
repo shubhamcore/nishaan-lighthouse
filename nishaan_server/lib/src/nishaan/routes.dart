@@ -207,7 +207,9 @@ class InfoRoute extends Route {
     }
     if (kind == 'catalog') {
       final raw =
-          jsonDecode(await File('assets/data/wikidata_snapshot.json').readAsString())
+          jsonDecode(
+                await File('assets/data/wikidata_snapshot.json').readAsString(),
+              )
               as List;
       return jsonResult({
         'places': raw,

@@ -123,7 +123,9 @@ void main() {
     () {
       final references =
           (jsonDecode(
-                    File('assets/data/historical_references.json').readAsStringSync(),
+                    File(
+                      'assets/data/historical_references.json',
+                    ).readAsStringSync(),
                   )
                   as List)
               .cast<Record>();
