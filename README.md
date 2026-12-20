@@ -2,7 +2,7 @@
 
 **Source-aware fieldnotes for places hiding in plain sight.** A user starts a bounded research task; the agent plans, looks for nearby places, checks provenance and coordinates, adapts to failures, then asks a person before saving public cards. Community text, photos and optional voice notes wait for moderation.
 
-> **Submission status:** local service and evidence package. Serverpod Cloud and real-device, user and expert validation remain open. [GitHub](https://github.com/shubhamcore/nishaan-lighthouse) · [Release review](docs/RELEASE_REVIEW.md) · [Demo](docs/DEMO_SCRIPT.md)
+> **Submission status:** [deployed on Serverpod Cloud](https://nishaan.serverpod.space). Physical devices, user evaluation, independent historical review and organizer submission remain open. [GitHub](https://github.com/shubhamcore/nishaan-lighthouse) · [Release review](docs/RELEASE_REVIEW.md) · [Demo](docs/DEMO_SCRIPT.md)
 
 ![Nishaan desktop screenshot](docs/evidence/desktop-home.png)
 
@@ -84,7 +84,7 @@ These checks create, publish and withdraw explicitly synthetic records. The live
 
 [Architecture & operations](docs/ARCHITECTURE.md) · [Track research & competitors](docs/RESEARCH.md) · [Critical reviews](docs/JUDGES.md) · [3-minute demo script](docs/DEMO_SCRIPT.md) · [30 judge questions](docs/JUDGE_QA.md) · [Final status report](docs/PROJECT_REPORT.md) · [Report PDF](docs/Nishaan_Project_Report.pdf) · [Pitch deck](docs/Nishaan_Pitch_Deck.pptx)
 
-Before submitting, the team must verify the GitHub link, authenticate to Serverpod Cloud, deploy the matching commit, verify the HTTPS app, and enter the confirmed links and team details in the official form. See [submission checklist](docs/SUBMISSION.md).
+The team can compare the commit on the public health route with GitHub and enter the verified links and team details in the official form. See [submission checklist](docs/SUBMISSION.md).
 
 ## Data, privacy and licences
 

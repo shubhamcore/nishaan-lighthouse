@@ -1,15 +1,121 @@
 {
-  "timeUtc": "2026-12-20T00:10:37.907Z",
+  "timeUtc": "2026-12-20T00:41:55.604Z",
   "scope": "Automated axe-core WCAG 2 A/AA and 2.1 A/AA checks on four browser states; incomplete checks and manual interaction/assistive-technology review remain necessary.",
   "states": [
     {
       "name": "desktop initial",
-      "passes": 26,
+      "passes": 27,
       "incomplete": [
         {
           "id": "color-contrast",
-          "impact": null,
-          "nodes": []
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".art-top > span:nth-child(1)"
+              ],
+              "html": "<span>THE WORLD AROUND YOU</span>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "target": [
+                ".art-top > span:nth-child(2)"
+              ],
+              "html": "<span>✳ &nbsp; N° 001</span>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "target": [
+                ".pin-circle"
+              ],
+              "html": "<span class=\"pin-circle\" aria-hidden=\"true\">⌖</span>",
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".art-caption > span:nth-child(2) > strong"
+              ],
+              "html": "<strong>Look a little closer.</strong>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "target": [
+                ".art-caption > span:nth-child(2) > small"
+              ],
+              "html": "<small>There’s more to this place.</small>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "target": [
+                ".art-label"
+              ],
+              "html": "<span class=\"art-label\">ILLUSTRATION · NOT A REAL PLACE</span>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "target": [
+                "div:nth-child(2) > .principle-icon"
+              ],
+              "html": "<span class=\"principle-icon\">⌘</span>",
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "div:nth-child(3) > .principle-icon"
+              ],
+              "html": "<span class=\"principle-icon\">♡</span>",
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "#region"
+              ],
+              "html": "<select id=\"region\" name=\"region\">",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                "#radius"
+              ],
+              "html": "<select id=\"radius\"><option value=\"2000\">2 km</option><option value=\"5000\" selected=\"\">5 km</option><option value=\"10000\">10 km</option></select>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                ".empty-orbit"
+              ],
+              "html": "<span class=\"empty-orbit\">✺</span>",
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".agent-bottom > span:nth-child(1)"
+              ],
+              "html": "<span>✧</span>",
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".leaflet-control-zoom-out > span[aria-hidden=\"true\"]"
+              ],
+              "html": "<span aria-hidden=\"true\">−</span>",
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".map-under > span:nth-child(1)"
+              ],
+              "html": "<span>⌖ &nbsp; <span id=\"mapHint\">Select a marker or a fieldnote to explore.</span></span>",
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "#storyText"
+              ],
+              "html": "<textarea id=\"storyText\" rows=\"4\" minlength=\"20\" maxlength=\"800\" placeholder=\"What would you like future visitors to know?\" required=\"\"></textarea>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ]
         }
       ],
       "violations": []
@@ -40,12 +146,125 @@
     },
     {
       "name": "mobile initial",
-      "passes": 27,
+      "passes": 28,
       "incomplete": [
         {
           "id": "color-contrast",
-          "impact": null,
-          "nodes": []
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".art-top > span:nth-child(1)"
+              ],
+              "html": "<span>THE WORLD AROUND YOU</span>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "target": [
+                ".art-top > span:nth-child(2)"
+              ],
+              "html": "<span>✳ &nbsp; N° 001</span>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "target": [
+                ".pin-circle"
+              ],
+              "html": "<span class=\"pin-circle\" aria-hidden=\"true\">⌖</span>",
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".art-caption > span:nth-child(2) > strong"
+              ],
+              "html": "<strong>Look a little closer.</strong>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "target": [
+                ".art-caption > span:nth-child(2) > small"
+              ],
+              "html": "<small>There’s more to this place.</small>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "target": [
+                "div:nth-child(2) > .principle-icon"
+              ],
+              "html": "<span class=\"principle-icon\">⌘</span>",
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "div:nth-child(3) > .principle-icon"
+              ],
+              "html": "<span class=\"principle-icon\">♡</span>",
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".principles-inner > div:nth-child(3) > span:nth-child(2) > strong"
+              ],
+              "html": "<strong>People before automation</strong>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            },
+            {
+              "target": [
+                ".principles-inner > div:nth-child(3) > span:nth-child(2) > small"
+              ],
+              "html": "<small>You decide what gets shared</small>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            },
+            {
+              "target": [
+                "#region"
+              ],
+              "html": "<select id=\"region\" name=\"region\">",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                "#radius"
+              ],
+              "html": "<select id=\"radius\"><option value=\"2000\">2 km</option><option value=\"5000\" selected=\"\">5 km</option><option value=\"10000\">10 km</option></select>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                ".empty-orbit"
+              ],
+              "html": "<span class=\"empty-orbit\">✺</span>",
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".agent-bottom > span:nth-child(1)"
+              ],
+              "html": "<span>✧</span>",
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".leaflet-control-zoom-out > span[aria-hidden=\"true\"]"
+              ],
+              "html": "<span aria-hidden=\"true\">−</span>",
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".map-under > span:nth-child(1)"
+              ],
+              "html": "<span>⌖ &nbsp; <span id=\"mapHint\">Select a marker or a fieldnote to explore.</span></span>",
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "#storyText"
+              ],
+              "html": "<textarea id=\"storyText\" rows=\"4\" minlength=\"20\" maxlength=\"800\" placeholder=\"What would you like future visitors to know?\" required=\"\"></textarea>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ]
         }
       ],
       "violations": []

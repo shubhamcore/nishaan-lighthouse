@@ -16,4 +16,4 @@ Worker checkpoints persist in PostgreSQL. A scanner can reclaim an expired lease
 
 ## Release
 
-The [public source repository](https://github.com/shubhamcore/nishaan-lighthouse) is the GitHub destination. Cloud sign-in, production verification, physical Android/iPhone trials, user evaluation, independent historical review and formal submission are separate pending gates. [Submission checklist](SUBMISSION.md) · [Field protocol](FIELD_VALIDATION.md)
+The [public source repository](https://github.com/shubhamcore/nishaan-lighthouse) is public. The HTTPS Cloud pilot passed production migration, live research, approval, read-back and private media withdrawal checks. Physical Android/iPhone trials, user evaluation, independent historical review and formal submission remain pending. [Submission checklist](SUBMISSION.md) · [Field protocol](FIELD_VALIDATION.md)
