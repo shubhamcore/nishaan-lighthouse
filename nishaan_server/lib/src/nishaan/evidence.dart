@@ -182,6 +182,103 @@ bool communityContextMatches(Record place, String submittedUrl) {
 String _identity(String name) =>
     name.toLowerCase().replaceAll(RegExp(r'[^a-z0-9]'), '');
 
+List<String> _terms(String text) => RegExp(
+  r'[\p{L}\p{N}]+',
+  unicode: true,
+).allMatches(text.toLowerCase()).map((match) => match[0]!).toList();
+
+int goalRelevance(Record place, String goal) {
+  const generic = {
+    'find',
+    'show',
+    'compare',
+    'check',
+    'near',
+    'about',
+    'the',
+    'and',
+    'for',
+    'of',
+    'within',
+    'what',
+    'which',
+    'was',
+    'where',
+    'dates',
+    'history',
+    'heritage',
+    'world',
+    'designation',
+    'architecture',
+    'site',
+    'sites',
+  };
+  final title = _terms(place['title'] as String? ?? '');
+  final content = title
+      .where((word) => word.length > 2 && !generic.contains(word))
+      .toSet();
+  final goalTerms = _terms(goal);
+  final match = goalTerms.toSet().intersection(content).length;
+  final phrase = ' ${goalTerms.join(' ')} '.contains(' ${title.join(' ')} ');
+  return match + (content.length >= 2 && phrase ? 8 : 0);
+}
+
+bool _institutional(Record place) =>
+    place['institutionalMatch'] == true ||
+    place['sourceMode'] == 'institutional_live';
+
+/// A separately applied structural audit. This checks the output contract and
+/// consistency of sources, never the real-world truth of historical claims.
+List<Record> verifyResearchOutput(
+  List<Record> cards,
+  double lat,
+  double lon,
+  int radius,
+) {
+  final seen = <String>{};
+  return cards.where((card) {
+    final id = card['qid'];
+    final source = card['source'];
+    final a = card['latitude'];
+    final b = card['longitude'];
+    final claims = card['claims'];
+    if (id is! String ||
+        source is! String ||
+        !validSourceUrl(source) ||
+        a is! double ||
+        b is! double ||
+        !a.isFinite ||
+        !b.isFinite ||
+        a.abs() > 90 ||
+        b.abs() > 180 ||
+        distanceMeters(lat, lon, a, b) > radius ||
+        claims is! List ||
+        claims.isEmpty) {
+      return false;
+    }
+    for (final claim in claims) {
+      if (claim is! Map || claim['label'] is! String) return false;
+      final citations = claim['citations'];
+      if (citations is! List ||
+          citations.isEmpty ||
+          citations.any(
+            (citation) =>
+                citation is! Map ||
+                citation['url'] is! String ||
+                !validSourceUrl(citation['url'] as String) ||
+                citation['value'] == null,
+          )) {
+        return false;
+      }
+      if (claim['status'] == 'conflicting' &&
+          citations.map((citation) => citation['value']).toSet().length < 2) {
+        return false;
+      }
+    }
+    return seen.add(id);
+  }).toList();
+}
+
 List<Record> comparePlaces(
   ResearchState state,
   double lat,
@@ -371,8 +468,24 @@ List<Record> comparePlaces(
       .toList();
   final focus = state.data['focus'] as String;
   final compareDates = state.data['compareDates'] == true;
+  final goal = state.data['goalText'] as String? ?? '';
+  final seeksRegister = RegExp(
+    r'\b(unesco|inscription|world heritage|heritage designation|official register)\b',
+    caseSensitive: false,
+  ).hasMatch(goal);
+  final relevanceById = {
+    for (final p in places) p['qid']: goalRelevance(p, goal),
+  };
   places.sort((a, b) {
     if (state.data['order'] != 'distance') {
+      final named = relevanceById[b['qid']]!.compareTo(
+        relevanceById[a['qid']]!,
+      );
+      if (named != 0) return named;
+      final institution = (_institutional(b) ? 1 : 0).compareTo(
+        _institutional(a) ? 1 : 0,
+      );
+      if (seeksRegister && institution != 0) return institution;
       if (compareDates) {
         final dispute = (b['conflictingYears'] == true ? 1 : 0).compareTo(
           a['conflictingYears'] == true ? 1 : 0,
@@ -384,20 +497,14 @@ List<Record> comparePlaces(
         focus,
       ).compareTo(relevanceScore(a, focus));
       if (relevance != 0) return relevance;
-      final institution =
-          (b['institutionalMatch'] == true ||
-                      b['sourceMode'] == 'institutional_live'
-                  ? 1
-                  : 0)
-              .compareTo(
-                a['institutionalMatch'] == true ||
-                        a['sourceMode'] == 'institutional_live'
-                    ? 1
-                    : 0,
-              );
       if (institution != 0) return institution;
     }
-    return (a['distanceMeters'] as int).compareTo(b['distanceMeters'] as int);
+    final distance = (a['distanceMeters'] as int).compareTo(
+      b['distanceMeters'] as int,
+    );
+    return distance != 0
+        ? distance
+        : (a['qid'] as String).compareTo(b['qid'] as String);
   });
   return places.take(4).toList();
 }

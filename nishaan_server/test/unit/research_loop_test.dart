@@ -30,19 +30,128 @@ Record journal(String tool, [String outcome = 'complete']) => {
 };
 
 void main() {
-  test('archival disagreement stays separate from live discovery and inauguration', () {
-    final references = (jsonDecode(File('data/historical_references.json').readAsStringSync()) as List).cast<Record>();
-    final state = ResearchState({'focus': 'history', 'compareDates': true, 'references': references});
-    final card = comparePlaces(state, 28.63, 77.22, 2000).single;
-    expect(card['sourceMode'], 'archival_reference');
-    expect(card['conflictingYears'], isTrue);
-    expect(card['inception'], isNull);
-    final claim = (card['claims'] as List).single as Map;
-    expect(claim['label'], 'Construction year');
-    expect(claim['retrieval'], 'curated_reference');
-    expect((claim['citations'] as List).map((s) => s['value']).toSet(), {1710, 1724});
-    expect(communityContextMatches(card, 'https://ignca.gov.in/Asi_data/87960.pdf#page=49'), isFalse);
+  test('designation intent promotes both famous and lesser-known entries', () {
+    final crowd = List.generate(
+      7,
+      (i) => <String, dynamic>{
+        'qid': 'Q${100 + i}',
+        'title': 'Garden monument $i',
+        'description': 'building museum architecture monument palace',
+        'latitude': 27.18,
+        'longitude': 78.04,
+        'years': <int>[],
+        'sourceMode': 'wikipedia_only',
+        'source': 'https://en.wikipedia.org/?curid=${100 + i}',
+      },
+    );
+    final register = [
+      for (final (id, name, year) in [
+        ('252', 'Taj Mahal', 1983),
+        ('922', 'Rani ki Vav', 2014),
+      ])
+        {
+          'qid': 'U$id',
+          'title': name,
+          'property': name,
+          'designationYear': year,
+          'source': 'https://whc.unesco.org/en/list/$id/',
+          'sourceMode': 'institutional_live',
+          'description': 'World Heritage property',
+          'distanceMeters': 300,
+          'latitude': 27.181,
+          'longitude': 78.04,
+        },
+    ];
+    final cards = comparePlaces(
+      ResearchState({
+        'focus': 'architecture',
+        'goalText':
+            'Find architecture and verify its World Heritage designation',
+        'nearby': crowd,
+        'register': register,
+      }),
+      27.18,
+      78.04,
+      5000,
+    );
+    expect(cards.take(2).map((p) => p['title']).toSet(), {
+      'Taj Mahal',
+      'Rani ki Vav',
+    });
+    expect(verifyResearchOutput(cards, 27.18, 78.04, 5000), hasLength(4));
+    expect(
+      verifyResearchOutput(
+        [
+          {...cards.first, 'source': 'https://127.0.0.1'},
+        ],
+        27.18,
+        78.04,
+        5000,
+      ),
+      isEmpty,
+    );
   });
+
+  test(
+    'account tool accepts only a short distinct list of observed place IDs',
+    () {
+      final valid = parseResearchAction(
+        call('read_accounts', '{"place_ids":["Q2"]}'),
+        ['read_accounts'],
+        ['Q1', 'Q2'],
+      );
+      expect(valid.placeIds, ['Q2']);
+      for (final invalid in [
+        '{"place_ids":["Q9"]}',
+        '{"place_ids":["Q1","Q1"]}',
+        '{"place_ids":["Q1"],"url":"https://example.invalid"}',
+      ]) {
+        expect(
+          () => parseResearchAction(
+            call('read_accounts', invalid),
+            ['read_accounts'],
+            ['Q1'],
+          ),
+          throwsFormatException,
+        );
+      }
+    },
+  );
+
+  test(
+    'archival disagreement stays separate from live discovery and inauguration',
+    () {
+      final references =
+          (jsonDecode(
+                    File('data/historical_references.json').readAsStringSync(),
+                  )
+                  as List)
+              .cast<Record>();
+      final state = ResearchState({
+        'focus': 'history',
+        'compareDates': true,
+        'references': references,
+      });
+      final card = comparePlaces(state, 28.63, 77.22, 2000).single;
+      expect(card['sourceMode'], 'archival_reference');
+      expect(card['conflictingYears'], isTrue);
+      expect(card['inception'], isNull);
+      final claim = (card['claims'] as List).single as Map;
+      expect(claim['label'], 'Construction year');
+      expect(claim['retrieval'], 'curated_reference');
+      expect((claim['citations'] as List).map((s) => s['value']).toSet(), {
+        1710,
+        1724,
+      });
+      expect(
+        communityContextMatches(
+          card,
+          'https://ignca.gov.in/Asi_data/87960.pdf#page=49',
+        ),
+        isFalse,
+      );
+    },
+  );
 
   test('model receives a different menu after a source fails', () async {
     final state = ResearchState({'focus': 'history'});

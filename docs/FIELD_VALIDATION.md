@@ -21,3 +21,8 @@ Recruit users with differing familiarity with the area and one qualified heritag
 
 Give the expert a blinded sample of cards with both supporting and conflicting material and ask them to independently grade each individual statement for identity, event scope, historical support, source dependence and suitability for public display. Record examples of disagreements with the output and classify missing evidence separately from factual error. Preserve the reviewer’s notes privately unless they agree to attribution; report sample size, locations, method and failures with the results.
 
+## Recording sheet
+
+Recruit 6–10 participants with a mix of local residents and first-time visitors. Use the same two tasks on each platform, without prompting after the start. Record one row per task as `participant code, phone/OS/browser, task, outcome, duration, source correctly interpreted, quote permission, issue reference`. Keep raw personal data and consent records outside the public repository. Report completion over the full recruited sample, including interruptions and permission denial.
+
+For independent claim review, sample at least 20 claim cards across major and lesser-known sites. Include both curated references and live source comparisons, plus disputes and missing dates. Ask two reviewers to label identity, event type, citation support and source dependence before seeing the agent arm. Report agreement and adjudication separately. The paired technical benchmark does not substitute for this study.

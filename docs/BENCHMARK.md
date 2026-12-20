@@ -1,4 +1,34 @@
-# Evaluation and reproducibility
+# Three-arm paired benchmark
+
+The evaluation runs 32 predeclared scenarios across eleven geographic centres. Cases cover prominent places, lesser-known places, conflicting and missing accounts, unknown places, controlled source failures, and malicious goal text submitted to the permission boundary. The [first run](evidence/paired-benchmark-initial.json) and [year-scored run](evidence/paired-benchmark.json) retain every case.
+
+| Year-scored run | Legacy | Deterministic | AI-enabled |
+|---|---:|---:|---:|
+| Scenarios meeting their declared goal | 5/32 | 25/32 | 25/32 |
+| Correct retrieval or expected empty result | 14/32 | 25/32 | 25/32 |
+| Cases with the requested citation support | 0/27 | 20/27 | 20/27 |
+| Expected review or clarification status | 20/32 | 32/32 | 32/32 |
+| Median replay worker time | 2 ms | 11 ms | 921 ms |
+| Source and model requests | 45 | 88 | 136 |
+| Accepted model choices | — | — | 32/47 attempts |
+
+Both revised arms passed all three Agra goals, including the general architecture and designation prompt, the named Taj Mahal prompt, and the Agra Fort prompt. The old workflow missed all three under the same corpus. The AI arm changed tool order in 12 cases and supplied seven targeted account lookups. It added zero paired goal wins. The earlier run also yielded 25/32 for both revised arms, despite accepting 57 of 60 model attempts. In the year-scored run, 14 AI cases completed without an accepted model choice. Provider receipts reported 15,191 input tokens and 4,096 output tokens in aggregate, with cost zero reported in 18 cases and cost omitted in the others. These figures do not establish future provider prices.
+
+| Arm | Execution |
+|---|---|
+| Legacy | Wikimedia discovery and enrichment plus the former relevance ranking and snapshot fallback. |
+| Deterministic | The current production worker and ranking with model consent off. |
+| AI-enabled | The same production worker and ranking with real provider requests and the same tool permission policy. |
+
+All three arms receive identical place, radius and goal inputs. A single [frozen corpus](evidence/paired-source-corpus.json) preserves captured records, actual source failures and timestamps. Each arm sees the same available records for an equivalent query. Tool limits and account selection can change the subset the arm requests. Controlled outages are labelled by case alongside any captured upstream failures. The shared replay avoids order-dependent source rate limiting, while model requests contact the provider. Latency includes actual model time and excludes upstream replay capture for every arm. This measures worker behavior under paired sources. The case mix and frozen corpus limit generalization to other places and gateway traffic.
+
+The scorer records intended place retrieval, citation support for the requested event, completion, wall time, source/model request counts, provider-reported tokens and cost, and the observed tool trace. Generic identity cases require an attached source. Inscription cases require the matching UNESCO property and year. Dispute cases require both inventoried years. Unknowns report citation support as inapplicable. Unreported provider costs remain null. A completed task can still fail its retrieval or evidence target. No benchmark case publishes anything.
+
+From `nishaan_server`, run `dart run tool/paired_benchmark.dart` to replay the saved corpus. `--capture` intentionally refreshes source availability and overwrites the corpus before scoring, so preserve the checked-in corpus for a paired reproduction. The runner reads the operator-configured AI provider and applies the same request limits as the app.
+
+---
+
+## Historical evaluation and reproducibility
 
 ## Snapshot of executed checks
 

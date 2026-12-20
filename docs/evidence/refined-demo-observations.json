@@ -1,0 +1,393 @@
+{
+  "recordedAt": "2026-12-20T00:10:55.903Z",
+  "scope": "Local service; live discovery and curated citations; scripted approval; separately labelled fault injection",
+  "live": {
+    "status": "awaiting_approval",
+    "steps": [
+      {
+        "tool": "check_register",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 1
+      },
+      {
+        "tool": "discover_nearby",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 12
+      },
+      {
+        "tool": "lookup_records",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 12
+      },
+      {
+        "tool": "read_accounts",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 0
+      },
+      {
+        "tool": "check_local_inventory",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 1
+      },
+      {
+        "tool": "compare_evidence",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 4
+      },
+      {
+        "tool": "finish_research",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 4
+      }
+    ],
+    "modelToolSelections": 0,
+    "events": [
+      {
+        "title": "Goal received",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Planner fallback",
+        "level": "warning",
+        "simulated": false
+      },
+      {
+        "title": "Selected check register",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Tool returned 1 records",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected discover nearby",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Tool returned 12 records",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected lookup records",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Tool returned 12 records",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected read accounts",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Tool returned 0 records",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected check local inventory",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Tool returned 1 records",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected compare evidence",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Evidence comparison complete",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected finish research",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Waiting for your approval",
+        "level": "info",
+        "simulated": false
+      }
+    ],
+    "cards": [
+      {
+        "title": "Chandigarh Capitol Complex",
+        "sourceMode": "live",
+        "conflictingYears": false,
+        "institutionalMatch": true
+      },
+      {
+        "title": "Rock Garden of Chandigarh",
+        "sourceMode": "live",
+        "conflictingYears": false
+      },
+      {
+        "title": "Chandigarh Bird Park",
+        "sourceMode": "live",
+        "conflictingYears": false
+      },
+      {
+        "title": "Chandigarh Golf Club",
+        "sourceMode": "live",
+        "conflictingYears": false
+      }
+    ]
+  },
+  "approval": "The application confirmed Saved & read back after scripted approval.",
+  "dispute": {
+    "status": "awaiting_approval",
+    "steps": [
+      {
+        "tool": "discover_nearby",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 12
+      },
+      {
+        "tool": "lookup_records",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 12
+      },
+      {
+        "tool": "read_accounts",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 0
+      },
+      {
+        "tool": "check_register",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 0
+      },
+      {
+        "tool": "check_local_inventory",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 1
+      },
+      {
+        "tool": "compare_evidence",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 4
+      },
+      {
+        "tool": "finish_research",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 4
+      }
+    ],
+    "modelToolSelections": 0,
+    "events": [
+      {
+        "title": "Goal received",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected discover nearby",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Tool returned 12 records",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected lookup records",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Tool returned 12 records",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected read accounts",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Tool returned 0 records",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected check register",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Tool returned 0 records",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected check local inventory",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Tool returned 1 records",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected compare evidence",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Evidence comparison complete",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected finish research",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Waiting for your approval",
+        "level": "info",
+        "simulated": false
+      }
+    ],
+    "cards": [
+      {
+        "title": "Jantar Mantar, New Delhi",
+        "sourceMode": "archival_reference",
+        "conflictingYears": true
+      },
+      {
+        "title": "Madame Tussauds Delhi",
+        "sourceMode": "live",
+        "conflictingYears": false
+      },
+      {
+        "title": "National Charkha Museum",
+        "sourceMode": "live",
+        "conflictingYears": false
+      },
+      {
+        "title": "Palika Bazaar",
+        "sourceMode": "live",
+        "conflictingYears": false
+      }
+    ]
+  },
+  "controlledRecovery": {
+    "status": "awaiting_approval",
+    "steps": [
+      {
+        "tool": "read_snapshot",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 15
+      },
+      {
+        "tool": "compare_evidence",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 4
+      },
+      {
+        "tool": "finish_research",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 4
+      }
+    ],
+    "modelToolSelections": 0,
+    "events": [
+      {
+        "title": "Goal received",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Injected failure",
+        "level": "warning",
+        "simulated": true
+      },
+      {
+        "title": "Selected read snapshot",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Tool returned 15 records",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected compare evidence",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Evidence comparison complete",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Selected finish research",
+        "level": "info",
+        "simulated": false
+      },
+      {
+        "title": "Waiting for your approval",
+        "level": "info",
+        "simulated": false
+      }
+    ],
+    "cards": [
+      {
+        "title": "Rock Garden of Chandigarh",
+        "sourceMode": "snapshot",
+        "conflictingYears": false
+      },
+      {
+        "title": "Government Museum and Art Gallery, Chandigarh",
+        "sourceMode": "snapshot",
+        "conflictingYears": false
+      },
+      {
+        "title": "Chandigarh Capitol Complex",
+        "sourceMode": "snapshot",
+        "conflictingYears": false
+      },
+      {
+        "title": "Punjab and Haryana High Court",
+        "sourceMode": "snapshot",
+        "conflictingYears": false
+      }
+    ]
+  }
+}

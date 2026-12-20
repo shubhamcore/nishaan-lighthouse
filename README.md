@@ -2,7 +2,7 @@
 
 **Source-aware fieldnotes for places hiding in plain sight.** A user starts a bounded research task; the agent plans, looks for nearby places, checks provenance and coordinates, adapts to failures, then asks a person before saving public cards. Community text, photos and optional voice notes wait for moderation.
 
-> **Submission status:** locally verified with 112 Dart tests, 88 HTTP checks and 32 Chromium checks. Serverpod Cloud deployment, a GitHub URL, and real-device, user and expert validation are pending. [Release review](docs/RELEASE_REVIEW.md) · [Live demo](docs/evidence/nishaan-live-research-demo.mp4)
+> **Submission status:** local service and evidence package. Serverpod Cloud and real-device, user and expert validation remain open. [GitHub](https://github.com/shubhamcore/nishaan-lighthouse) · [Release review](docs/RELEASE_REVIEW.md) · [Demo](docs/DEMO_SCRIPT.md)
 
 ![Nishaan desktop screenshot](docs/evidence/desktop-home.png)
 
@@ -10,23 +10,16 @@
 
 - Serverpod 4.2.0 serves the responsive HTML/JS interface and JSON API, runs bounded workers, and stores tasks, events and story records in PostgreSQL. Photos and voice notes use Serverpod **private** storage, with database storage as the local fallback.
 - The live agent chooses from a changing read-only tool menu, using its prior observations to look up records, read historical accounts, check the UNESCO register, compare claims, or ask for better location detail. With AI consent it can make up to three structured model decisions. If the provider fails, local policy continues from existing evidence. Both paths enforce tool and request budgets, allowed hosts, and human approval.
+- Account lookups can target up to five observed place IDs. A named-place signal and an explicit institutional intent influence ranking. A separate pre-review audit checks card identity, search radius, citation links and the shape of conflicting claims.
 - The timeline and completed observations are checkpointed in PostgreSQL. After a restart a worker can reclaim stale tasks using row locks and a fenced lease. Approved cards show claim-level citations and preserve conflicting founding-year accounts. Wikipedia and Wikidata are treated as related sources. UNESCO inscriptions are scoped to the property and are independent of the Wikimedia evidence.
 - Community submissions flag links that match the researched place. A curator can attest they checked a link and still publish the contribution as a memory whose account remains unverified.
 - Human approval precedes publication; the server independently reads saved records back and compares their source URLs and coordinates. This verifies persistence, **not the truth of the claims**.
 - Opt-in browser proximity shows a banner within 200 m; browser speech synthesis reads a card on request. A separate button clearly marks a **simulated** arrival. Device location is not sent to the server.
 - Community submissions require consent and a source URL. Photos are re-encoded without JPEG metadata. Voice notes can be recorded or attached as mono 8 kHz 16-bit PCM WAV, up to 10 seconds, with a contributor-supplied transcript; non-audio WAV chunks are stripped. Both media types are private until moderation. The owner can withdraw a contribution and delete both files; text and transcript remain in private task history. Audio content itself is not anonymised.
 
-## Evidence, not a claim of universal accuracy
+## Evidence
 
-| Prior archive evidence | Result | Scope |
-|---|---:|---|
-| Full Dart suite | **104/104** | 103 project unit cases plus 1 scaffold greeting integration test |
-| Local HTTP integration | **88/88** | Includes model/source fallback, streaming body limits, approval, moderation, audio/photo storage and withdrawal; test-mode server |
-| Browser checks | **32/32** | Chromium desktop/mobile, emulated location, no real phone |
-| Synthetic policy benchmark | **42/42** guarded vs **20/42** naive baseline | Hand-labelled 20 supported / 22 unsupported fixtures; not factual accuracy or representative performance |
-| Automated axe checks | **0 detected violations** in four states | Automated WCAG-tagged checks only; manual review remains |
-
-The table describes the supplied archive. See [current verification](docs/RELEASE_REVIEW.md) for the repaired build. The [earlier 71-second recording](docs/evidence/nishaan-demo.mp4) shows a one-call planner and a simulated outage. Use the [current three-minute demo plan](docs/DEMO_SCRIPT.md) for the multi-tool workflow.
+The [32-scenario benchmark](docs/BENCHMARK.md) compares the old workflow, deterministic worker, and AI-enabled worker using captured source replay and real model requests. The [release review](docs/RELEASE_REVIEW.md) records test totals, benchmark limits, deployment status, and field-validation gaps.
 
 ## Run locally
 
@@ -91,7 +84,7 @@ These checks create, publish and withdraw explicitly synthetic records. The live
 
 [Architecture & operations](docs/ARCHITECTURE.md) · [Track research & competitors](docs/RESEARCH.md) · [Critical reviews](docs/JUDGES.md) · [3-minute demo script](docs/DEMO_SCRIPT.md) · [30 judge questions](docs/JUDGE_QA.md) · [Final status report](docs/PROJECT_REPORT.md) · [Report PDF](docs/Nishaan_Project_Report.pdf) · [Pitch deck](docs/Nishaan_Pitch_Deck.pptx)
 
-Before submitting, the team must authenticate to Serverpod Cloud and GitHub outside this workspace, deploy and test the Cloud app, push this repository, confirm organizer deadlines, and enter real links/team details in the official submission form. See [submission checklist](docs/SUBMISSION.md). No credentials, public repository or Cloud project were available here.
+Before submitting, the team must verify the GitHub link, authenticate to Serverpod Cloud, deploy the matching commit, verify the HTTPS app, and enter the confirmed links and team details in the official form. See [submission checklist](docs/SUBMISSION.md).
 
 ## Data, privacy and licences
 

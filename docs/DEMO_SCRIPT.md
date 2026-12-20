@@ -1,6 +1,6 @@
 # Three-minute Nishaan demo
 
-Rehearse on a disposable instance with migrations applied. Keep sample mode and simulated failure off for the live research run. Use a real operator User-Agent and a working AI credential if your provider requires one. The [2:35 local recording](evidence/nishaan-live-research-demo.mp4) shows a completed run with scripted approval. The table below is a three-minute talk track.
+The [refined local recording](evidence/nishaan-refined-demo.mp4) shows actual live source retrieval, a provider fallback, a cited disagreement, scripted approval and a separate labelled outage simulation. The [observations](evidence/refined-demo-observations.json) identify the decisions that actually ran. The [paired tool traces](evidence/paired-benchmark.json) capture real contextual model choices under source replay. Use the talk track below when the live provider is available.
 
 | Time | On screen | Talk track |
 |---|---|---|

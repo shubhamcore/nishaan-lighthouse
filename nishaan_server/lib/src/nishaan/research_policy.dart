@@ -8,7 +8,7 @@ const researchTools = <String, String>{
   'lookup_records':
       'Read typed, cited Wikidata statements for discovered places.',
   'read_accounts':
-      'Read article introductions for explicit founding-year accounts.',
+      'Read article introductions for explicit founding-year accounts. Prioritize place IDs relevant to the goal or with missing dates.',
   'check_register': 'Check the independent UNESCO World Heritage register.',
   'check_local_inventory':
       'Read curated institutional and historical references for nearby places.',
@@ -44,8 +44,8 @@ class ResearchState {
     final step = steps.last as Map;
     if (const {
       'discover_nearby',
-      'expand_nearby',
       'lookup_records',
+      'expand_nearby',
       'read_accounts',
       'check_register',
     }.contains(step['tool'])) {
@@ -134,10 +134,27 @@ class ResearchState {
     'institutionalMatches': records('register').length,
     'localReferences': records('references').length,
     'checkedCards': records('checked').length,
+    'candidates': [
+      for (final place in records('nearby').take(12))
+        {
+          'id': place['qid'],
+          'title': place['title'],
+          'description': place['description'],
+          'hasTypedDate': records('records').any(
+            (row) =>
+                row['qid'] == place['qid'] &&
+                (row['years'] as List? ?? []).isNotEmpty,
+          ),
+        },
+    ],
   };
 }
 
-String parseResearchCall(Record response, List<String> allowed) {
+({String name, List<String> placeIds}) parseResearchAction(
+  Record response,
+  List<String> allowed,
+  List<String> eligibleIds,
+) {
   try {
     final calls = response['choices'][0]['message']['tool_calls'] as List;
     final call = calls.single as Map;
@@ -145,14 +162,25 @@ String parseResearchCall(Record response, List<String> allowed) {
     final name = fn['name'] as String;
     final arguments = fn['arguments'];
     final args = arguments is String ? jsonDecode(arguments) : arguments;
-    if (call['type'] != 'function' ||
-        !allowed.contains(name) ||
-        args is! Map ||
-        args.isNotEmpty) {
+    if (call['type'] != 'function' || !allowed.contains(name) || args is! Map) {
       throw const FormatException();
     }
-    return name;
+    if (args.isEmpty) return (name: name, placeIds: <String>[]);
+    final ids = args['place_ids'];
+    if (name != 'read_accounts' ||
+        args.length != 1 ||
+        ids is! List ||
+        ids.isEmpty ||
+        ids.length > 5 ||
+        ids.toSet().length != ids.length ||
+        ids.any((id) => id is! String || !eligibleIds.contains(id))) {
+      throw const FormatException();
+    }
+    return (name: name, placeIds: ids.cast<String>());
   } catch (_) {
     throw const FormatException('Disallowed or malformed research tool call');
   }
 }
+
+String parseResearchCall(Record response, List<String> allowed) =>
+    parseResearchAction(response, allowed, const []).name;

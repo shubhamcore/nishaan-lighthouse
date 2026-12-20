@@ -8,8 +8,10 @@ from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 from PIL import Image, ImageOps
 from pathlib import Path
 import os
+from final_evidence import benchmark, dart_total, tests
+from tempfile import gettempdir
 ROOT=Path(__file__).resolve().parents[1]; E=ROOT/'docs/evidence'; OUT=ROOT/'docs/Nishaan_Pitch_Deck.pptx'
-TMP=Path('/home/user/.cache/nishaan/deck');TMP.mkdir(parents=True,exist_ok=True)
+TMP=Path(gettempdir())/'nishaan-refined-deck';TMP.mkdir(parents=True,exist_ok=True)
 prs=Presentation();prs.slide_width=Inches(13.333333);prs.slide_height=Inches(7.5)
 prs.core_properties.title='Nishaan — stories, rooted in place';prs.core_properties.subject='LightHouse Track 03 · local prototype';prs.core_properties.author='Nishaan contributors';prs.core_properties.comments='Conceptual AI-generated imagery and sample data are explicitly labelled.'
 DARK='233A2D'; INK='20362B'; MUTED='51675A'; RUST='A96E46'; CREAM='F7F7F1'; WHITE='FFFEFA'; PALE='E9EFE5'; BORDER='D5E0D2'; GOLD='C99C72'; WARM='F5EADF'
@@ -73,20 +75,20 @@ for i,(head,body) in enumerate([('Browse nearby','Map, source link and uncertain
 # crop from full-page evidence to the workbench
 im=Image.open(E/'desktop-workflow.png').crop((45,1270,1370,2200));im.save(TMP/'workbench.png')
 image(s,TMP/'workbench.png',5.72,2.05,6.86,4.8);chip(s,5.95,6.43,2.65,'SAMPLE VIEW  /  LOCAL RUN',WHITE,INK)
-notes(s,'Screenshot is a sample task using rules-based planning. A different recording shows a real model call and a simulated outage.')
+notes(s,'Screenshot is a sample task using rules-based planning. The demo and benchmark label live evidence and controlled failure separately.')
 # 4 — workflow diagram
 s=prs.slides.add_slide(prs.slide_layouts[6]);s.background.fill.solid();s.background.fill.fore_color.rgb=color(CREAM)
-s.shapes.add_picture(str(E/'workflow.png'), Inches(.08), Inches(.32), width=Inches(13.17), height=Inches(6.76));notes(s,'The agent is user-started. A model selects focus/order but deterministic code validates and runs tools. The user must approve publication. Read-back checks persistence, not history.')
+s.shapes.add_picture(str(E/'workflow-refined.png'), Inches(.08), Inches(.32), width=Inches(13.17), height=Inches(6.76));notes(s,'The agent is user-started. An optional model selects eligible tools and can nominate observed place IDs for account lookup. The user must approve publication. Read-back checks persistence, not history.')
 # 5 — adaptation
-s=base('03 / A demonstrated agent loop','A failure is visible. So is the recovery.',5,'Recorded on a local test server; the source outage was intentionally injected.')
-image(s,E/'demo-agent.png',.7,2.05,7.25,4.18)
-text(s,8.31,2.13,3.97,.40,'OBSERVED IN THE RECORDING',10,RUST,bold=True)
-for i,(a,b) in enumerate([('Real structured plan','External AI selected an allowed tool.'),('Simulated outage','No claim that a real outage occurred.'),('Labelled fallback','Four sample cards, then explicit approval.'),('4 / 4 read back','Persistence verified, not factual truth.')]):
+s=base('03 / An adaptive research loop','Each decision has a visible trail.',5,'The local demo shows live research and scripted user approval.')
+image(s,E/'desktop-home.png',.7,2.05,7.25,4.18)
+text(s,8.31,2.13,3.97,.40,'WHAT TO WATCH',10,RUST,bold=True)
+for i,(a,b) in enumerate([('Contextual tool choices','Observed IDs can target article research.'),('Independent register','UNESCO designation has a distinct scope.'),('Conflicting accounts','Each historical attribution stays visible.'),('Approval and read-back','The database confirms the saved records.')]):
  y=2.65+i*.84;text(s,8.32,y,3.78,.30,a,15,INK,bold=True);text(s,8.32,y+.29,3.78,.33,b,12,MUTED)
-notes(s,'The latest API suite separately saw rules fallback, while this recorded run used a live model. Automation clicked approval. No live two-source success is claimed.')
+notes(s,'The full demo and source-failure evidence are linked from the repository.')
 # 6 — architecture diagram
 s=prs.slides.add_slide(prs.slide_layouts[6]);s.background.fill.solid();s.background.fill.fore_color.rgb=color(CREAM)
-s.shapes.add_picture(str(E/'architecture.png'), Inches(.42), Inches(0), width=Inches(12.5), height=Inches(7.5));notes(s,'Serverpod serves the website and API, runs the bounded agent, persists task/event/story records to PostgreSQL and stores media privately. Cloud deployment is still missing.')
+s.shapes.add_picture(str(E/'architecture-refined.png'), Inches(.42), Inches(0), width=Inches(12.5), height=Inches(7.5));notes(s,'Serverpod serves the website and API, runs the bounded agent, persists task/event/story records to PostgreSQL and stores media privately. Cloud deployment is still missing.')
 # 7 — people
 s=base('04 / Consent and care','Community stories stay under human control.',7,'Photo and short audio are optional; publication is never automatic.')
 for x,num,title,body in [(0.68,'01','Contribute','A source, permission and a place are required. Voice notes include a transcript.'),(4.83,'02','Review','Photos and WAV audio stay private until a moderator reviews and approves.'),(8.98,'03','Withdraw','The owner can unpublish and request media deletion; failed deletion can be retried.')]:
@@ -94,15 +96,19 @@ for x,num,title,body in [(0.68,'01','Contribute','A source, permission and a pla
 rect(s,.68,5.45,11.95,.72,WARM);text(s,.93,5.67,11.4,.30,'Limits: text and transcripts remain in private history; spoken words are not anonymised.',14,'73583F',bold=True)
 notes(s,'JPEG and non-audio WAV metadata are stripped; this does not remove private speech. Storage failure retry has not been fault-injected. No real phone test.')
 # 8 — benchmark
-s=base('05 / Measured carefully','A policy check, not a claim of truth.',8,'The same 42 hand-designed synthetic candidates were tested against two approaches.')
-text(s,.72,2.18,3.1,.32,'SYNTHETIC POLICY AGREEMENT',11,RUST,bold=True)
-text(s,.72,2.90,3.0,.45,'Naive accept-all',19,INK,'DejaVu Serif');rect(s,3.76,2.9,6.6,.36,'E1E8DC');rect(s,3.76,2.9,3.14,.36,'B78056');text(s,10.63,2.82,1.45,.5,'20 / 42',22,INK,bold=True)
-text(s,.72,3.89,3.0,.45,'Nishaan guard',19,INK,'DejaVu Serif');rect(s,3.76,3.89,6.6,.36,'E1E8DC');rect(s,3.76,3.89,6.6,.36,'3D684A');text(s,10.63,3.81,1.45,.5,'42 / 42',22,INK,bold=True)
-rect(s,.72,5.07,11.95,.91,PALE);text(s,.96,5.30,11.4,.47,'20 positive / 22 negative cases. Labels were designed around the validator; results are not representative accuracy.',14,INK)
-notes(s,'Baseline: accept the first candidate without checking; guard: the actual candidate policy. Precision and recall are reported only for this synthetic fixture. This is not real-world factual accuracy.')
+n, arms = benchmark()
+s=base('05 / Paired benchmark','Three workflows, shared source inputs.',8,f'{n} fixed scenarios. Source replay and actual AI requests.')
+text(s,.72,2.12,4.6,.32,'SCENARIO GOALS MET',11,RUST,bold=True)
+for i,(arm,label,fill) in enumerate([('legacy','Previous workflow','B78056'),('rules','Deterministic','3D684A'),('ai','AI-enabled','4A7960')]):
+ y=2.67+.68*i; results=arms[arm]
+ text(s,.72,y,3.0,.36,label,16,INK,'DejaVu Serif');rect(s,3.76,y+.06,6.6,.30,'E1E8DC')
+ if results['goals']:rect(s,3.76,y+.06,6.6*results['goals']/n,.30,fill)
+ text(s,10.63,y-.03,1.55,.42,f"{results['goals']} / {n}",19,INK,bold=True)
+rect(s,.72,5.07,11.95,.91,PALE);text(s,.96,5.30,11.4,.47,f"The model made {arms['ai']['choices']} accepted tool choices. Read the paired results and provider usage in BENCHMARK.md.",14,INK)
+notes(s,'Retrieval and citation support are operational benchmark outcomes; independent field and historical review remain open.')
 # 9 — test evidence
 s=base('06 / Evidence and limits','Built, exercised and corrected locally.',9,'These builder-authored checks overlap; they are not independent real-world trials.')
-for x,n,label,detail in [(0.72,'104 / 104','Dart suite','103 unit + 1 scaffold integration'),(4.88,'88 / 88','API checks','Local test server, synthetic data'),(9.02,'32 / 32','Browser checks','Chromium; emulated phone sensors')]:
+for x,n,label,detail in [(0.72,f'{dart_total()} / {dart_total()}','Dart suite','Includes PostgreSQL integration'),(4.88,' / '.join(map(str,tests('final-api-results.json'))),'API checks','Local test server'),(9.02,' / '.join(map(str,tests('final-browser-results.json'))),'Browser checks','Chromium with emulated sensors')]:
  rect(s,x,2.30,3.60,1.86,WHITE,BORDER,True);text(s,x+.24,2.61,3.12,.57,n,29,INK,'DejaVu Serif');text(s,x+.24,3.28,3.1,.25,label,14,INK,bold=True);text(s,x+.24,3.62,3.1,.27,detail,10,MUTED)
 rect(s,.72,4.73,11.9,1.04,PALE);text(s,.98,4.98,11.35,.30,'Automated axe: 0 detected violations in 4 states; 1 incomplete category in each.',15,INK,bold=True);text(s,.98,5.34,11.4,.23,'No full accessibility, security, load or real-phone audit has been completed.',12,MUTED)
 notes(s,'An earlier SPA 404 masking error, low contrast and an audio CSP issue were found and fixed. Full logs include failures and retests. Test suites should run sequentially in a constrained environment.')
@@ -114,11 +120,11 @@ for i,(name,what,imp) in enumerate(rows):
 text(s,.72,6.17,11.8,.33,'Sources: izi.TRAVEL · VoiceMap · Museum.cy / ReInHerit. Details and links in RESEARCH.md.',10,MUTED)
 notes(s,'The comparison is desk research. Public claims were not independently tested. Museum.cy was second prize in the separate 2024 ReInHerit Nicosia event.')
 # 11 — next steps
-s=base('08 / What remains','A promising prototype — not a finished submission.',11,'The official guide requires an accessible GitHub repository and a Serverpod Cloud deployment.')
-for i,(status,title,body) in enumerate([('BLOCKED','Deploy and publish','Account holder must deploy, test Cloud, publish the repository and submit the form.'),('NOT YET VALIDATED','Test with people','Real phones, screen readers, informed consent and local field evaluation.'),('NOT YET VERIFIED','Review historical claims','Independent experts and representative cases; read-back is not fact-checking.')]):
+s=base('08 / What remains','What remains for submission.',11,'The official guide requires an accessible GitHub repository and a Serverpod Cloud deployment.')
+for i,(status,title,body) in enumerate([('PENDING','Cloud rollout','Sign in to Serverpod Cloud, deploy the public GitHub commit, verify HTTPS and submit.'),('NOT YET VALIDATED','Test with people','Real phones, screen readers, informed consent and local field evaluation.'),('NOT YET VERIFIED','Review historical claims','Independent experts and representative cases; read-back is not fact-checking.')]):
  y=2.11+i*1.18;rect(s,.73,y,11.85,1.00,WHITE,BORDER,True);text(s,.95,y+.18,1.83,.22,status,9,RUST,bold=True);text(s,2.93,y+.14,3.18,.33,title,18,INK,'DejaVu Serif');text(s,6.23,y+.17,5.85,.55,body,13,MUTED)
-text(s,.73,6.20,11.7,.34,'No verified 95/100 score, user impact, Cloud deployment or final submission is claimed.',14,INK,bold=True)
-notes(s,'Post-fix model critiques were 64, 60 and 20 on an internal rubric. They were automated, shared a gateway, and one contained factual errors. They are not official human scores.')
+text(s,.73,6.20,11.7,.34,'Cloud verification, field validation and expert review remain open.',14,INK,bold=True)
+notes(s,'Public repository: https://github.com/shubhamcore/nishaan-lighthouse. See the current submission checklist for Cloud status.')
 # 12 — source appendix
 s=base('Appendix / Sources','Evidence is part of the product.',12,'Public references and local artifacts; see the project documentation for full detail.')
 links=[('Official LightHouse × Serverpod build guide','drive.google.com/file/d/18hU9VqRczVMDkk4Jk1Ul4Bp6UCsEou-N/view'),('Event listing and current timeline','unstop.com/hackathons/lighthouse-hackathon-chandigarh-university-cu-ajitgarh-punjab-1809486'),('Serverpod Cloud deployment guide','docs.serverpod.dev/cloud/getting-started/launch'),('Wikimedia API / data licensing','mediawiki.org/wiki/API:Geosearch  ·  wikidata.org/wiki/Wikidata:Licensing'),('Prior art and competitors','izi.travel  ·  voicemap.me  ·  devpost.com/software/museum-cy-the-ultimate-hub-for-cyprus-museums'),('Project evidence and methodology','docs/BENCHMARK.md  ·  docs/JUDGES.md  ·  docs/RESEARCH.md')]

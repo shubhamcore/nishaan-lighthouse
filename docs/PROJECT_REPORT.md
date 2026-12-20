@@ -1,41 +1,19 @@
-# Nishaan — project and delivery report
+# Nishaan project report
 
-**Date:** 20 December 2026 (IST) · **Track:** 03, Hidden in Plain Sight · **Status:** local prototype; mandatory deployment and submission incomplete.
+Nishaan is a Serverpod heritage research agent that makes site identity, citation scope and uncertainty visible. A person chooses an area and goal, reviews the resulting cards and authorizes publication. Community contributions use a separate moderation flow with private media and owner withdrawal.
 
-## Executive summary
+## Implementation
 
-Nishaan is a responsive, source-aware heritage discovery prototype. A person asks it to explore an approximate place; an optional real AI model chooses a constrained read-only discovery plan; Serverpod runs Wikimedia tools and policy checks; the interface shows the event trail, uncertainty and bounded recovery; and a person explicitly approves before records are shared. Approved records are independently read back from PostgreSQL. Contributors can submit consented photos and short voice notes for moderation and can later withdraw them from public view.
+The live worker can make three consented model choices from a changing permitted tool list. The model can nominate up to five discovered identities for article-account lookup. The worker validates these arguments and controls coordinates, source hosts and publication. Wikipedia and Wikidata are related metadata sources. UNESCO designation, curated institutional references and community recollections carry separate labels. Goal-specific ranking recognizes named places and official designation requests. A structural audit checks selected claims and their links before review.
 
-The best demonstrated loop uses a **real** structured model call and an **intentionally simulated** source failure. It recovers to four **sample** records and reports 4/4 saved/read-back. A separate live source run returned **Wikipedia-only** results because Wikidata enrichment failed. A later model call timed out and fell back to rules. The recording uses automated browser clicks and a synthetic photo/tone. No live two-source success, real-phone field test, human historical verification or user impact is claimed.
+Worker checkpoints persist in PostgreSQL. A scanner can reclaim an expired lease and restore completed observations. After explicit approval, a separate read verifies the persisted URLs and locations. [Architecture and security](ARCHITECTURE.md)
 
-## Acceptance matrix
+## Evidence
 
-| Requirement | Evidence/status |
-|---|---|
-| Official research, track and competitors | Done as desk research; [sources and comparison](RESEARCH.md). No invented interviews or winning claims. |
-| Functional full stack | Local Serverpod 4.2, PostgreSQL, HTML/CSS/JS and Leaflet; working API, responsive UI, media and migrations. **Not native Flutter.** |
-| Agent, real model and tools | Optional real structured planning call; allowlisted live Wikimedia tools, local policy checks, visible events and bounded fallback. User-started, not always-on. |
-| Detection, adaptation and measurable outcome | User goal or opt-in local proximity; recorded simulated outage, recovery, explicit approval and 4/4 persistence read-back. No independent historical truth verification. |
-| Human approval, permissions, memory | Per-task owner approval, moderator approval, persisted task/events; process-local limits. No account recovery or crash-resumable queue. |
-| Photos/audio and withdrawal | Private storage; photo JPEG normalization, up-to-10-second WAV with transcript, moderator preview; owner withdrawal and media deletion. Storage-failure injection and real-phone use untested; text/transcript retained. |
-| Testing and baseline | 104/104 Dart, 88/88 API, 32/32 Chromium; 42 synthetic policy cases vs a naive accept-all baseline. Results overlap and are not representative. [Details](BENCHMARK.md). |
-| Accessibility | Zero axe-detected violations in four states; one incomplete category per state. No complete accessibility audit. |
-| Three critical judges | Three separate **AI** model calls on a shared dossier, not human judges. Pre-fix 59/54/50; post-fix 64/60/20, with an identified factual error in the last review. [Method and raw responses](JUDGES.md). |
-| Artifacts | Local source, architecture/workflow diagrams, benchmark, research, pitch deck, 30 Q&As, demo script and captioned recording. |
-| Mandatory Cloud and GitHub | **Blocked / not done.** No Serverpod Cloud account or connected GitHub repository was available; the Arena preview is not Cloud. |
-| Final submission | **Not submitted.** Participant names, registration, form completion and submission confirmation are unknown. |
+- The 32-scenario comparison used shared captured sources and real provider calls in the AI-enabled arm. Both revised arms met 25 goals, versus five for the previous workflow. The year-scored run accepted 32 model decisions and showed no paired goal gains over deterministic policy. All three Agra cases passed in both revised arms. [Method and raw results](BENCHMARK.md)
+- Added institutional references for Sanchi and Konârak describe periods. The app continues to fetch live UNESCO register entries when available. [Sanchi](https://whc.unesco.org/en/list/524/) · [Konârak](https://whc.unesco.org/en/list/246/)
+- Full test results, the recorded demo, and the itemized assessment are in the [release review](RELEASE_REVIEW.md).
 
-## Measured results and limits
+## Release
 
-The 42-case comparison uses 20 policy-supported and 22 unsupported synthetic candidates. The naive baseline accepts every candidate: 20 true positives, 22 false positives, 47.6% agreement. The guard matches the hand-designed policy labels on all 42: 20 true positives, 22 true negatives. These labels and cases were written for the validator; **100% here is not a claim about real-world accuracy or historical truth**.
-
-Axe-core's zero detected violations apply only to the four scanned Chromium states. One check per state requires manual attention. A recorded content-security-policy defect blocking audio was fixed, as was an earlier API fallback masking 404s. A concurrent execution of heavyweight test suites exceeded the sandbox's resources; the suites passed when run separately. Full raw evidence and failures are retained.
-
-## Priority next actions
-
-1. **Eligibility:** the account holder must authenticate to Serverpod Cloud and GitHub, deploy, test an actual Cloud URL, publish an accessible repository, verify registration and submit the official form. Follow [SUBMISSION.md](SUBMISSION.md); no secrets in chat.
-2. **Truth and user value:** commission independent expert source review and consented local field testing; compare representative examples against a stronger baseline.
-3. **Real devices and accessibility:** test actual Android/iOS microphone and location permission flows, low connectivity, keyboard and screen readers.
-4. **Production hardening:** authenticated identity and recovery, abuse reporting, full retention/deletion, distributed throttles and durable queues, storage-failure recovery tests, observability, key rotation, backups and independent security review.
-
-No supported evidence establishes 95% completion or a 95/100 contest score. The strongest current conclusion is **a tested local prototype with significant unverified deployment and validation requirements**.
+The [public source repository](https://github.com/shubhamcore/nishaan-lighthouse) is the GitHub destination. Cloud sign-in, production verification, physical Android/iPhone trials, user evaluation, independent historical review and formal submission are separate pending gates. [Submission checklist](SUBMISSION.md) · [Field protocol](FIELD_VALIDATION.md)

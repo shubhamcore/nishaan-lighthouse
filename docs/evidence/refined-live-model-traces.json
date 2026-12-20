@@ -1,0 +1,96 @@
+[
+  {
+    "choices": 0,
+    "steps": [
+      {
+        "tool": "check_register",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 1
+      },
+      {
+        "tool": "discover_nearby",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 12
+      },
+      {
+        "tool": "lookup_records",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 12
+      },
+      {
+        "tool": "read_accounts",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 0
+      },
+      {
+        "tool": "check_local_inventory",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 1
+      },
+      {
+        "tool": "compare_evidence",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 4
+      },
+      {
+        "tool": "finish_research",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "choices": 0,
+    "steps": [
+      {
+        "tool": "check_register",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 1
+      },
+      {
+        "tool": "discover_nearby",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 12
+      },
+      {
+        "tool": "lookup_records",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 12
+      },
+      {
+        "tool": "read_accounts",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 0
+      },
+      {
+        "tool": "check_local_inventory",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 1
+      },
+      {
+        "tool": "compare_evidence",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 4
+      },
+      {
+        "tool": "finish_research",
+        "outcome": "complete",
+        "decision": "local policy",
+        "count": 4
+      }
+    ]
+  }
+]

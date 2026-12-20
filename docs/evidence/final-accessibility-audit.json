@@ -1,0 +1,54 @@
+{
+  "timeUtc": "2026-12-20T00:10:37.907Z",
+  "scope": "Automated axe-core WCAG 2 A/AA and 2.1 A/AA checks on four browser states; incomplete checks and manual interaction/assistive-technology review remain necessary.",
+  "states": [
+    {
+      "name": "desktop initial",
+      "passes": 26,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": null,
+          "nodes": []
+        }
+      ],
+      "violations": []
+    },
+    {
+      "name": "desktop awaiting approval",
+      "passes": 26,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": null,
+          "nodes": []
+        }
+      ],
+      "violations": []
+    },
+    {
+      "name": "desktop voice note attached",
+      "passes": 26,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": null,
+          "nodes": []
+        }
+      ],
+      "violations": []
+    },
+    {
+      "name": "mobile initial",
+      "passes": 27,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": null,
+          "nodes": []
+        }
+      ],
+      "violations": []
+    }
+  ]
+}

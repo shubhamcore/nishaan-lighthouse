@@ -39,5 +39,41 @@
         ]
       }
     ]
+  },
+  {
+    "key": "H-unesco-sanchi",
+    "title": "Buddhist Monuments at Sanchi",
+    "latitude": 23.47944,
+    "longitude": 77.73972,
+    "description": "Buddhist archaeological complex whose monuments were built and altered across several periods.",
+    "qid": "U524",
+    "claims": [
+      {
+        "label": "Period attributed to the establishment of the sacred centre",
+        "status": "attributed",
+        "scope": "The date refers to the sacred centre and does not assign one construction year to every monument.",
+        "citations": [
+          {"publisher": "UNESCO World Heritage Centre", "url": "https://whc.unesco.org/en/list/524/", "quality": "institutional heritage description", "value": "3rd century BCE, during Aśoka’s reign"}
+        ]
+      }
+    ]
+  },
+  {
+    "key": "H-unesco-konarak",
+    "title": "Sun Temple, Konârak",
+    "latitude": 19.8875,
+    "longitude": 86.09472,
+    "description": "A temple complex in Odisha whose sculptural design represents Surya’s chariot.",
+    "qid": "U246",
+    "claims": [
+      {
+        "label": "Construction period",
+        "status": "attributed",
+        "scope": "UNESCO describes construction during the 13th-century reign of Narasimha Deva I. The range identifies the reign, without assigning a precise completion year.",
+        "citations": [
+          {"publisher": "UNESCO World Heritage Centre", "url": "https://whc.unesco.org/en/list/246/", "quality": "institutional heritage description", "value": "13th century, under Narasimha Deva I"}
+        ]
+      }
+    ]
   }
 ]
