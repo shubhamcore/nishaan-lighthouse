@@ -44,7 +44,7 @@ COPY --from=build /app/nishaan_server/build/bundle/ ./
 # Copy configuration files and resources
 COPY --from=build /app/nishaan_server/config/ config/
 COPY --from=build /app/nishaan_server/web/ web/
-COPY --from=build /app/nishaan_server/data/ data/
+COPY --from=build /app/nishaan_server/assets/ assets/
 COPY --from=build /app/nishaan_server/migrations/ migrations/
 
 # This file is required to enable the endpoint log filter in Insights.

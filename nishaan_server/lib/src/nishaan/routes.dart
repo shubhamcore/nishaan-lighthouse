@@ -187,7 +187,7 @@ class InfoRoute extends Route {
   Future<Result> handleCall(Session session, Request request) async {
     if (kind == 'health') {
       String? release;
-      final stamp = File('data/release-commit.txt');
+      final stamp = File('assets/data/release-commit.txt');
       if (await stamp.exists()) release = (await stamp.readAsString()).trim();
       try {
         await DiscoveryTask.db
@@ -207,7 +207,7 @@ class InfoRoute extends Route {
     }
     if (kind == 'catalog') {
       final raw =
-          jsonDecode(await File('data/wikidata_snapshot.json').readAsString())
+          jsonDecode(await File('assets/data/wikidata_snapshot.json').readAsString())
               as List;
       return jsonResult({
         'places': raw,

@@ -10,4 +10,4 @@
 *.dump
 *.pem
 *.key
-!/data/release-commit.txt
+!/assets/data/release-commit.txt

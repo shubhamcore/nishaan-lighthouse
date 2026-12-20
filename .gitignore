@@ -33,3 +33,4 @@ node_modules/
 *.sqlite*
 *.dump
 /nishaan_server/data/release-commit.txt
+/nishaan_server/assets/data/release-commit.txt

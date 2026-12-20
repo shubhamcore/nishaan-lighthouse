@@ -50,7 +50,7 @@ jobs:
       - name: Stamp clean checkout before packaging
         run: |
           test -z "$(git status --porcelain)"
-          git rev-parse HEAD > nishaan_server/data/release-commit.txt
+          git rev-parse HEAD > nishaan_server/assets/data/release-commit.txt
 
       - uses: serverpod/serverpod_cloud_deploy@v1
         with:
